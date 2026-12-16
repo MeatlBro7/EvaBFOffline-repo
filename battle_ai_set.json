@@ -1,0 +1,75 @@
+{
+ "rowStruct": "PRJMasterAISetTableRow",
+ "rows": {
+  "TEST_AI_SET_1000": {
+   "use_type": 2,
+   "ai_id": "AI_1000",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_1001": {
+   "use_type": 2,
+   "ai_id": "AI_1001",
+   "battle_score": 1001
+  },
+  "TEST_AI_SET_1002": {
+   "use_type": 2,
+   "ai_id": "AI_1002",
+   "battle_score": 1501
+  },
+  "TEST_AI_SET_1003": {
+   "use_type": 2,
+   "ai_id": "AI_1003",
+   "battle_score": 2001
+  },
+  "TEST_AI_SET_1004": {
+   "use_type": 2,
+   "ai_id": "AI_1004",
+   "battle_score": 2501
+  },
+  "TEST_AI_SET_1005": {
+   "use_type": 2,
+   "ai_id": "AI_1005",
+   "battle_score": 3001
+  },
+  "TEST_AI_SET_1100": {
+   "use_type": 3,
+   "ai_id": "AI_1100",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_2000": {
+   "use_type": 1,
+   "ai_id": "AI_2000",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_3000": {
+   "use_type": 4,
+   "ai_id": "AI_3000",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_4000": {
+   "use_type": 5,
+   "ai_id": "AI_4000",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_4001": {
+   "use_type": 6,
+   "ai_id": "AI_4001",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_4002": {
+   "use_type": 7,
+   "ai_id": "AI_4002",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_5001": {
+   "use_type": 8,
+   "ai_id": "AI_1000",
+   "battle_score": 0
+  },
+  "TEST_AI_SET_5002": {
+   "use_type": 9,
+   "ai_id": "AI_1000",
+   "battle_score": 0
+  }
+ }
+}

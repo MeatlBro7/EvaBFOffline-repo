@@ -1,0 +1,29 @@
+{
+ "rowStruct": "PRJMasterDefenceSystemParameterEnableMapPvaTableRow",
+ "rows": {
+  "0": {
+   "pva_id": "PVA_001",
+   "building_id": "BLD_4_004"
+  },
+  "1": {
+   "pva_id": "PVA_001",
+   "building_id": "BLD_4_005"
+  },
+  "2": {
+   "pva_id": "PVA_002",
+   "building_id": "BLD_4_006"
+  },
+  "3": {
+   "pva_id": "PVA_002",
+   "building_id": "BLD_4_007"
+  },
+  "4": {
+   "pva_id": "PVA_002",
+   "building_id": "BLD_4_008"
+  },
+  "5": {
+   "pva_id": "PVA_002",
+   "building_id": "BLD_4_009"
+  }
+ }
+}

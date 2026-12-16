@@ -1,0 +1,165 @@
+{
+ "rowStruct": "PRJMasterDefenceSystemParameterEnableMapTableRow",
+ "rows": {
+  "0": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_M",
+   "building_id": "BLD_3_002"
+  },
+  "1": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_M",
+   "building_id": "BLD_3_003"
+  },
+  "2": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_M",
+   "building_id": "BLD_3_004"
+  },
+  "3": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_D",
+   "building_id": "BLD_3_002"
+  },
+  "4": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_D",
+   "building_id": "BLD_3_003"
+  },
+  "5": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_D",
+   "building_id": "BLD_3_004"
+  },
+  "6": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_A",
+   "building_id": "BLD_3_002"
+  },
+  "7": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_A",
+   "building_id": "BLD_3_003"
+  },
+  "8": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_A",
+   "building_id": "BLD_3_004"
+  },
+  "9": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_N",
+   "building_id": "BLD_3_002"
+  },
+  "10": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_N",
+   "building_id": "BLD_3_003"
+  },
+  "11": {
+   "map_base_id": "STG_001",
+   "map_id": "STG_001_N",
+   "building_id": "BLD_3_004"
+  },
+  "12": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_M",
+   "building_id": "BLD_3_001"
+  },
+  "13": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_M",
+   "building_id": "BLD_3_005"
+  },
+  "14": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_M",
+   "building_id": "BLD_3_008"
+  },
+  "15": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_D",
+   "building_id": "BLD_3_001"
+  },
+  "16": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_D",
+   "building_id": "BLD_3_005"
+  },
+  "17": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_D",
+   "building_id": "BLD_3_008"
+  },
+  "18": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_A",
+   "building_id": "BLD_3_001"
+  },
+  "19": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_A",
+   "building_id": "BLD_3_005"
+  },
+  "20": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_A",
+   "building_id": "BLD_3_008"
+  },
+  "21": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_N",
+   "building_id": "BLD_3_001"
+  },
+  "22": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_N",
+   "building_id": "BLD_3_005"
+  },
+  "23": {
+   "map_base_id": "STG_002",
+   "map_id": "STG_002_N",
+   "building_id": "BLD_3_008"
+  },
+  "24": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_M",
+   "building_id": "BLD_3_006"
+  },
+  "25": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_M",
+   "building_id": "BLD_3_007"
+  },
+  "26": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_D",
+   "building_id": "BLD_3_006"
+  },
+  "27": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_D",
+   "building_id": "BLD_3_007"
+  },
+  "28": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_A",
+   "building_id": "BLD_3_006"
+  },
+  "29": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_A",
+   "building_id": "BLD_3_007"
+  },
+  "30": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_N",
+   "building_id": "BLD_3_006"
+  },
+  "31": {
+   "map_base_id": "STG_003",
+   "map_id": "STG_003_N",
+   "building_id": "BLD_3_007"
+  }
+ }
+}
