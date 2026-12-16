@@ -1,0 +1,65 @@
+{
+ "rowStruct": "PRJMasterAreaTableRow",
+ "rows": {
+  "ARE_000_001": {
+   "id": "ARE_000_001",
+   "require_item_strange_thing_id": "None",
+   "center_building_id": "BLD_1_001",
+   "home_id": "HOM_001"
+  },
+  "ARE_001_001": {
+   "id": "ARE_001_001",
+   "require_item_strange_thing_id": "ITM_SRT_1",
+   "center_building_id": "BLD_2_001",
+   "home_id": "HOM_001"
+  },
+  "ARE_001_002": {
+   "id": "ARE_001_002",
+   "require_item_strange_thing_id": "ITM_SRT_2",
+   "center_building_id": "BLD_2_004",
+   "home_id": "HOM_001"
+  },
+  "ARE_001_003": {
+   "id": "ARE_001_003",
+   "require_item_strange_thing_id": "ITM_SRT_3",
+   "center_building_id": "BLD_2_003",
+   "home_id": "HOM_001"
+  },
+  "ARE_002_001": {
+   "id": "ARE_002_001",
+   "require_item_strange_thing_id": "ITM_SRT_4",
+   "center_building_id": "BLD_2_005",
+   "home_id": "HOM_001"
+  },
+  "ARE_002_002": {
+   "id": "ARE_002_002",
+   "require_item_strange_thing_id": "ITM_SRT_5",
+   "center_building_id": "BLD_3_001",
+   "home_id": "HOM_001"
+  },
+  "ARE_003_001": {
+   "id": "ARE_003_001",
+   "require_item_strange_thing_id": "ITM_SRT_6",
+   "center_building_id": "BLD_6_001",
+   "home_id": "HOM_001"
+  },
+  "ARE_003_002": {
+   "id": "ARE_003_002",
+   "require_item_strange_thing_id": "ITM_SRT_7",
+   "center_building_id": "BLD_7_001",
+   "home_id": "HOM_001"
+  },
+  "ARE_003_003": {
+   "id": "ARE_003_003",
+   "require_item_strange_thing_id": "ITM_SRT_8",
+   "center_building_id": "BLD_1_001",
+   "home_id": "HOM_002"
+  },
+  "ARE_004_001": {
+   "id": "ARE_004_001",
+   "require_item_strange_thing_id": "ITM_SRT_9",
+   "center_building_id": "BLD_3_008",
+   "home_id": "HOM_001"
+  }
+ }
+}

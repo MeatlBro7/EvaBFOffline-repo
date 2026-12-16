@@ -1,0 +1,287 @@
+{
+ "rowStruct": "PRJMasterCommonParameterTableRow",
+ "rows": {
+  "available_coins_num_by_gem": {
+   "value": 10
+  },
+  "battle_pass_bundle_add_steps": {
+   "value": 19
+  },
+  "building_product_unit_time": {
+   "value": 10
+  },
+  "building_skip_require_gem": {
+   "value": 10
+  },
+  "container_skip_require_gem": {
+   "value": 10
+  },
+  "utc_offset": {
+   "value": 9
+  },
+  "date_change_hour": {
+   "value": 0
+  },
+  "enhancement_skip_require_gem": {
+   "value": 10
+  },
+  "point_by_battle_pass_step": {
+   "value": 1000
+  },
+  "toy_authorization_reward_shard_count": {
+   "value": 80
+  },
+  "max_player_pve_stamina": {
+   "value": 5
+  },
+  "recovery_time_for_stamina": {
+   "value": 59
+  },
+  "recovery_gem_for_stamina": {
+   "value": 6
+  },
+  "max_player_arena_stamina": {
+   "value": 5
+  },
+  "recovery_time_for_arena_stamina": {
+   "value": 29
+  },
+  "recovery_gem_for_arena_stamina": {
+   "value": 3
+  },
+  "require_stamina_for_playing_one_game": {
+   "value": 1
+  },
+  "interval_time_for_updating_arena_opponent_list": {
+   "value": 10
+  },
+  "daily_obtainable_arena_exp": {
+   "value": 3000
+  },
+  "arena_exp_with_win": {
+   "value": 100
+  },
+  "arena_exp_with_lose": {
+   "value": 50
+  },
+  "arena_round_time": {
+   "value": 300
+  },
+  "pve_stage_mission_num": {
+   "value": 3
+  },
+  "preset_count": {
+   "value": 5
+  },
+  "max_pilot_synchronized_rate": {
+   "value": 999
+  },
+  "max_pilot_mental_state": {
+   "value": 3
+  },
+  "pilot_mental_state_criteria": {
+   "value": 2
+  },
+  "pilot_mental_large_rate": {
+   "value": 100
+  },
+  "pilot_mental_small_rate": {
+   "value": 50
+  },
+  "battle_score_fluctuation_base": {
+   "value": 30
+  },
+  "battle_score_fluctuation_limit_range": {
+   "value": 15
+  },
+  "battle_score_fluctuation_adjusted_value": {
+   "value": 25
+  },
+  "daily_obtainable_pvp_exp": {
+   "value": 1000
+  },
+  "pvp_exp": {
+   "value": 50
+  },
+  "pvp_ranking_player_around_list": {
+   "value": 10
+  },
+  "pvp_ranking_top_list": {
+   "value": 20
+  },
+  "mpva_ranking_player_around_list": {
+   "value": 10
+  },
+  "mpva_ranking_top_list": {
+   "value": 20
+  },
+  "big_suprising_shard_count": {
+   "value": 10
+  },
+  "game_clock_epoch_unix_timestamp": {
+   "value": 1563894000
+  },
+  "game_clock_time_unit_minutes": {
+   "value": 30
+  },
+  "require_gem_purchase_battle_pass_step": {
+   "value": 25
+  },
+  "max_eva_level": {
+   "value": 75
+  },
+  "max_pilot_level": {
+   "value": 75
+  },
+  "max_eva_rank": {
+   "value": 6
+  },
+  "max_pilot_rank": {
+   "value": 6
+  },
+  "max_support_rank": {
+   "value": 6
+  },
+  "max_container_slot": {
+   "value": 4
+  },
+  "max_friend_level": {
+   "value": 5
+  },
+  "weekly_change_day": {
+   "value": 4
+  },
+  "player_name_word_count_limit": {
+   "value": 8
+  },
+  "gift_count_per_page": {
+   "value": 100
+  },
+  "default_gift_limit_days": {
+   "value": 14
+  },
+  "force_bot_matching_max_battle_score": {
+   "value": 80
+  },
+  "force_bot_matching_losing_streak": {
+   "value": 2
+  },
+  "weapon_possession_limit": {
+   "value": 350
+  },
+  "gear_possession_limit": {
+   "value": 100
+  },
+  "max_friend_count": {
+   "value": 50
+  },
+  "max_friend_request_count": {
+   "value": 50
+  },
+  "max_friend_approval_count": {
+   "value": 50
+  },
+  "pva_ally_count": {
+   "value": 3
+  },
+  "pva_ally_candidates_count": {
+   "value": 5
+  },
+  "item_history_count": {
+   "value": 200
+  },
+  "item_history_days_limit": {
+   "value": 60
+  },
+  "game_end_buffer_minutes": {
+   "value": 10
+  },
+  "pva_took_friend_bouns_count": {
+   "value": 30
+  },
+  "pva_taken_friend_bouns_count": {
+   "value": 30
+  },
+  "pvp_rank_out_border": {
+   "value": 999999
+  },
+  "pva_rank_out_border": {
+   "value": 999999
+  },
+  "mpva_rank_out_border": {
+   "value": 999999
+  },
+  "support_slot_server_num": {
+   "value": 5
+  },
+  "support_slot_client_num": {
+   "value": 5
+  },
+  "purchase_limit_for_yongsters": {
+   "value": 10000
+  },
+  "pva_ally_upper_threshold_battle_score": {
+   "value": 300
+  },
+  "pva_ally_lower_threshold_battle_score": {
+   "value": -1
+  },
+  "pva_max_ally_candidate_count": {
+   "value": 200
+  },
+  "pvp_matching_bot_time": {
+   "value": 30
+  },
+  "tutorial_progress_end": {
+   "value": 255
+  },
+  "pvp_bot_upper_threshold_battle_score": {
+   "value": 100
+  },
+  "pvp_bot_lower_threshold_battle_score": {
+   "value": 100
+  },
+  "pvp_bot_lottery_top_rank_range": {
+   "value": 30
+  },
+  "image_quality_fps_high": {
+   "value": 290
+  },
+  "image_quality_fps_middle": {
+   "value": 280
+  },
+  "number_of_matches_for_win_rate": {
+   "value": 10
+  },
+  "number_of_previous_opponents_to_exclude": {
+   "value": 3
+  },
+  "pvp_room_match_room_expiration": {
+   "value": 1800
+  },
+  "fair_match_eva_level": {
+   "value": 100
+  },
+  "fair_match_eva_rank": {
+   "value": 6
+  },
+  "fair_match_pilot_level": {
+   "value": 100
+  },
+  "fair_match_pilot_rank": {
+   "value": 6
+  },
+  "fair_match_support_rank": {
+   "value": 6
+  },
+  "arena_in_class_top_ranking_count": {
+   "value": 100
+  },
+  "number_of_matches_for_gm_tool": {
+   "value": 100
+  },
+  "damage_guarantee": {
+   "value": 10
+  }
+ }
+}

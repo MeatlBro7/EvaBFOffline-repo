@@ -1,0 +1,41 @@
+{
+ "rowStruct": "PRJMasterSpecialParameterAssetTableRow",
+ "rows": {
+  "TEST_SPECIAL_000": {
+   "chunkIdx": 0,
+   "effect": "/Game/Effects/Particle/standby/Ef_charge07.Ef_charge07",
+   "loop_effect": "/Game/Effects/Particle/standby/Ef_charge08.Ef_charge08",
+   "sound": "/Game/Audio/SE/BATTLE/Ef_defense_missile.Ef_defense_missile"
+  },
+  "EFT_SP_00001": {
+   "chunkIdx": 0,
+   "effect": "",
+   "loop_effect": "/Game/Effects/Particle/S3/Ef_ATfield_angels03_lp.Ef_ATfield_angels03_lp",
+   "sound": ""
+  },
+  "EFT_SP_00002": {
+   "chunkIdx": 0,
+   "effect": "/Game/Effects/Particle/Ef_angel_guard_st.Ef_angel_guard_st",
+   "loop_effect": "/Game/Effects/Particle/Ef_angel_guard_lp.Ef_angel_guard_lp",
+   "sound": ""
+  },
+  "EFT_SP_10001": {
+   "chunkIdx": 0,
+   "effect": "/Game/Effects/Particle/standby/Ef_charge07.Ef_charge07",
+   "loop_effect": "/Game/Effects/Particle/standby/Ef_charge08.Ef_charge08",
+   "sound": ""
+  },
+  "EFT_SP_10002": {
+   "chunkIdx": 0,
+   "effect": "/Game/Effects/Particle/S4/Ef_charge13.Ef_charge13",
+   "loop_effect": "/Game/Effects/Particle/S4/Ef_charge14.Ef_charge14",
+   "sound": ""
+  },
+  "EFT_SP_10003": {
+   "chunkIdx": 0,
+   "effect": "/Game/Effects/Particle/S12/Ef_charge17.Ef_charge17",
+   "loop_effect": "/Game/Effects/Particle/S12/Ef_charge18.Ef_charge18",
+   "sound": ""
+  }
+ }
+}

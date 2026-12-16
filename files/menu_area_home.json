@@ -1,0 +1,19 @@
+{
+ "rowStruct": "PRJMasterAreaHomeTableRow",
+ "rows": {
+  "HOM_001": {
+   "id": "HOM_001",
+   "map_name": "MAP_Home",
+   "name": "UI_TEXT_2_4_0004",
+   "name_sub": "UI_TEXT_2_4_0005",
+   "thumbnail": "/Game/Assets2D/Icon/Home/Texture/T_UI_HOM_MAP_BtnBG_01"
+  },
+  "HOM_002": {
+   "id": "HOM_002",
+   "map_name": "MAP_HomeQ",
+   "name": "UI_TEXT_2_4_0006",
+   "name_sub": "UI_TEXT_2_4_0007",
+   "thumbnail": "/Game/Assets2D/Icon/Home/Texture/T_UI_HOM_MAP_BtnBG_02"
+  }
+ }
+}

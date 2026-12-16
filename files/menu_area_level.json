@@ -1,0 +1,185 @@
+{
+ "rowStruct": "PRJMasterAreaLevelTableRow",
+ "rows": {
+  "0": {
+   "id": "ARE_000_001",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "1": {
+   "id": "ARE_000_001",
+   "level": 1,
+   "required_total_exp": 2
+  },
+  "2": {
+   "id": "ARE_000_001",
+   "level": 2,
+   "required_total_exp": 6
+  },
+  "3": {
+   "id": "ARE_000_001",
+   "level": 3,
+   "required_total_exp": 9
+  },
+  "4": {
+   "id": "ARE_001_001",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "5": {
+   "id": "ARE_001_001",
+   "level": 1,
+   "required_total_exp": 6
+  },
+  "6": {
+   "id": "ARE_001_001",
+   "level": 2,
+   "required_total_exp": 12
+  },
+  "7": {
+   "id": "ARE_001_001",
+   "level": 3,
+   "required_total_exp": 20
+  },
+  "8": {
+   "id": "ARE_001_002",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "9": {
+   "id": "ARE_001_002",
+   "level": 1,
+   "required_total_exp": 2
+  },
+  "10": {
+   "id": "ARE_001_002",
+   "level": 2,
+   "required_total_exp": 4
+  },
+  "11": {
+   "id": "ARE_001_002",
+   "level": 3,
+   "required_total_exp": 6
+  },
+  "12": {
+   "id": "ARE_001_003",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "13": {
+   "id": "ARE_001_003",
+   "level": 1,
+   "required_total_exp": 2
+  },
+  "14": {
+   "id": "ARE_001_003",
+   "level": 2,
+   "required_total_exp": 4
+  },
+  "15": {
+   "id": "ARE_001_003",
+   "level": 3,
+   "required_total_exp": 6
+  },
+  "16": {
+   "id": "ARE_002_001",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "17": {
+   "id": "ARE_002_001",
+   "level": 1,
+   "required_total_exp": 2
+  },
+  "18": {
+   "id": "ARE_002_001",
+   "level": 2,
+   "required_total_exp": 4
+  },
+  "19": {
+   "id": "ARE_002_001",
+   "level": 3,
+   "required_total_exp": 6
+  },
+  "20": {
+   "id": "ARE_002_002",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "21": {
+   "id": "ARE_002_002",
+   "level": 1,
+   "required_total_exp": 2
+  },
+  "22": {
+   "id": "ARE_002_002",
+   "level": 2,
+   "required_total_exp": 4
+  },
+  "23": {
+   "id": "ARE_002_002",
+   "level": 3,
+   "required_total_exp": 6
+  },
+  "24": {
+   "id": "ARE_003_001",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "25": {
+   "id": "ARE_003_001",
+   "level": 1,
+   "required_total_exp": 1
+  },
+  "26": {
+   "id": "ARE_003_001",
+   "level": 2,
+   "required_total_exp": 3
+  },
+  "27": {
+   "id": "ARE_003_001",
+   "level": 3,
+   "required_total_exp": 5
+  },
+  "28": {
+   "id": "ARE_003_002",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "29": {
+   "id": "ARE_003_002",
+   "level": 1,
+   "required_total_exp": 1
+  },
+  "30": {
+   "id": "ARE_003_002",
+   "level": 2,
+   "required_total_exp": 3
+  },
+  "31": {
+   "id": "ARE_003_002",
+   "level": 3,
+   "required_total_exp": 5
+  },
+  "32": {
+   "id": "ARE_004_001",
+   "level": 0,
+   "required_total_exp": 0
+  },
+  "33": {
+   "id": "ARE_004_001",
+   "level": 1,
+   "required_total_exp": 1
+  },
+  "34": {
+   "id": "ARE_004_001",
+   "level": 2,
+   "required_total_exp": 3
+  },
+  "35": {
+   "id": "ARE_004_001",
+   "level": 3,
+   "required_total_exp": 5
+  }
+ }
+}

@@ -1,0 +1,7525 @@
+{
+ "rowStruct": "PRJMasterBuildingConstructionItemTableRow",
+ "rows": {
+  "0": {
+   "id": "BLD_ITEM_TBL_NERV_001_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1": {
+   "id": "BLD_ITEM_TBL_NERV_001_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 100
+  },
+  "2": {
+   "id": "BLD_ITEM_TBL_NERV_001_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "3": {
+   "id": "BLD_ITEM_TBL_NERV_001_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 150
+  },
+  "4": {
+   "id": "BLD_ITEM_TBL_NERV_001_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 50
+  },
+  "5": {
+   "id": "BLD_ITEM_TBL_NERV_001_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "6": {
+   "id": "BLD_ITEM_TBL_NERV_001_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 250
+  },
+  "7": {
+   "id": "BLD_ITEM_TBL_NERV_001_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 100
+  },
+  "8": {
+   "id": "BLD_ITEM_TBL_NERV_001_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "9": {
+   "id": "BLD_ITEM_TBL_NERV_001_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "10": {
+   "id": "BLD_ITEM_TBL_NERV_001_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 300
+  },
+  "11": {
+   "id": "BLD_ITEM_TBL_NERV_001_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "12": {
+   "id": "BLD_ITEM_TBL_NERV_001_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 800
+  },
+  "13": {
+   "id": "BLD_ITEM_TBL_NERV_001_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 650
+  },
+  "14": {
+   "id": "BLD_ITEM_TBL_NERV_001_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "15": {
+   "id": "BLD_ITEM_TBL_NERV_001_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1400
+  },
+  "16": {
+   "id": "BLD_ITEM_TBL_NERV_001_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 50
+  },
+  "17": {
+   "id": "BLD_ITEM_TBL_NERV_001_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1300
+  },
+  "18": {
+   "id": "BLD_ITEM_TBL_NERV_001_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "19": {
+   "id": "BLD_ITEM_TBL_NERV_001_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1900
+  },
+  "20": {
+   "id": "BLD_ITEM_TBL_NERV_001_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 100
+  },
+  "21": {
+   "id": "BLD_ITEM_TBL_NERV_001_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1800
+  },
+  "22": {
+   "id": "BLD_ITEM_TBL_NERV_001_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "23": {
+   "id": "BLD_ITEM_TBL_NERV_001_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "24": {
+   "id": "BLD_ITEM_TBL_NERV_001_008",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "25": {
+   "id": "BLD_ITEM_TBL_NERV_001_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2200
+  },
+  "26": {
+   "id": "BLD_ITEM_TBL_NERV_001_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "27": {
+   "id": "BLD_ITEM_TBL_NERV_001_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 4000
+  },
+  "28": {
+   "id": "BLD_ITEM_TBL_NERV_001_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 2000
+  },
+  "29": {
+   "id": "BLD_ITEM_TBL_NERV_001_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 3500
+  },
+  "30": {
+   "id": "BLD_ITEM_TBL_NERV_001_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1500
+  },
+  "31": {
+   "id": "BLD_ITEM_TBL_NERV_001_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 6000
+  },
+  "32": {
+   "id": "BLD_ITEM_TBL_NERV_001_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 3000
+  },
+  "33": {
+   "id": "BLD_ITEM_TBL_NERV_001_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4500
+  },
+  "34": {
+   "id": "BLD_ITEM_TBL_NERV_001_011",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "35": {
+   "id": "BLD_ITEM_TBL_NERV_001_011",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 8000
+  },
+  "36": {
+   "id": "BLD_ITEM_TBL_NERV_001_011",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 5000
+  },
+  "37": {
+   "id": "BLD_ITEM_TBL_NERV_001_011",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 6000
+  },
+  "38": {
+   "id": "BLD_ITEM_TBL_NERV_001_012",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2500
+  },
+  "39": {
+   "id": "BLD_ITEM_TBL_NERV_001_012",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 10000
+  },
+  "40": {
+   "id": "BLD_ITEM_TBL_NERV_001_012",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 7500
+  },
+  "41": {
+   "id": "BLD_ITEM_TBL_NERV_001_012",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 8000
+  },
+  "42": {
+   "id": "BLD_ITEM_TBL_NERV_001_012",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "43": {
+   "id": "BLD_ITEM_TBL_NERV_001_013",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "44": {
+   "id": "BLD_ITEM_TBL_NERV_001_013",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 12000
+  },
+  "45": {
+   "id": "BLD_ITEM_TBL_NERV_001_013",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 9000
+  },
+  "46": {
+   "id": "BLD_ITEM_TBL_NERV_001_013",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 10000
+  },
+  "47": {
+   "id": "BLD_ITEM_TBL_NERV_001_013",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 4000
+  },
+  "48": {
+   "id": "BLD_ITEM_TBL_NERV_001_014",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 4000
+  },
+  "49": {
+   "id": "BLD_ITEM_TBL_NERV_001_014",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 13000
+  },
+  "50": {
+   "id": "BLD_ITEM_TBL_NERV_001_014",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 10000
+  },
+  "51": {
+   "id": "BLD_ITEM_TBL_NERV_001_014",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 11000
+  },
+  "52": {
+   "id": "BLD_ITEM_TBL_NERV_001_014",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 5000
+  },
+  "53": {
+   "id": "BLD_ITEM_TBL_PROD_001_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "54": {
+   "id": "BLD_ITEM_TBL_PROD_001_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 150
+  },
+  "55": {
+   "id": "BLD_ITEM_TBL_PROD_001_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "56": {
+   "id": "BLD_ITEM_TBL_PROD_001_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 300
+  },
+  "57": {
+   "id": "BLD_ITEM_TBL_PROD_001_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "58": {
+   "id": "BLD_ITEM_TBL_PROD_001_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "59": {
+   "id": "BLD_ITEM_TBL_PROD_001_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "60": {
+   "id": "BLD_ITEM_TBL_PROD_001_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "61": {
+   "id": "BLD_ITEM_TBL_PROD_001_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 800
+  },
+  "62": {
+   "id": "BLD_ITEM_TBL_PROD_001_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "63": {
+   "id": "BLD_ITEM_TBL_PROD_001_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "64": {
+   "id": "BLD_ITEM_TBL_PROD_001_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "65": {
+   "id": "BLD_ITEM_TBL_PROD_001_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "66": {
+   "id": "BLD_ITEM_TBL_PROD_001_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "67": {
+   "id": "BLD_ITEM_TBL_PROD_001_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "68": {
+   "id": "BLD_ITEM_TBL_PROD_001_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 50
+  },
+  "69": {
+   "id": "BLD_ITEM_TBL_PROD_001_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "70": {
+   "id": "BLD_ITEM_TBL_PROD_001_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "71": {
+   "id": "BLD_ITEM_TBL_PROD_001_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "72": {
+   "id": "BLD_ITEM_TBL_PROD_001_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 100
+  },
+  "73": {
+   "id": "BLD_ITEM_TBL_PROD_001_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "74": {
+   "id": "BLD_ITEM_TBL_PROD_001_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "75": {
+   "id": "BLD_ITEM_TBL_PROD_001_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "76": {
+   "id": "BLD_ITEM_TBL_PROD_001_008",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "77": {
+   "id": "BLD_ITEM_TBL_PROD_001_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "78": {
+   "id": "BLD_ITEM_TBL_PROD_001_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "79": {
+   "id": "BLD_ITEM_TBL_PROD_001_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "80": {
+   "id": "BLD_ITEM_TBL_PROD_001_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1200
+  },
+  "81": {
+   "id": "BLD_ITEM_TBL_PROD_001_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "82": {
+   "id": "BLD_ITEM_TBL_PROD_001_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "83": {
+   "id": "BLD_ITEM_TBL_PROD_001_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "84": {
+   "id": "BLD_ITEM_TBL_PROD_001_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 2000
+  },
+  "85": {
+   "id": "BLD_ITEM_TBL_PROD_001_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4000
+  },
+  "86": {
+   "id": "BLD_ITEM_TBL_PROD_002_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "87": {
+   "id": "BLD_ITEM_TBL_PROD_002_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "88": {
+   "id": "BLD_ITEM_TBL_PROD_002_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "89": {
+   "id": "BLD_ITEM_TBL_PROD_002_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 400
+  },
+  "90": {
+   "id": "BLD_ITEM_TBL_PROD_002_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "91": {
+   "id": "BLD_ITEM_TBL_PROD_002_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 600
+  },
+  "92": {
+   "id": "BLD_ITEM_TBL_PROD_002_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 300
+  },
+  "93": {
+   "id": "BLD_ITEM_TBL_PROD_002_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "94": {
+   "id": "BLD_ITEM_TBL_PROD_002_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "95": {
+   "id": "BLD_ITEM_TBL_PROD_002_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "96": {
+   "id": "BLD_ITEM_TBL_PROD_002_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "97": {
+   "id": "BLD_ITEM_TBL_PROD_002_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "98": {
+   "id": "BLD_ITEM_TBL_PROD_002_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "99": {
+   "id": "BLD_ITEM_TBL_PROD_002_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "100": {
+   "id": "BLD_ITEM_TBL_PROD_002_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "101": {
+   "id": "BLD_ITEM_TBL_PROD_002_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "102": {
+   "id": "BLD_ITEM_TBL_PROD_002_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "103": {
+   "id": "BLD_ITEM_TBL_PROD_002_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "104": {
+   "id": "BLD_ITEM_TBL_PROD_002_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "105": {
+   "id": "BLD_ITEM_TBL_PROD_002_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 600
+  },
+  "106": {
+   "id": "BLD_ITEM_TBL_PROD_002_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "107": {
+   "id": "BLD_ITEM_TBL_PROD_002_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "108": {
+   "id": "BLD_ITEM_TBL_PROD_002_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "109": {
+   "id": "BLD_ITEM_TBL_PROD_002_008",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "110": {
+   "id": "BLD_ITEM_TBL_PROD_002_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "111": {
+   "id": "BLD_ITEM_TBL_PROD_002_008",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "112": {
+   "id": "BLD_ITEM_TBL_PROD_002_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "113": {
+   "id": "BLD_ITEM_TBL_PROD_002_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "114": {
+   "id": "BLD_ITEM_TBL_PROD_002_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1200
+  },
+  "115": {
+   "id": "BLD_ITEM_TBL_PROD_002_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "116": {
+   "id": "BLD_ITEM_TBL_PROD_002_009",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 1000
+  },
+  "117": {
+   "id": "BLD_ITEM_TBL_PROD_002_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "118": {
+   "id": "BLD_ITEM_TBL_PROD_002_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "119": {
+   "id": "BLD_ITEM_TBL_PROD_002_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 2000
+  },
+  "120": {
+   "id": "BLD_ITEM_TBL_PROD_002_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4000
+  },
+  "121": {
+   "id": "BLD_ITEM_TBL_PROD_002_010",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "122": {
+   "id": "BLD_ITEM_TBL_DRM_001_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "123": {
+   "id": "BLD_ITEM_TBL_DRM_001_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "124": {
+   "id": "BLD_ITEM_TBL_DRM_001_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "125": {
+   "id": "BLD_ITEM_TBL_DRM_001_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "126": {
+   "id": "BLD_ITEM_TBL_DRM_001_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "127": {
+   "id": "BLD_ITEM_TBL_DRM_001_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "128": {
+   "id": "BLD_ITEM_TBL_DRM_001_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "129": {
+   "id": "BLD_ITEM_TBL_DRM_001_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "130": {
+   "id": "BLD_ITEM_TBL_DRM_001_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "131": {
+   "id": "BLD_ITEM_TBL_DRM_002_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "132": {
+   "id": "BLD_ITEM_TBL_DRM_002_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "133": {
+   "id": "BLD_ITEM_TBL_DRM_002_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "134": {
+   "id": "BLD_ITEM_TBL_DRM_002_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "135": {
+   "id": "BLD_ITEM_TBL_DRM_002_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "136": {
+   "id": "BLD_ITEM_TBL_DRM_002_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "137": {
+   "id": "BLD_ITEM_TBL_DRM_002_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "138": {
+   "id": "BLD_ITEM_TBL_DRM_002_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "139": {
+   "id": "BLD_ITEM_TBL_DRM_002_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "140": {
+   "id": "BLD_ITEM_TBL_DRM_003_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "141": {
+   "id": "BLD_ITEM_TBL_DRM_003_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "142": {
+   "id": "BLD_ITEM_TBL_DRM_003_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "143": {
+   "id": "BLD_ITEM_TBL_DRM_003_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "144": {
+   "id": "BLD_ITEM_TBL_DRM_003_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "145": {
+   "id": "BLD_ITEM_TBL_DRM_003_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "146": {
+   "id": "BLD_ITEM_TBL_DRM_003_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "147": {
+   "id": "BLD_ITEM_TBL_DRM_003_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "148": {
+   "id": "BLD_ITEM_TBL_DRM_003_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "149": {
+   "id": "BLD_ITEM_TBL_DRM_004_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "150": {
+   "id": "BLD_ITEM_TBL_DRM_004_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "151": {
+   "id": "BLD_ITEM_TBL_DRM_004_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "152": {
+   "id": "BLD_ITEM_TBL_DRM_004_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "153": {
+   "id": "BLD_ITEM_TBL_DRM_004_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "154": {
+   "id": "BLD_ITEM_TBL_DRM_004_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "155": {
+   "id": "BLD_ITEM_TBL_DRM_004_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "156": {
+   "id": "BLD_ITEM_TBL_DRM_004_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "157": {
+   "id": "BLD_ITEM_TBL_DRM_004_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "158": {
+   "id": "BLD_ITEM_TBL_DRM_005_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "159": {
+   "id": "BLD_ITEM_TBL_DRM_005_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "160": {
+   "id": "BLD_ITEM_TBL_DRM_005_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "161": {
+   "id": "BLD_ITEM_TBL_DRM_005_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "162": {
+   "id": "BLD_ITEM_TBL_DRM_005_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "163": {
+   "id": "BLD_ITEM_TBL_DRM_005_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "164": {
+   "id": "BLD_ITEM_TBL_DRM_005_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "165": {
+   "id": "BLD_ITEM_TBL_DRM_005_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "166": {
+   "id": "BLD_ITEM_TBL_DRM_005_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "167": {
+   "id": "BLD_ITEM_TBL_DRM_005_003",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "168": {
+   "id": "BLD_ITEM_TBL_DRM_007_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 20
+  },
+  "169": {
+   "id": "BLD_ITEM_TBL_DRM_007_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "170": {
+   "id": "BLD_ITEM_TBL_DRM_007_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "171": {
+   "id": "BLD_ITEM_TBL_DRM_007_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "172": {
+   "id": "BLD_ITEM_TBL_DRM_007_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "173": {
+   "id": "BLD_ITEM_TBL_DRM_007_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "174": {
+   "id": "BLD_ITEM_TBL_DRM_007_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "175": {
+   "id": "BLD_ITEM_TBL_DRM_007_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "176": {
+   "id": "BLD_ITEM_TBL_DRM_007_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "177": {
+   "id": "BLD_ITEM_TBL_DRM_007_003",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "178": {
+   "id": "BLD_ITEM_TBL_DEF_001_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "179": {
+   "id": "BLD_ITEM_TBL_DEF_001_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 100
+  },
+  "180": {
+   "id": "BLD_ITEM_TBL_DEF_001_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "181": {
+   "id": "BLD_ITEM_TBL_DEF_001_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "182": {
+   "id": "BLD_ITEM_TBL_DEF_001_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "183": {
+   "id": "BLD_ITEM_TBL_DEF_001_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 700
+  },
+  "184": {
+   "id": "BLD_ITEM_TBL_DEF_001_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "185": {
+   "id": "BLD_ITEM_TBL_DEF_001_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "186": {
+   "id": "BLD_ITEM_TBL_DEF_001_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "187": {
+   "id": "BLD_ITEM_TBL_DEF_001_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "188": {
+   "id": "BLD_ITEM_TBL_DEF_001_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "189": {
+   "id": "BLD_ITEM_TBL_DEF_001_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "190": {
+   "id": "BLD_ITEM_TBL_DEF_001_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "191": {
+   "id": "BLD_ITEM_TBL_DEF_001_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "192": {
+   "id": "BLD_ITEM_TBL_DEF_001_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "193": {
+   "id": "BLD_ITEM_TBL_DEF_001_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "194": {
+   "id": "BLD_ITEM_TBL_DEF_001_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1300
+  },
+  "195": {
+   "id": "BLD_ITEM_TBL_DEF_001_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1800
+  },
+  "196": {
+   "id": "BLD_ITEM_TBL_DEF_001_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "197": {
+   "id": "BLD_ITEM_TBL_DEF_001_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "198": {
+   "id": "BLD_ITEM_TBL_DEF_001_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1600
+  },
+  "199": {
+   "id": "BLD_ITEM_TBL_DEF_001_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "200": {
+   "id": "BLD_ITEM_TBL_DEF_002_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "201": {
+   "id": "BLD_ITEM_TBL_DEF_002_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 100
+  },
+  "202": {
+   "id": "BLD_ITEM_TBL_DEF_002_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "203": {
+   "id": "BLD_ITEM_TBL_DEF_002_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "204": {
+   "id": "BLD_ITEM_TBL_DEF_002_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "205": {
+   "id": "BLD_ITEM_TBL_DEF_002_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 700
+  },
+  "206": {
+   "id": "BLD_ITEM_TBL_DEF_002_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "207": {
+   "id": "BLD_ITEM_TBL_DEF_002_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "208": {
+   "id": "BLD_ITEM_TBL_DEF_002_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "209": {
+   "id": "BLD_ITEM_TBL_DEF_002_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "210": {
+   "id": "BLD_ITEM_TBL_DEF_002_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "211": {
+   "id": "BLD_ITEM_TBL_DEF_002_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "212": {
+   "id": "BLD_ITEM_TBL_DEF_002_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "213": {
+   "id": "BLD_ITEM_TBL_DEF_002_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "214": {
+   "id": "BLD_ITEM_TBL_DEF_002_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "215": {
+   "id": "BLD_ITEM_TBL_DEF_002_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "216": {
+   "id": "BLD_ITEM_TBL_DEF_002_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1300
+  },
+  "217": {
+   "id": "BLD_ITEM_TBL_DEF_002_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1800
+  },
+  "218": {
+   "id": "BLD_ITEM_TBL_DEF_002_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "219": {
+   "id": "BLD_ITEM_TBL_DEF_002_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "220": {
+   "id": "BLD_ITEM_TBL_DEF_002_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1600
+  },
+  "221": {
+   "id": "BLD_ITEM_TBL_DEF_002_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "222": {
+   "id": "BLD_ITEM_TBL_DEF_003_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "223": {
+   "id": "BLD_ITEM_TBL_DEF_003_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 100
+  },
+  "224": {
+   "id": "BLD_ITEM_TBL_DEF_003_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "225": {
+   "id": "BLD_ITEM_TBL_DEF_003_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "226": {
+   "id": "BLD_ITEM_TBL_DEF_003_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "227": {
+   "id": "BLD_ITEM_TBL_DEF_003_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 700
+  },
+  "228": {
+   "id": "BLD_ITEM_TBL_DEF_003_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "229": {
+   "id": "BLD_ITEM_TBL_DEF_003_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "230": {
+   "id": "BLD_ITEM_TBL_DEF_003_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "231": {
+   "id": "BLD_ITEM_TBL_DEF_003_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "232": {
+   "id": "BLD_ITEM_TBL_DEF_003_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "233": {
+   "id": "BLD_ITEM_TBL_DEF_003_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "234": {
+   "id": "BLD_ITEM_TBL_DEF_003_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "235": {
+   "id": "BLD_ITEM_TBL_DEF_003_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "236": {
+   "id": "BLD_ITEM_TBL_DEF_003_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "237": {
+   "id": "BLD_ITEM_TBL_DEF_003_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "238": {
+   "id": "BLD_ITEM_TBL_DEF_003_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1300
+  },
+  "239": {
+   "id": "BLD_ITEM_TBL_DEF_003_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1800
+  },
+  "240": {
+   "id": "BLD_ITEM_TBL_DEF_003_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "241": {
+   "id": "BLD_ITEM_TBL_DEF_003_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "242": {
+   "id": "BLD_ITEM_TBL_DEF_003_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1600
+  },
+  "243": {
+   "id": "BLD_ITEM_TBL_DEF_003_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "244": {
+   "id": "BLD_ITEM_TBL_DEF_004_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "245": {
+   "id": "BLD_ITEM_TBL_DEF_004_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 100
+  },
+  "246": {
+   "id": "BLD_ITEM_TBL_DEF_004_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "247": {
+   "id": "BLD_ITEM_TBL_DEF_004_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "248": {
+   "id": "BLD_ITEM_TBL_DEF_004_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "249": {
+   "id": "BLD_ITEM_TBL_DEF_004_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 700
+  },
+  "250": {
+   "id": "BLD_ITEM_TBL_DEF_004_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "251": {
+   "id": "BLD_ITEM_TBL_DEF_004_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "252": {
+   "id": "BLD_ITEM_TBL_DEF_004_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "253": {
+   "id": "BLD_ITEM_TBL_DEF_004_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "254": {
+   "id": "BLD_ITEM_TBL_DEF_004_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "255": {
+   "id": "BLD_ITEM_TBL_DEF_004_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "256": {
+   "id": "BLD_ITEM_TBL_DEF_004_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 800
+  },
+  "257": {
+   "id": "BLD_ITEM_TBL_DEF_004_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1200
+  },
+  "258": {
+   "id": "BLD_ITEM_TBL_DEF_004_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "259": {
+   "id": "BLD_ITEM_TBL_DEF_004_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "260": {
+   "id": "BLD_ITEM_TBL_DEF_004_006",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1300
+  },
+  "261": {
+   "id": "BLD_ITEM_TBL_DEF_004_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1800
+  },
+  "262": {
+   "id": "BLD_ITEM_TBL_DEF_004_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "263": {
+   "id": "BLD_ITEM_TBL_DEF_004_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 3000
+  },
+  "264": {
+   "id": "BLD_ITEM_TBL_DEF_004_007",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1600
+  },
+  "265": {
+   "id": "BLD_ITEM_TBL_DEF_004_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2500
+  },
+  "266": {
+   "id": "BLD_ITEM_TBL_AGD_004_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "267": {
+   "id": "BLD_ITEM_TBL_AGD_004_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "268": {
+   "id": "BLD_ITEM_TBL_AGD_004_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "269": {
+   "id": "BLD_ITEM_TBL_AGD_004_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "270": {
+   "id": "BLD_ITEM_TBL_AGD_004_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "271": {
+   "id": "BLD_ITEM_TBL_AGD_004_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "272": {
+   "id": "BLD_ITEM_TBL_AGD_004_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "273": {
+   "id": "BLD_ITEM_TBL_AGD_004_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "274": {
+   "id": "BLD_ITEM_TBL_AGD_004_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "275": {
+   "id": "BLD_ITEM_TBL_AGD_004_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "276": {
+   "id": "BLD_ITEM_TBL_AGD_004_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "277": {
+   "id": "BLD_ITEM_TBL_AGD_004_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "278": {
+   "id": "BLD_ITEM_TBL_AGD_004_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "279": {
+   "id": "BLD_ITEM_TBL_AGD_004_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "280": {
+   "id": "BLD_ITEM_TBL_AGD_004_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "281": {
+   "id": "BLD_ITEM_TBL_AGD_004_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "282": {
+   "id": "BLD_ITEM_TBL_AGD_004_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "283": {
+   "id": "BLD_ITEM_TBL_AGD_004_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "284": {
+   "id": "BLD_ITEM_TBL_AGD_004_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "285": {
+   "id": "BLD_ITEM_TBL_AGD_004_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "286": {
+   "id": "BLD_ITEM_TBL_AGD_004_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "287": {
+   "id": "BLD_ITEM_TBL_AGD_004_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "288": {
+   "id": "BLD_ITEM_TBL_AGD_004_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "289": {
+   "id": "BLD_ITEM_TBL_AGD_004_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "290": {
+   "id": "BLD_ITEM_TBL_AGD_004_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "291": {
+   "id": "BLD_ITEM_TBL_AGD_004_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "292": {
+   "id": "BLD_ITEM_TBL_AGD_004_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "293": {
+   "id": "BLD_ITEM_TBL_AGD_004_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "294": {
+   "id": "BLD_ITEM_TBL_AGD_004_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "295": {
+   "id": "BLD_ITEM_TBL_AGD_004_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "296": {
+   "id": "BLD_ITEM_TBL_AGD_005_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "297": {
+   "id": "BLD_ITEM_TBL_AGD_005_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "298": {
+   "id": "BLD_ITEM_TBL_AGD_005_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "299": {
+   "id": "BLD_ITEM_TBL_AGD_005_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "300": {
+   "id": "BLD_ITEM_TBL_AGD_005_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "301": {
+   "id": "BLD_ITEM_TBL_AGD_005_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "302": {
+   "id": "BLD_ITEM_TBL_AGD_005_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "303": {
+   "id": "BLD_ITEM_TBL_AGD_005_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "304": {
+   "id": "BLD_ITEM_TBL_AGD_005_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "305": {
+   "id": "BLD_ITEM_TBL_AGD_005_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "306": {
+   "id": "BLD_ITEM_TBL_AGD_005_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "307": {
+   "id": "BLD_ITEM_TBL_AGD_005_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "308": {
+   "id": "BLD_ITEM_TBL_AGD_005_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "309": {
+   "id": "BLD_ITEM_TBL_AGD_005_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "310": {
+   "id": "BLD_ITEM_TBL_AGD_005_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "311": {
+   "id": "BLD_ITEM_TBL_AGD_005_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "312": {
+   "id": "BLD_ITEM_TBL_AGD_005_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "313": {
+   "id": "BLD_ITEM_TBL_AGD_005_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "314": {
+   "id": "BLD_ITEM_TBL_AGD_005_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "315": {
+   "id": "BLD_ITEM_TBL_AGD_005_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "316": {
+   "id": "BLD_ITEM_TBL_AGD_005_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "317": {
+   "id": "BLD_ITEM_TBL_AGD_005_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "318": {
+   "id": "BLD_ITEM_TBL_AGD_005_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "319": {
+   "id": "BLD_ITEM_TBL_AGD_005_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "320": {
+   "id": "BLD_ITEM_TBL_AGD_005_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "321": {
+   "id": "BLD_ITEM_TBL_AGD_005_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "322": {
+   "id": "BLD_ITEM_TBL_AGD_005_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "323": {
+   "id": "BLD_ITEM_TBL_AGD_005_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "324": {
+   "id": "BLD_ITEM_TBL_AGD_005_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "325": {
+   "id": "BLD_ITEM_TBL_AGD_005_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "326": {
+   "id": "BLD_ITEM_TBL_NERV_001_015",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "327": {
+   "id": "BLD_ITEM_TBL_NERV_001_015",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "328": {
+   "id": "BLD_ITEM_TBL_NERV_001_016",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "329": {
+   "id": "BLD_ITEM_TBL_NERV_001_016",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "330": {
+   "id": "BLD_ITEM_TBL_NERV_001_017",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "331": {
+   "id": "BLD_ITEM_TBL_NERV_001_017",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "332": {
+   "id": "BLD_ITEM_TBL_DRM_009_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "333": {
+   "id": "BLD_ITEM_TBL_DRM_009_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "334": {
+   "id": "BLD_ITEM_TBL_DRM_009_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "335": {
+   "id": "BLD_ITEM_TBL_DRM_010_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "336": {
+   "id": "BLD_ITEM_TBL_DRM_010_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "337": {
+   "id": "BLD_ITEM_TBL_DRM_010_001",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 4000
+  },
+  "338": {
+   "id": "BLD_ITEM_TBL_DRM_010_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 5000
+  },
+  "339": {
+   "id": "BLD_ITEM_TBL_DRM_010_001",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "340": {
+   "id": "BLD_ITEM_TBL_DRM_011_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "341": {
+   "id": "BLD_ITEM_TBL_DRM_011_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "342": {
+   "id": "BLD_ITEM_TBL_DRM_011_001",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 4000
+  },
+  "343": {
+   "id": "BLD_ITEM_TBL_DRM_011_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 5000
+  },
+  "344": {
+   "id": "BLD_ITEM_TBL_DRM_011_001",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "345": {
+   "id": "BLD_ITEM_TBL_DRM_012_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "346": {
+   "id": "BLD_ITEM_TBL_DRM_012_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "347": {
+   "id": "BLD_ITEM_TBL_DRM_012_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "348": {
+   "id": "BLD_ITEM_TBL_DRM_013_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "349": {
+   "id": "BLD_ITEM_TBL_DRM_013_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "350": {
+   "id": "BLD_ITEM_TBL_DRM_013_001",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 4000
+  },
+  "351": {
+   "id": "BLD_ITEM_TBL_DRM_013_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 5000
+  },
+  "352": {
+   "id": "BLD_ITEM_TBL_DRM_013_001",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "353": {
+   "id": "BLD_ITEM_TBL_DRM_014_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "354": {
+   "id": "BLD_ITEM_TBL_DRM_014_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 5000
+  },
+  "355": {
+   "id": "BLD_ITEM_TBL_DRM_014_001",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 4000
+  },
+  "356": {
+   "id": "BLD_ITEM_TBL_DRM_014_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 5000
+  },
+  "357": {
+   "id": "BLD_ITEM_TBL_DRM_014_001",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "358": {
+   "id": "BLD_ITEM_TBL_DEF_006_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "359": {
+   "id": "BLD_ITEM_TBL_DEF_006_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "360": {
+   "id": "BLD_ITEM_TBL_DEF_006_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "361": {
+   "id": "BLD_ITEM_TBL_DEF_006_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "362": {
+   "id": "BLD_ITEM_TBL_DEF_006_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "363": {
+   "id": "BLD_ITEM_TBL_DEF_006_002",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "364": {
+   "id": "BLD_ITEM_TBL_DEF_006_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "365": {
+   "id": "BLD_ITEM_TBL_DEF_006_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "366": {
+   "id": "BLD_ITEM_TBL_DEF_006_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "367": {
+   "id": "BLD_ITEM_TBL_DEF_006_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1500
+  },
+  "368": {
+   "id": "BLD_ITEM_TBL_DEF_006_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "369": {
+   "id": "BLD_ITEM_TBL_DEF_006_003",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "370": {
+   "id": "BLD_ITEM_TBL_DEF_006_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "371": {
+   "id": "BLD_ITEM_TBL_DEF_006_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 4000
+  },
+  "372": {
+   "id": "BLD_ITEM_TBL_DEF_006_004",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 3000
+  },
+  "373": {
+   "id": "BLD_ITEM_TBL_DEF_006_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4000
+  },
+  "374": {
+   "id": "BLD_ITEM_TBL_DEF_006_004",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 1500
+  },
+  "375": {
+   "id": "BLD_ITEM_TBL_DEF_006_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "376": {
+   "id": "BLD_ITEM_TBL_DEF_006_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 7000
+  },
+  "377": {
+   "id": "BLD_ITEM_TBL_DEF_006_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 5000
+  },
+  "378": {
+   "id": "BLD_ITEM_TBL_DEF_006_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 7000
+  },
+  "379": {
+   "id": "BLD_ITEM_TBL_DEF_006_005",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "380": {
+   "id": "BLD_ITEM_TBL_DEF_007_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "381": {
+   "id": "BLD_ITEM_TBL_DEF_007_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "382": {
+   "id": "BLD_ITEM_TBL_DEF_007_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "383": {
+   "id": "BLD_ITEM_TBL_DEF_007_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "384": {
+   "id": "BLD_ITEM_TBL_DEF_007_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "385": {
+   "id": "BLD_ITEM_TBL_DEF_007_002",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "386": {
+   "id": "BLD_ITEM_TBL_DEF_007_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "387": {
+   "id": "BLD_ITEM_TBL_DEF_007_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "388": {
+   "id": "BLD_ITEM_TBL_DEF_007_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "389": {
+   "id": "BLD_ITEM_TBL_DEF_007_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1500
+  },
+  "390": {
+   "id": "BLD_ITEM_TBL_DEF_007_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "391": {
+   "id": "BLD_ITEM_TBL_DEF_007_003",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "392": {
+   "id": "BLD_ITEM_TBL_DEF_007_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "393": {
+   "id": "BLD_ITEM_TBL_DEF_007_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 4000
+  },
+  "394": {
+   "id": "BLD_ITEM_TBL_DEF_007_004",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 3000
+  },
+  "395": {
+   "id": "BLD_ITEM_TBL_DEF_007_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4000
+  },
+  "396": {
+   "id": "BLD_ITEM_TBL_DEF_007_004",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 1500
+  },
+  "397": {
+   "id": "BLD_ITEM_TBL_DEF_007_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "398": {
+   "id": "BLD_ITEM_TBL_DEF_007_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 7000
+  },
+  "399": {
+   "id": "BLD_ITEM_TBL_DEF_007_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 5000
+  },
+  "400": {
+   "id": "BLD_ITEM_TBL_DEF_007_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 7000
+  },
+  "401": {
+   "id": "BLD_ITEM_TBL_DEF_007_005",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "402": {
+   "id": "BLD_ITEM_TBL_AGD_008_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "403": {
+   "id": "BLD_ITEM_TBL_AGD_008_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "404": {
+   "id": "BLD_ITEM_TBL_AGD_008_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "405": {
+   "id": "BLD_ITEM_TBL_AGD_008_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "406": {
+   "id": "BLD_ITEM_TBL_AGD_008_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "407": {
+   "id": "BLD_ITEM_TBL_AGD_008_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "408": {
+   "id": "BLD_ITEM_TBL_AGD_008_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "409": {
+   "id": "BLD_ITEM_TBL_AGD_008_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "410": {
+   "id": "BLD_ITEM_TBL_AGD_008_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "411": {
+   "id": "BLD_ITEM_TBL_AGD_008_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "412": {
+   "id": "BLD_ITEM_TBL_AGD_008_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "413": {
+   "id": "BLD_ITEM_TBL_AGD_008_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "414": {
+   "id": "BLD_ITEM_TBL_AGD_008_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "415": {
+   "id": "BLD_ITEM_TBL_AGD_008_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "416": {
+   "id": "BLD_ITEM_TBL_AGD_008_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "417": {
+   "id": "BLD_ITEM_TBL_AGD_008_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "418": {
+   "id": "BLD_ITEM_TBL_AGD_008_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "419": {
+   "id": "BLD_ITEM_TBL_AGD_008_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "420": {
+   "id": "BLD_ITEM_TBL_AGD_008_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "421": {
+   "id": "BLD_ITEM_TBL_AGD_008_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "422": {
+   "id": "BLD_ITEM_TBL_AGD_008_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "423": {
+   "id": "BLD_ITEM_TBL_AGD_008_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "424": {
+   "id": "BLD_ITEM_TBL_AGD_008_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "425": {
+   "id": "BLD_ITEM_TBL_AGD_008_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "426": {
+   "id": "BLD_ITEM_TBL_AGD_008_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "427": {
+   "id": "BLD_ITEM_TBL_AGD_008_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "428": {
+   "id": "BLD_ITEM_TBL_AGD_008_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "429": {
+   "id": "BLD_ITEM_TBL_AGD_008_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "430": {
+   "id": "BLD_ITEM_TBL_AGD_008_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "431": {
+   "id": "BLD_ITEM_TBL_AGD_008_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "432": {
+   "id": "BLD_ITEM_TBL_AGD_009_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "433": {
+   "id": "BLD_ITEM_TBL_AGD_009_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "434": {
+   "id": "BLD_ITEM_TBL_AGD_009_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "435": {
+   "id": "BLD_ITEM_TBL_AGD_009_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "436": {
+   "id": "BLD_ITEM_TBL_AGD_009_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "437": {
+   "id": "BLD_ITEM_TBL_AGD_009_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "438": {
+   "id": "BLD_ITEM_TBL_AGD_009_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "439": {
+   "id": "BLD_ITEM_TBL_AGD_009_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "440": {
+   "id": "BLD_ITEM_TBL_AGD_009_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "441": {
+   "id": "BLD_ITEM_TBL_AGD_009_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "442": {
+   "id": "BLD_ITEM_TBL_AGD_009_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "443": {
+   "id": "BLD_ITEM_TBL_AGD_009_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "444": {
+   "id": "BLD_ITEM_TBL_AGD_009_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "445": {
+   "id": "BLD_ITEM_TBL_AGD_009_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "446": {
+   "id": "BLD_ITEM_TBL_AGD_009_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "447": {
+   "id": "BLD_ITEM_TBL_AGD_009_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "448": {
+   "id": "BLD_ITEM_TBL_AGD_009_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "449": {
+   "id": "BLD_ITEM_TBL_AGD_009_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "450": {
+   "id": "BLD_ITEM_TBL_AGD_009_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "451": {
+   "id": "BLD_ITEM_TBL_AGD_009_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "452": {
+   "id": "BLD_ITEM_TBL_AGD_009_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "453": {
+   "id": "BLD_ITEM_TBL_AGD_009_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "454": {
+   "id": "BLD_ITEM_TBL_AGD_009_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "455": {
+   "id": "BLD_ITEM_TBL_AGD_009_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "456": {
+   "id": "BLD_ITEM_TBL_AGD_009_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "457": {
+   "id": "BLD_ITEM_TBL_AGD_009_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "458": {
+   "id": "BLD_ITEM_TBL_AGD_009_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "459": {
+   "id": "BLD_ITEM_TBL_AGD_009_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "460": {
+   "id": "BLD_ITEM_TBL_AGD_009_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "461": {
+   "id": "BLD_ITEM_TBL_AGD_009_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "462": {
+   "id": "BLD_ITEM_TBL_DEF_008_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "463": {
+   "id": "BLD_ITEM_TBL_DEF_008_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1000
+  },
+  "464": {
+   "id": "BLD_ITEM_TBL_DEF_008_001",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 500
+  },
+  "465": {
+   "id": "BLD_ITEM_TBL_DEF_008_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "466": {
+   "id": "BLD_ITEM_TBL_DEF_008_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "467": {
+   "id": "BLD_ITEM_TBL_DEF_008_002",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "468": {
+   "id": "BLD_ITEM_TBL_DEF_008_002",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "469": {
+   "id": "BLD_ITEM_TBL_DEF_008_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "470": {
+   "id": "BLD_ITEM_TBL_DEF_008_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "471": {
+   "id": "BLD_ITEM_TBL_DEF_008_003",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1500
+  },
+  "472": {
+   "id": "BLD_ITEM_TBL_DEF_008_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "473": {
+   "id": "BLD_ITEM_TBL_DEF_008_003",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 500
+  },
+  "474": {
+   "id": "BLD_ITEM_TBL_DEF_008_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "475": {
+   "id": "BLD_ITEM_TBL_DEF_008_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 4000
+  },
+  "476": {
+   "id": "BLD_ITEM_TBL_DEF_008_004",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 3000
+  },
+  "477": {
+   "id": "BLD_ITEM_TBL_DEF_008_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 4000
+  },
+  "478": {
+   "id": "BLD_ITEM_TBL_DEF_008_004",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 1500
+  },
+  "479": {
+   "id": "BLD_ITEM_TBL_DEF_008_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 750
+  },
+  "480": {
+   "id": "BLD_ITEM_TBL_DEF_008_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 7000
+  },
+  "481": {
+   "id": "BLD_ITEM_TBL_DEF_008_005",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 5000
+  },
+  "482": {
+   "id": "BLD_ITEM_TBL_DEF_008_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 7000
+  },
+  "483": {
+   "id": "BLD_ITEM_TBL_DEF_008_005",
+   "item_id": "ITM_BLM_002_002",
+   "quantity": 3000
+  },
+  "484": {
+   "id": "BLD_ITEM_TBL_AGD_010_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "485": {
+   "id": "BLD_ITEM_TBL_AGD_010_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "486": {
+   "id": "BLD_ITEM_TBL_AGD_010_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "487": {
+   "id": "BLD_ITEM_TBL_AGD_010_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "488": {
+   "id": "BLD_ITEM_TBL_AGD_010_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "489": {
+   "id": "BLD_ITEM_TBL_AGD_010_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "490": {
+   "id": "BLD_ITEM_TBL_AGD_010_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "491": {
+   "id": "BLD_ITEM_TBL_AGD_010_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "492": {
+   "id": "BLD_ITEM_TBL_AGD_010_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "493": {
+   "id": "BLD_ITEM_TBL_AGD_010_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "494": {
+   "id": "BLD_ITEM_TBL_AGD_010_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "495": {
+   "id": "BLD_ITEM_TBL_AGD_010_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "496": {
+   "id": "BLD_ITEM_TBL_AGD_010_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "497": {
+   "id": "BLD_ITEM_TBL_AGD_010_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "498": {
+   "id": "BLD_ITEM_TBL_AGD_010_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "499": {
+   "id": "BLD_ITEM_TBL_AGD_010_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "500": {
+   "id": "BLD_ITEM_TBL_AGD_010_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "501": {
+   "id": "BLD_ITEM_TBL_AGD_010_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "502": {
+   "id": "BLD_ITEM_TBL_AGD_010_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "503": {
+   "id": "BLD_ITEM_TBL_AGD_010_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "504": {
+   "id": "BLD_ITEM_TBL_AGD_010_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "505": {
+   "id": "BLD_ITEM_TBL_AGD_010_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "506": {
+   "id": "BLD_ITEM_TBL_AGD_010_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "507": {
+   "id": "BLD_ITEM_TBL_AGD_010_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "508": {
+   "id": "BLD_ITEM_TBL_AGD_010_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "509": {
+   "id": "BLD_ITEM_TBL_AGD_010_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "510": {
+   "id": "BLD_ITEM_TBL_AGD_010_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "511": {
+   "id": "BLD_ITEM_TBL_AGD_010_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "512": {
+   "id": "BLD_ITEM_TBL_AGD_010_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "513": {
+   "id": "BLD_ITEM_TBL_AGD_010_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "514": {
+   "id": "BLD_ITEM_TBL_AGD_011_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "515": {
+   "id": "BLD_ITEM_TBL_AGD_011_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "516": {
+   "id": "BLD_ITEM_TBL_AGD_011_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "517": {
+   "id": "BLD_ITEM_TBL_AGD_011_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "518": {
+   "id": "BLD_ITEM_TBL_AGD_011_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "519": {
+   "id": "BLD_ITEM_TBL_AGD_011_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "520": {
+   "id": "BLD_ITEM_TBL_AGD_011_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "521": {
+   "id": "BLD_ITEM_TBL_AGD_011_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "522": {
+   "id": "BLD_ITEM_TBL_AGD_011_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "523": {
+   "id": "BLD_ITEM_TBL_AGD_011_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "524": {
+   "id": "BLD_ITEM_TBL_AGD_011_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "525": {
+   "id": "BLD_ITEM_TBL_AGD_011_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "526": {
+   "id": "BLD_ITEM_TBL_AGD_011_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "527": {
+   "id": "BLD_ITEM_TBL_AGD_011_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "528": {
+   "id": "BLD_ITEM_TBL_AGD_011_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "529": {
+   "id": "BLD_ITEM_TBL_AGD_011_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "530": {
+   "id": "BLD_ITEM_TBL_AGD_011_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "531": {
+   "id": "BLD_ITEM_TBL_AGD_011_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "532": {
+   "id": "BLD_ITEM_TBL_AGD_011_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "533": {
+   "id": "BLD_ITEM_TBL_AGD_011_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "534": {
+   "id": "BLD_ITEM_TBL_AGD_011_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "535": {
+   "id": "BLD_ITEM_TBL_AGD_011_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "536": {
+   "id": "BLD_ITEM_TBL_AGD_011_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "537": {
+   "id": "BLD_ITEM_TBL_AGD_011_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "538": {
+   "id": "BLD_ITEM_TBL_AGD_011_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "539": {
+   "id": "BLD_ITEM_TBL_AGD_011_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "540": {
+   "id": "BLD_ITEM_TBL_AGD_011_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "541": {
+   "id": "BLD_ITEM_TBL_AGD_011_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "542": {
+   "id": "BLD_ITEM_TBL_AGD_011_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "543": {
+   "id": "BLD_ITEM_TBL_AGD_011_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "544": {
+   "id": "BLD_ITEM_TBL_AGD_012_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "545": {
+   "id": "BLD_ITEM_TBL_AGD_012_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "546": {
+   "id": "BLD_ITEM_TBL_AGD_012_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "547": {
+   "id": "BLD_ITEM_TBL_AGD_012_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "548": {
+   "id": "BLD_ITEM_TBL_AGD_012_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "549": {
+   "id": "BLD_ITEM_TBL_AGD_012_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "550": {
+   "id": "BLD_ITEM_TBL_AGD_012_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "551": {
+   "id": "BLD_ITEM_TBL_AGD_012_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "552": {
+   "id": "BLD_ITEM_TBL_AGD_012_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "553": {
+   "id": "BLD_ITEM_TBL_AGD_012_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "554": {
+   "id": "BLD_ITEM_TBL_AGD_012_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "555": {
+   "id": "BLD_ITEM_TBL_AGD_012_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "556": {
+   "id": "BLD_ITEM_TBL_AGD_012_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "557": {
+   "id": "BLD_ITEM_TBL_AGD_012_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "558": {
+   "id": "BLD_ITEM_TBL_AGD_012_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "559": {
+   "id": "BLD_ITEM_TBL_AGD_012_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "560": {
+   "id": "BLD_ITEM_TBL_AGD_012_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "561": {
+   "id": "BLD_ITEM_TBL_AGD_012_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "562": {
+   "id": "BLD_ITEM_TBL_AGD_012_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "563": {
+   "id": "BLD_ITEM_TBL_AGD_012_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "564": {
+   "id": "BLD_ITEM_TBL_AGD_012_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "565": {
+   "id": "BLD_ITEM_TBL_AGD_012_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "566": {
+   "id": "BLD_ITEM_TBL_AGD_012_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "567": {
+   "id": "BLD_ITEM_TBL_AGD_012_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "568": {
+   "id": "BLD_ITEM_TBL_AGD_012_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "569": {
+   "id": "BLD_ITEM_TBL_AGD_012_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "570": {
+   "id": "BLD_ITEM_TBL_AGD_012_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "571": {
+   "id": "BLD_ITEM_TBL_AGD_012_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "572": {
+   "id": "BLD_ITEM_TBL_AGD_012_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "573": {
+   "id": "BLD_ITEM_TBL_AGD_012_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "574": {
+   "id": "BLD_ITEM_TBL_AGD_013_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "575": {
+   "id": "BLD_ITEM_TBL_AGD_013_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "576": {
+   "id": "BLD_ITEM_TBL_AGD_013_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "577": {
+   "id": "BLD_ITEM_TBL_AGD_013_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "578": {
+   "id": "BLD_ITEM_TBL_AGD_013_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "579": {
+   "id": "BLD_ITEM_TBL_AGD_013_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "580": {
+   "id": "BLD_ITEM_TBL_AGD_013_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "581": {
+   "id": "BLD_ITEM_TBL_AGD_013_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "582": {
+   "id": "BLD_ITEM_TBL_AGD_013_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "583": {
+   "id": "BLD_ITEM_TBL_AGD_013_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "584": {
+   "id": "BLD_ITEM_TBL_AGD_013_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "585": {
+   "id": "BLD_ITEM_TBL_AGD_013_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "586": {
+   "id": "BLD_ITEM_TBL_AGD_013_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "587": {
+   "id": "BLD_ITEM_TBL_AGD_013_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "588": {
+   "id": "BLD_ITEM_TBL_AGD_013_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "589": {
+   "id": "BLD_ITEM_TBL_AGD_013_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "590": {
+   "id": "BLD_ITEM_TBL_AGD_013_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "591": {
+   "id": "BLD_ITEM_TBL_AGD_013_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "592": {
+   "id": "BLD_ITEM_TBL_AGD_013_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "593": {
+   "id": "BLD_ITEM_TBL_AGD_013_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "594": {
+   "id": "BLD_ITEM_TBL_AGD_013_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "595": {
+   "id": "BLD_ITEM_TBL_AGD_013_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "596": {
+   "id": "BLD_ITEM_TBL_AGD_013_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "597": {
+   "id": "BLD_ITEM_TBL_AGD_013_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "598": {
+   "id": "BLD_ITEM_TBL_AGD_013_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "599": {
+   "id": "BLD_ITEM_TBL_AGD_013_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "600": {
+   "id": "BLD_ITEM_TBL_AGD_013_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "601": {
+   "id": "BLD_ITEM_TBL_AGD_013_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "602": {
+   "id": "BLD_ITEM_TBL_AGD_013_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "603": {
+   "id": "BLD_ITEM_TBL_AGD_013_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "604": {
+   "id": "BLD_ITEM_TBL_AGD_014_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "605": {
+   "id": "BLD_ITEM_TBL_AGD_014_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "606": {
+   "id": "BLD_ITEM_TBL_AGD_014_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "607": {
+   "id": "BLD_ITEM_TBL_AGD_014_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "608": {
+   "id": "BLD_ITEM_TBL_AGD_014_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "609": {
+   "id": "BLD_ITEM_TBL_AGD_014_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "610": {
+   "id": "BLD_ITEM_TBL_AGD_014_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "611": {
+   "id": "BLD_ITEM_TBL_AGD_014_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "612": {
+   "id": "BLD_ITEM_TBL_AGD_014_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "613": {
+   "id": "BLD_ITEM_TBL_AGD_014_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "614": {
+   "id": "BLD_ITEM_TBL_AGD_014_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "615": {
+   "id": "BLD_ITEM_TBL_AGD_014_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "616": {
+   "id": "BLD_ITEM_TBL_AGD_014_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "617": {
+   "id": "BLD_ITEM_TBL_AGD_014_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "618": {
+   "id": "BLD_ITEM_TBL_AGD_014_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "619": {
+   "id": "BLD_ITEM_TBL_AGD_014_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "620": {
+   "id": "BLD_ITEM_TBL_AGD_014_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "621": {
+   "id": "BLD_ITEM_TBL_AGD_014_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "622": {
+   "id": "BLD_ITEM_TBL_AGD_014_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "623": {
+   "id": "BLD_ITEM_TBL_AGD_014_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "624": {
+   "id": "BLD_ITEM_TBL_AGD_014_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "625": {
+   "id": "BLD_ITEM_TBL_AGD_014_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "626": {
+   "id": "BLD_ITEM_TBL_AGD_014_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "627": {
+   "id": "BLD_ITEM_TBL_AGD_014_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "628": {
+   "id": "BLD_ITEM_TBL_AGD_014_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "629": {
+   "id": "BLD_ITEM_TBL_AGD_014_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "630": {
+   "id": "BLD_ITEM_TBL_AGD_014_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "631": {
+   "id": "BLD_ITEM_TBL_AGD_014_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "632": {
+   "id": "BLD_ITEM_TBL_AGD_014_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "633": {
+   "id": "BLD_ITEM_TBL_AGD_014_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "634": {
+   "id": "BLD_ITEM_TBL_AGD_015_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "635": {
+   "id": "BLD_ITEM_TBL_AGD_015_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "636": {
+   "id": "BLD_ITEM_TBL_AGD_015_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "637": {
+   "id": "BLD_ITEM_TBL_AGD_015_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "638": {
+   "id": "BLD_ITEM_TBL_AGD_015_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "639": {
+   "id": "BLD_ITEM_TBL_AGD_015_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "640": {
+   "id": "BLD_ITEM_TBL_AGD_015_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "641": {
+   "id": "BLD_ITEM_TBL_AGD_015_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "642": {
+   "id": "BLD_ITEM_TBL_AGD_015_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "643": {
+   "id": "BLD_ITEM_TBL_AGD_015_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "644": {
+   "id": "BLD_ITEM_TBL_AGD_015_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "645": {
+   "id": "BLD_ITEM_TBL_AGD_015_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "646": {
+   "id": "BLD_ITEM_TBL_AGD_015_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "647": {
+   "id": "BLD_ITEM_TBL_AGD_015_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "648": {
+   "id": "BLD_ITEM_TBL_AGD_015_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "649": {
+   "id": "BLD_ITEM_TBL_AGD_015_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "650": {
+   "id": "BLD_ITEM_TBL_AGD_015_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "651": {
+   "id": "BLD_ITEM_TBL_AGD_015_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "652": {
+   "id": "BLD_ITEM_TBL_AGD_015_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "653": {
+   "id": "BLD_ITEM_TBL_AGD_015_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "654": {
+   "id": "BLD_ITEM_TBL_AGD_015_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "655": {
+   "id": "BLD_ITEM_TBL_AGD_015_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "656": {
+   "id": "BLD_ITEM_TBL_AGD_015_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "657": {
+   "id": "BLD_ITEM_TBL_AGD_015_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "658": {
+   "id": "BLD_ITEM_TBL_AGD_015_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "659": {
+   "id": "BLD_ITEM_TBL_AGD_015_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "660": {
+   "id": "BLD_ITEM_TBL_AGD_015_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "661": {
+   "id": "BLD_ITEM_TBL_AGD_015_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "662": {
+   "id": "BLD_ITEM_TBL_AGD_015_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "663": {
+   "id": "BLD_ITEM_TBL_AGD_015_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "664": {
+   "id": "BLD_ITEM_TBL_AGD_016_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "665": {
+   "id": "BLD_ITEM_TBL_AGD_016_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "666": {
+   "id": "BLD_ITEM_TBL_AGD_016_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "667": {
+   "id": "BLD_ITEM_TBL_AGD_016_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "668": {
+   "id": "BLD_ITEM_TBL_AGD_016_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "669": {
+   "id": "BLD_ITEM_TBL_AGD_016_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "670": {
+   "id": "BLD_ITEM_TBL_AGD_016_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "671": {
+   "id": "BLD_ITEM_TBL_AGD_016_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "672": {
+   "id": "BLD_ITEM_TBL_AGD_016_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "673": {
+   "id": "BLD_ITEM_TBL_AGD_016_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "674": {
+   "id": "BLD_ITEM_TBL_AGD_016_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "675": {
+   "id": "BLD_ITEM_TBL_AGD_016_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "676": {
+   "id": "BLD_ITEM_TBL_AGD_016_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "677": {
+   "id": "BLD_ITEM_TBL_AGD_016_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "678": {
+   "id": "BLD_ITEM_TBL_AGD_016_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "679": {
+   "id": "BLD_ITEM_TBL_AGD_016_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "680": {
+   "id": "BLD_ITEM_TBL_AGD_016_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "681": {
+   "id": "BLD_ITEM_TBL_AGD_016_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "682": {
+   "id": "BLD_ITEM_TBL_AGD_016_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "683": {
+   "id": "BLD_ITEM_TBL_AGD_016_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "684": {
+   "id": "BLD_ITEM_TBL_AGD_016_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "685": {
+   "id": "BLD_ITEM_TBL_AGD_016_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "686": {
+   "id": "BLD_ITEM_TBL_AGD_016_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "687": {
+   "id": "BLD_ITEM_TBL_AGD_016_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "688": {
+   "id": "BLD_ITEM_TBL_AGD_016_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "689": {
+   "id": "BLD_ITEM_TBL_AGD_016_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "690": {
+   "id": "BLD_ITEM_TBL_AGD_016_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "691": {
+   "id": "BLD_ITEM_TBL_AGD_016_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "692": {
+   "id": "BLD_ITEM_TBL_AGD_016_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "693": {
+   "id": "BLD_ITEM_TBL_AGD_016_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "694": {
+   "id": "BLD_ITEM_TBL_AGD_017_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "695": {
+   "id": "BLD_ITEM_TBL_AGD_017_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "696": {
+   "id": "BLD_ITEM_TBL_AGD_017_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "697": {
+   "id": "BLD_ITEM_TBL_AGD_017_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "698": {
+   "id": "BLD_ITEM_TBL_AGD_017_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "699": {
+   "id": "BLD_ITEM_TBL_AGD_017_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "700": {
+   "id": "BLD_ITEM_TBL_AGD_017_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "701": {
+   "id": "BLD_ITEM_TBL_AGD_017_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "702": {
+   "id": "BLD_ITEM_TBL_AGD_017_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "703": {
+   "id": "BLD_ITEM_TBL_AGD_017_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "704": {
+   "id": "BLD_ITEM_TBL_AGD_017_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "705": {
+   "id": "BLD_ITEM_TBL_AGD_017_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "706": {
+   "id": "BLD_ITEM_TBL_AGD_017_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "707": {
+   "id": "BLD_ITEM_TBL_AGD_017_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "708": {
+   "id": "BLD_ITEM_TBL_AGD_017_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "709": {
+   "id": "BLD_ITEM_TBL_AGD_017_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "710": {
+   "id": "BLD_ITEM_TBL_AGD_017_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "711": {
+   "id": "BLD_ITEM_TBL_AGD_017_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "712": {
+   "id": "BLD_ITEM_TBL_AGD_017_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "713": {
+   "id": "BLD_ITEM_TBL_AGD_017_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "714": {
+   "id": "BLD_ITEM_TBL_AGD_017_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "715": {
+   "id": "BLD_ITEM_TBL_AGD_017_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "716": {
+   "id": "BLD_ITEM_TBL_AGD_017_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "717": {
+   "id": "BLD_ITEM_TBL_AGD_017_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "718": {
+   "id": "BLD_ITEM_TBL_AGD_017_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "719": {
+   "id": "BLD_ITEM_TBL_AGD_017_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "720": {
+   "id": "BLD_ITEM_TBL_AGD_017_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "721": {
+   "id": "BLD_ITEM_TBL_AGD_017_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "722": {
+   "id": "BLD_ITEM_TBL_AGD_017_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "723": {
+   "id": "BLD_ITEM_TBL_AGD_017_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "724": {
+   "id": "BLD_ITEM_TBL_AGD_018_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "725": {
+   "id": "BLD_ITEM_TBL_AGD_018_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "726": {
+   "id": "BLD_ITEM_TBL_AGD_018_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "727": {
+   "id": "BLD_ITEM_TBL_AGD_018_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "728": {
+   "id": "BLD_ITEM_TBL_AGD_018_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "729": {
+   "id": "BLD_ITEM_TBL_AGD_018_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "730": {
+   "id": "BLD_ITEM_TBL_AGD_018_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "731": {
+   "id": "BLD_ITEM_TBL_AGD_018_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "732": {
+   "id": "BLD_ITEM_TBL_AGD_018_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "733": {
+   "id": "BLD_ITEM_TBL_AGD_018_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "734": {
+   "id": "BLD_ITEM_TBL_AGD_018_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "735": {
+   "id": "BLD_ITEM_TBL_AGD_018_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "736": {
+   "id": "BLD_ITEM_TBL_AGD_018_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "737": {
+   "id": "BLD_ITEM_TBL_AGD_018_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "738": {
+   "id": "BLD_ITEM_TBL_AGD_018_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "739": {
+   "id": "BLD_ITEM_TBL_AGD_018_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "740": {
+   "id": "BLD_ITEM_TBL_AGD_018_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "741": {
+   "id": "BLD_ITEM_TBL_AGD_018_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "742": {
+   "id": "BLD_ITEM_TBL_AGD_018_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "743": {
+   "id": "BLD_ITEM_TBL_AGD_018_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "744": {
+   "id": "BLD_ITEM_TBL_AGD_018_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "745": {
+   "id": "BLD_ITEM_TBL_AGD_018_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "746": {
+   "id": "BLD_ITEM_TBL_AGD_018_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "747": {
+   "id": "BLD_ITEM_TBL_AGD_018_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "748": {
+   "id": "BLD_ITEM_TBL_AGD_018_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "749": {
+   "id": "BLD_ITEM_TBL_AGD_018_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "750": {
+   "id": "BLD_ITEM_TBL_AGD_018_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "751": {
+   "id": "BLD_ITEM_TBL_AGD_018_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "752": {
+   "id": "BLD_ITEM_TBL_AGD_018_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "753": {
+   "id": "BLD_ITEM_TBL_AGD_018_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "754": {
+   "id": "BLD_ITEM_TBL_AGD_019_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "755": {
+   "id": "BLD_ITEM_TBL_AGD_019_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "756": {
+   "id": "BLD_ITEM_TBL_AGD_019_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "757": {
+   "id": "BLD_ITEM_TBL_AGD_019_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "758": {
+   "id": "BLD_ITEM_TBL_AGD_019_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "759": {
+   "id": "BLD_ITEM_TBL_AGD_019_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "760": {
+   "id": "BLD_ITEM_TBL_AGD_019_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "761": {
+   "id": "BLD_ITEM_TBL_AGD_019_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "762": {
+   "id": "BLD_ITEM_TBL_AGD_019_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "763": {
+   "id": "BLD_ITEM_TBL_AGD_019_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "764": {
+   "id": "BLD_ITEM_TBL_AGD_019_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "765": {
+   "id": "BLD_ITEM_TBL_AGD_019_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "766": {
+   "id": "BLD_ITEM_TBL_AGD_019_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "767": {
+   "id": "BLD_ITEM_TBL_AGD_019_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "768": {
+   "id": "BLD_ITEM_TBL_AGD_019_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "769": {
+   "id": "BLD_ITEM_TBL_AGD_019_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "770": {
+   "id": "BLD_ITEM_TBL_AGD_019_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "771": {
+   "id": "BLD_ITEM_TBL_AGD_019_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "772": {
+   "id": "BLD_ITEM_TBL_AGD_019_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "773": {
+   "id": "BLD_ITEM_TBL_AGD_019_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "774": {
+   "id": "BLD_ITEM_TBL_AGD_019_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "775": {
+   "id": "BLD_ITEM_TBL_AGD_019_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "776": {
+   "id": "BLD_ITEM_TBL_AGD_019_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "777": {
+   "id": "BLD_ITEM_TBL_AGD_019_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "778": {
+   "id": "BLD_ITEM_TBL_AGD_019_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "779": {
+   "id": "BLD_ITEM_TBL_AGD_019_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "780": {
+   "id": "BLD_ITEM_TBL_AGD_019_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "781": {
+   "id": "BLD_ITEM_TBL_AGD_019_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "782": {
+   "id": "BLD_ITEM_TBL_AGD_019_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "783": {
+   "id": "BLD_ITEM_TBL_AGD_019_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "784": {
+   "id": "BLD_ITEM_TBL_AGD_020_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "785": {
+   "id": "BLD_ITEM_TBL_AGD_020_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "786": {
+   "id": "BLD_ITEM_TBL_AGD_020_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "787": {
+   "id": "BLD_ITEM_TBL_AGD_020_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "788": {
+   "id": "BLD_ITEM_TBL_AGD_020_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "789": {
+   "id": "BLD_ITEM_TBL_AGD_020_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "790": {
+   "id": "BLD_ITEM_TBL_AGD_020_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "791": {
+   "id": "BLD_ITEM_TBL_AGD_020_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "792": {
+   "id": "BLD_ITEM_TBL_AGD_020_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "793": {
+   "id": "BLD_ITEM_TBL_AGD_020_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "794": {
+   "id": "BLD_ITEM_TBL_AGD_020_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "795": {
+   "id": "BLD_ITEM_TBL_AGD_020_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "796": {
+   "id": "BLD_ITEM_TBL_AGD_020_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "797": {
+   "id": "BLD_ITEM_TBL_AGD_020_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "798": {
+   "id": "BLD_ITEM_TBL_AGD_020_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "799": {
+   "id": "BLD_ITEM_TBL_AGD_020_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "800": {
+   "id": "BLD_ITEM_TBL_AGD_020_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "801": {
+   "id": "BLD_ITEM_TBL_AGD_020_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "802": {
+   "id": "BLD_ITEM_TBL_AGD_020_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "803": {
+   "id": "BLD_ITEM_TBL_AGD_020_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "804": {
+   "id": "BLD_ITEM_TBL_AGD_020_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "805": {
+   "id": "BLD_ITEM_TBL_AGD_020_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "806": {
+   "id": "BLD_ITEM_TBL_AGD_020_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "807": {
+   "id": "BLD_ITEM_TBL_AGD_020_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "808": {
+   "id": "BLD_ITEM_TBL_AGD_020_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "809": {
+   "id": "BLD_ITEM_TBL_AGD_020_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "810": {
+   "id": "BLD_ITEM_TBL_AGD_020_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "811": {
+   "id": "BLD_ITEM_TBL_AGD_020_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "812": {
+   "id": "BLD_ITEM_TBL_AGD_020_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "813": {
+   "id": "BLD_ITEM_TBL_AGD_020_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "814": {
+   "id": "BLD_ITEM_TBL_AGD_021_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "815": {
+   "id": "BLD_ITEM_TBL_AGD_021_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "816": {
+   "id": "BLD_ITEM_TBL_AGD_021_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "817": {
+   "id": "BLD_ITEM_TBL_AGD_021_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "818": {
+   "id": "BLD_ITEM_TBL_AGD_021_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "819": {
+   "id": "BLD_ITEM_TBL_AGD_021_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "820": {
+   "id": "BLD_ITEM_TBL_AGD_021_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "821": {
+   "id": "BLD_ITEM_TBL_AGD_021_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "822": {
+   "id": "BLD_ITEM_TBL_AGD_021_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "823": {
+   "id": "BLD_ITEM_TBL_AGD_021_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "824": {
+   "id": "BLD_ITEM_TBL_AGD_021_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "825": {
+   "id": "BLD_ITEM_TBL_AGD_021_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "826": {
+   "id": "BLD_ITEM_TBL_AGD_021_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "827": {
+   "id": "BLD_ITEM_TBL_AGD_021_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "828": {
+   "id": "BLD_ITEM_TBL_AGD_021_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "829": {
+   "id": "BLD_ITEM_TBL_AGD_021_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "830": {
+   "id": "BLD_ITEM_TBL_AGD_021_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "831": {
+   "id": "BLD_ITEM_TBL_AGD_021_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "832": {
+   "id": "BLD_ITEM_TBL_AGD_021_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "833": {
+   "id": "BLD_ITEM_TBL_AGD_021_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "834": {
+   "id": "BLD_ITEM_TBL_AGD_021_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "835": {
+   "id": "BLD_ITEM_TBL_AGD_021_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "836": {
+   "id": "BLD_ITEM_TBL_AGD_021_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "837": {
+   "id": "BLD_ITEM_TBL_AGD_021_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "838": {
+   "id": "BLD_ITEM_TBL_AGD_021_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "839": {
+   "id": "BLD_ITEM_TBL_AGD_021_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "840": {
+   "id": "BLD_ITEM_TBL_AGD_021_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "841": {
+   "id": "BLD_ITEM_TBL_AGD_021_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "842": {
+   "id": "BLD_ITEM_TBL_AGD_021_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "843": {
+   "id": "BLD_ITEM_TBL_AGD_021_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "844": {
+   "id": "BLD_ITEM_TBL_AGD_022_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "845": {
+   "id": "BLD_ITEM_TBL_AGD_022_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "846": {
+   "id": "BLD_ITEM_TBL_AGD_022_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "847": {
+   "id": "BLD_ITEM_TBL_AGD_022_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "848": {
+   "id": "BLD_ITEM_TBL_AGD_022_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "849": {
+   "id": "BLD_ITEM_TBL_AGD_022_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "850": {
+   "id": "BLD_ITEM_TBL_AGD_022_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "851": {
+   "id": "BLD_ITEM_TBL_AGD_022_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "852": {
+   "id": "BLD_ITEM_TBL_AGD_022_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "853": {
+   "id": "BLD_ITEM_TBL_AGD_022_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "854": {
+   "id": "BLD_ITEM_TBL_AGD_022_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "855": {
+   "id": "BLD_ITEM_TBL_AGD_022_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "856": {
+   "id": "BLD_ITEM_TBL_AGD_022_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "857": {
+   "id": "BLD_ITEM_TBL_AGD_022_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "858": {
+   "id": "BLD_ITEM_TBL_AGD_022_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "859": {
+   "id": "BLD_ITEM_TBL_AGD_022_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "860": {
+   "id": "BLD_ITEM_TBL_AGD_022_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "861": {
+   "id": "BLD_ITEM_TBL_AGD_022_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "862": {
+   "id": "BLD_ITEM_TBL_AGD_022_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "863": {
+   "id": "BLD_ITEM_TBL_AGD_022_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "864": {
+   "id": "BLD_ITEM_TBL_AGD_022_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "865": {
+   "id": "BLD_ITEM_TBL_AGD_022_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "866": {
+   "id": "BLD_ITEM_TBL_AGD_022_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "867": {
+   "id": "BLD_ITEM_TBL_AGD_022_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "868": {
+   "id": "BLD_ITEM_TBL_AGD_022_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "869": {
+   "id": "BLD_ITEM_TBL_AGD_022_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "870": {
+   "id": "BLD_ITEM_TBL_AGD_022_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "871": {
+   "id": "BLD_ITEM_TBL_AGD_022_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "872": {
+   "id": "BLD_ITEM_TBL_AGD_022_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "873": {
+   "id": "BLD_ITEM_TBL_AGD_022_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "874": {
+   "id": "BLD_ITEM_TBL_AGD_023_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "875": {
+   "id": "BLD_ITEM_TBL_AGD_023_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "876": {
+   "id": "BLD_ITEM_TBL_AGD_023_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "877": {
+   "id": "BLD_ITEM_TBL_AGD_023_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "878": {
+   "id": "BLD_ITEM_TBL_AGD_023_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "879": {
+   "id": "BLD_ITEM_TBL_AGD_023_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "880": {
+   "id": "BLD_ITEM_TBL_AGD_023_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "881": {
+   "id": "BLD_ITEM_TBL_AGD_023_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "882": {
+   "id": "BLD_ITEM_TBL_AGD_023_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "883": {
+   "id": "BLD_ITEM_TBL_AGD_023_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "884": {
+   "id": "BLD_ITEM_TBL_AGD_023_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "885": {
+   "id": "BLD_ITEM_TBL_AGD_023_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "886": {
+   "id": "BLD_ITEM_TBL_AGD_023_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "887": {
+   "id": "BLD_ITEM_TBL_AGD_023_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "888": {
+   "id": "BLD_ITEM_TBL_AGD_023_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "889": {
+   "id": "BLD_ITEM_TBL_AGD_023_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "890": {
+   "id": "BLD_ITEM_TBL_AGD_023_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "891": {
+   "id": "BLD_ITEM_TBL_AGD_023_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "892": {
+   "id": "BLD_ITEM_TBL_AGD_023_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "893": {
+   "id": "BLD_ITEM_TBL_AGD_023_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "894": {
+   "id": "BLD_ITEM_TBL_AGD_023_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "895": {
+   "id": "BLD_ITEM_TBL_AGD_023_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "896": {
+   "id": "BLD_ITEM_TBL_AGD_023_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "897": {
+   "id": "BLD_ITEM_TBL_AGD_023_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "898": {
+   "id": "BLD_ITEM_TBL_AGD_023_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "899": {
+   "id": "BLD_ITEM_TBL_AGD_023_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "900": {
+   "id": "BLD_ITEM_TBL_AGD_023_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "901": {
+   "id": "BLD_ITEM_TBL_AGD_023_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "902": {
+   "id": "BLD_ITEM_TBL_AGD_023_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "903": {
+   "id": "BLD_ITEM_TBL_AGD_023_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "904": {
+   "id": "BLD_ITEM_TBL_AGD_024_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "905": {
+   "id": "BLD_ITEM_TBL_AGD_024_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "906": {
+   "id": "BLD_ITEM_TBL_AGD_024_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "907": {
+   "id": "BLD_ITEM_TBL_AGD_024_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "908": {
+   "id": "BLD_ITEM_TBL_AGD_024_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "909": {
+   "id": "BLD_ITEM_TBL_AGD_024_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "910": {
+   "id": "BLD_ITEM_TBL_AGD_024_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "911": {
+   "id": "BLD_ITEM_TBL_AGD_024_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "912": {
+   "id": "BLD_ITEM_TBL_AGD_024_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "913": {
+   "id": "BLD_ITEM_TBL_AGD_024_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "914": {
+   "id": "BLD_ITEM_TBL_AGD_024_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "915": {
+   "id": "BLD_ITEM_TBL_AGD_024_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "916": {
+   "id": "BLD_ITEM_TBL_AGD_024_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "917": {
+   "id": "BLD_ITEM_TBL_AGD_024_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "918": {
+   "id": "BLD_ITEM_TBL_AGD_024_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "919": {
+   "id": "BLD_ITEM_TBL_AGD_024_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "920": {
+   "id": "BLD_ITEM_TBL_AGD_024_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "921": {
+   "id": "BLD_ITEM_TBL_AGD_024_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "922": {
+   "id": "BLD_ITEM_TBL_AGD_024_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "923": {
+   "id": "BLD_ITEM_TBL_AGD_024_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "924": {
+   "id": "BLD_ITEM_TBL_AGD_024_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "925": {
+   "id": "BLD_ITEM_TBL_AGD_024_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "926": {
+   "id": "BLD_ITEM_TBL_AGD_024_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "927": {
+   "id": "BLD_ITEM_TBL_AGD_024_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "928": {
+   "id": "BLD_ITEM_TBL_AGD_024_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "929": {
+   "id": "BLD_ITEM_TBL_AGD_024_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "930": {
+   "id": "BLD_ITEM_TBL_AGD_024_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "931": {
+   "id": "BLD_ITEM_TBL_AGD_024_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "932": {
+   "id": "BLD_ITEM_TBL_AGD_024_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "933": {
+   "id": "BLD_ITEM_TBL_AGD_024_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "934": {
+   "id": "BLD_ITEM_TBL_AGD_025_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "935": {
+   "id": "BLD_ITEM_TBL_AGD_025_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "936": {
+   "id": "BLD_ITEM_TBL_AGD_025_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "937": {
+   "id": "BLD_ITEM_TBL_AGD_025_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "938": {
+   "id": "BLD_ITEM_TBL_AGD_025_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "939": {
+   "id": "BLD_ITEM_TBL_AGD_025_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "940": {
+   "id": "BLD_ITEM_TBL_AGD_025_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "941": {
+   "id": "BLD_ITEM_TBL_AGD_025_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "942": {
+   "id": "BLD_ITEM_TBL_AGD_025_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "943": {
+   "id": "BLD_ITEM_TBL_AGD_025_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "944": {
+   "id": "BLD_ITEM_TBL_AGD_025_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "945": {
+   "id": "BLD_ITEM_TBL_AGD_025_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "946": {
+   "id": "BLD_ITEM_TBL_AGD_025_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "947": {
+   "id": "BLD_ITEM_TBL_AGD_025_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "948": {
+   "id": "BLD_ITEM_TBL_AGD_025_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "949": {
+   "id": "BLD_ITEM_TBL_AGD_025_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "950": {
+   "id": "BLD_ITEM_TBL_AGD_025_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "951": {
+   "id": "BLD_ITEM_TBL_AGD_025_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "952": {
+   "id": "BLD_ITEM_TBL_AGD_025_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "953": {
+   "id": "BLD_ITEM_TBL_AGD_025_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "954": {
+   "id": "BLD_ITEM_TBL_AGD_025_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "955": {
+   "id": "BLD_ITEM_TBL_AGD_025_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "956": {
+   "id": "BLD_ITEM_TBL_AGD_025_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "957": {
+   "id": "BLD_ITEM_TBL_AGD_025_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "958": {
+   "id": "BLD_ITEM_TBL_AGD_025_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "959": {
+   "id": "BLD_ITEM_TBL_AGD_025_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "960": {
+   "id": "BLD_ITEM_TBL_AGD_025_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "961": {
+   "id": "BLD_ITEM_TBL_AGD_025_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "962": {
+   "id": "BLD_ITEM_TBL_AGD_025_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "963": {
+   "id": "BLD_ITEM_TBL_AGD_025_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "964": {
+   "id": "BLD_ITEM_TBL_AGD_026_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "965": {
+   "id": "BLD_ITEM_TBL_AGD_026_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "966": {
+   "id": "BLD_ITEM_TBL_AGD_026_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "967": {
+   "id": "BLD_ITEM_TBL_AGD_026_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "968": {
+   "id": "BLD_ITEM_TBL_AGD_026_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "969": {
+   "id": "BLD_ITEM_TBL_AGD_026_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "970": {
+   "id": "BLD_ITEM_TBL_AGD_026_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "971": {
+   "id": "BLD_ITEM_TBL_AGD_026_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "972": {
+   "id": "BLD_ITEM_TBL_AGD_026_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "973": {
+   "id": "BLD_ITEM_TBL_AGD_026_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "974": {
+   "id": "BLD_ITEM_TBL_AGD_026_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "975": {
+   "id": "BLD_ITEM_TBL_AGD_026_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "976": {
+   "id": "BLD_ITEM_TBL_AGD_026_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "977": {
+   "id": "BLD_ITEM_TBL_AGD_026_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "978": {
+   "id": "BLD_ITEM_TBL_AGD_026_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "979": {
+   "id": "BLD_ITEM_TBL_AGD_026_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "980": {
+   "id": "BLD_ITEM_TBL_AGD_026_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "981": {
+   "id": "BLD_ITEM_TBL_AGD_026_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "982": {
+   "id": "BLD_ITEM_TBL_AGD_026_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "983": {
+   "id": "BLD_ITEM_TBL_AGD_026_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "984": {
+   "id": "BLD_ITEM_TBL_AGD_026_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "985": {
+   "id": "BLD_ITEM_TBL_AGD_026_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "986": {
+   "id": "BLD_ITEM_TBL_AGD_026_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "987": {
+   "id": "BLD_ITEM_TBL_AGD_026_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "988": {
+   "id": "BLD_ITEM_TBL_AGD_026_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "989": {
+   "id": "BLD_ITEM_TBL_AGD_026_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "990": {
+   "id": "BLD_ITEM_TBL_AGD_026_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "991": {
+   "id": "BLD_ITEM_TBL_AGD_026_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "992": {
+   "id": "BLD_ITEM_TBL_AGD_026_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "993": {
+   "id": "BLD_ITEM_TBL_AGD_026_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "994": {
+   "id": "BLD_ITEM_TBL_AGD_027_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "995": {
+   "id": "BLD_ITEM_TBL_AGD_027_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "996": {
+   "id": "BLD_ITEM_TBL_AGD_027_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "997": {
+   "id": "BLD_ITEM_TBL_AGD_027_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "998": {
+   "id": "BLD_ITEM_TBL_AGD_027_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "999": {
+   "id": "BLD_ITEM_TBL_AGD_027_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1000": {
+   "id": "BLD_ITEM_TBL_AGD_027_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1001": {
+   "id": "BLD_ITEM_TBL_AGD_027_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1002": {
+   "id": "BLD_ITEM_TBL_AGD_027_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1003": {
+   "id": "BLD_ITEM_TBL_AGD_027_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1004": {
+   "id": "BLD_ITEM_TBL_AGD_027_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1005": {
+   "id": "BLD_ITEM_TBL_AGD_027_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1006": {
+   "id": "BLD_ITEM_TBL_AGD_027_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1007": {
+   "id": "BLD_ITEM_TBL_AGD_027_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1008": {
+   "id": "BLD_ITEM_TBL_AGD_027_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1009": {
+   "id": "BLD_ITEM_TBL_AGD_027_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1010": {
+   "id": "BLD_ITEM_TBL_AGD_027_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1011": {
+   "id": "BLD_ITEM_TBL_AGD_027_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1012": {
+   "id": "BLD_ITEM_TBL_AGD_027_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1013": {
+   "id": "BLD_ITEM_TBL_AGD_027_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1014": {
+   "id": "BLD_ITEM_TBL_AGD_027_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1015": {
+   "id": "BLD_ITEM_TBL_AGD_027_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1016": {
+   "id": "BLD_ITEM_TBL_AGD_027_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1017": {
+   "id": "BLD_ITEM_TBL_AGD_027_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1018": {
+   "id": "BLD_ITEM_TBL_AGD_027_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1019": {
+   "id": "BLD_ITEM_TBL_AGD_027_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1020": {
+   "id": "BLD_ITEM_TBL_AGD_027_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1021": {
+   "id": "BLD_ITEM_TBL_AGD_027_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1022": {
+   "id": "BLD_ITEM_TBL_AGD_027_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1023": {
+   "id": "BLD_ITEM_TBL_AGD_027_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1024": {
+   "id": "BLD_ITEM_TBL_AGD_028_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1025": {
+   "id": "BLD_ITEM_TBL_AGD_028_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1026": {
+   "id": "BLD_ITEM_TBL_AGD_028_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1027": {
+   "id": "BLD_ITEM_TBL_AGD_028_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1028": {
+   "id": "BLD_ITEM_TBL_AGD_028_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1029": {
+   "id": "BLD_ITEM_TBL_AGD_028_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1030": {
+   "id": "BLD_ITEM_TBL_AGD_028_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1031": {
+   "id": "BLD_ITEM_TBL_AGD_028_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1032": {
+   "id": "BLD_ITEM_TBL_AGD_028_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1033": {
+   "id": "BLD_ITEM_TBL_AGD_028_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1034": {
+   "id": "BLD_ITEM_TBL_AGD_028_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1035": {
+   "id": "BLD_ITEM_TBL_AGD_028_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1036": {
+   "id": "BLD_ITEM_TBL_AGD_028_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1037": {
+   "id": "BLD_ITEM_TBL_AGD_028_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1038": {
+   "id": "BLD_ITEM_TBL_AGD_028_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1039": {
+   "id": "BLD_ITEM_TBL_AGD_028_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1040": {
+   "id": "BLD_ITEM_TBL_AGD_028_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1041": {
+   "id": "BLD_ITEM_TBL_AGD_028_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1042": {
+   "id": "BLD_ITEM_TBL_AGD_028_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1043": {
+   "id": "BLD_ITEM_TBL_AGD_028_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1044": {
+   "id": "BLD_ITEM_TBL_AGD_028_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1045": {
+   "id": "BLD_ITEM_TBL_AGD_028_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1046": {
+   "id": "BLD_ITEM_TBL_AGD_028_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1047": {
+   "id": "BLD_ITEM_TBL_AGD_028_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1048": {
+   "id": "BLD_ITEM_TBL_AGD_028_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1049": {
+   "id": "BLD_ITEM_TBL_AGD_028_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1050": {
+   "id": "BLD_ITEM_TBL_AGD_028_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1051": {
+   "id": "BLD_ITEM_TBL_AGD_028_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1052": {
+   "id": "BLD_ITEM_TBL_AGD_028_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1053": {
+   "id": "BLD_ITEM_TBL_AGD_028_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1054": {
+   "id": "BLD_ITEM_TBL_AGD_029_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1055": {
+   "id": "BLD_ITEM_TBL_AGD_029_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1056": {
+   "id": "BLD_ITEM_TBL_AGD_029_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1057": {
+   "id": "BLD_ITEM_TBL_AGD_029_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1058": {
+   "id": "BLD_ITEM_TBL_AGD_029_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1059": {
+   "id": "BLD_ITEM_TBL_AGD_029_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1060": {
+   "id": "BLD_ITEM_TBL_AGD_029_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1061": {
+   "id": "BLD_ITEM_TBL_AGD_029_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1062": {
+   "id": "BLD_ITEM_TBL_AGD_029_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1063": {
+   "id": "BLD_ITEM_TBL_AGD_029_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1064": {
+   "id": "BLD_ITEM_TBL_AGD_029_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1065": {
+   "id": "BLD_ITEM_TBL_AGD_029_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1066": {
+   "id": "BLD_ITEM_TBL_AGD_029_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1067": {
+   "id": "BLD_ITEM_TBL_AGD_029_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1068": {
+   "id": "BLD_ITEM_TBL_AGD_029_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1069": {
+   "id": "BLD_ITEM_TBL_AGD_029_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1070": {
+   "id": "BLD_ITEM_TBL_AGD_029_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1071": {
+   "id": "BLD_ITEM_TBL_AGD_029_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1072": {
+   "id": "BLD_ITEM_TBL_AGD_029_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1073": {
+   "id": "BLD_ITEM_TBL_AGD_029_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1074": {
+   "id": "BLD_ITEM_TBL_AGD_029_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1075": {
+   "id": "BLD_ITEM_TBL_AGD_029_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1076": {
+   "id": "BLD_ITEM_TBL_AGD_029_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1077": {
+   "id": "BLD_ITEM_TBL_AGD_029_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1078": {
+   "id": "BLD_ITEM_TBL_AGD_029_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1079": {
+   "id": "BLD_ITEM_TBL_AGD_029_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1080": {
+   "id": "BLD_ITEM_TBL_AGD_029_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1081": {
+   "id": "BLD_ITEM_TBL_AGD_029_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1082": {
+   "id": "BLD_ITEM_TBL_AGD_029_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1083": {
+   "id": "BLD_ITEM_TBL_AGD_029_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1084": {
+   "id": "BLD_ITEM_TBL_AGD_030_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1085": {
+   "id": "BLD_ITEM_TBL_AGD_030_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1086": {
+   "id": "BLD_ITEM_TBL_AGD_030_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1087": {
+   "id": "BLD_ITEM_TBL_AGD_030_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1088": {
+   "id": "BLD_ITEM_TBL_AGD_030_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1089": {
+   "id": "BLD_ITEM_TBL_AGD_030_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1090": {
+   "id": "BLD_ITEM_TBL_AGD_030_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1091": {
+   "id": "BLD_ITEM_TBL_AGD_030_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1092": {
+   "id": "BLD_ITEM_TBL_AGD_030_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1093": {
+   "id": "BLD_ITEM_TBL_AGD_030_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1094": {
+   "id": "BLD_ITEM_TBL_AGD_030_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1095": {
+   "id": "BLD_ITEM_TBL_AGD_030_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1096": {
+   "id": "BLD_ITEM_TBL_AGD_030_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1097": {
+   "id": "BLD_ITEM_TBL_AGD_030_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1098": {
+   "id": "BLD_ITEM_TBL_AGD_030_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1099": {
+   "id": "BLD_ITEM_TBL_AGD_030_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1100": {
+   "id": "BLD_ITEM_TBL_AGD_030_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1101": {
+   "id": "BLD_ITEM_TBL_AGD_030_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1102": {
+   "id": "BLD_ITEM_TBL_AGD_030_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1103": {
+   "id": "BLD_ITEM_TBL_AGD_030_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1104": {
+   "id": "BLD_ITEM_TBL_AGD_030_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1105": {
+   "id": "BLD_ITEM_TBL_AGD_030_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1106": {
+   "id": "BLD_ITEM_TBL_AGD_030_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1107": {
+   "id": "BLD_ITEM_TBL_AGD_030_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1108": {
+   "id": "BLD_ITEM_TBL_AGD_030_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1109": {
+   "id": "BLD_ITEM_TBL_AGD_030_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1110": {
+   "id": "BLD_ITEM_TBL_AGD_030_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1111": {
+   "id": "BLD_ITEM_TBL_AGD_030_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1112": {
+   "id": "BLD_ITEM_TBL_AGD_030_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1113": {
+   "id": "BLD_ITEM_TBL_AGD_030_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1114": {
+   "id": "BLD_ITEM_TBL_AGD_031_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1115": {
+   "id": "BLD_ITEM_TBL_AGD_031_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1116": {
+   "id": "BLD_ITEM_TBL_AGD_031_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1117": {
+   "id": "BLD_ITEM_TBL_AGD_031_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1118": {
+   "id": "BLD_ITEM_TBL_AGD_031_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1119": {
+   "id": "BLD_ITEM_TBL_AGD_031_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1120": {
+   "id": "BLD_ITEM_TBL_AGD_031_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1121": {
+   "id": "BLD_ITEM_TBL_AGD_031_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1122": {
+   "id": "BLD_ITEM_TBL_AGD_031_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1123": {
+   "id": "BLD_ITEM_TBL_AGD_031_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1124": {
+   "id": "BLD_ITEM_TBL_AGD_031_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1125": {
+   "id": "BLD_ITEM_TBL_AGD_031_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1126": {
+   "id": "BLD_ITEM_TBL_AGD_031_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1127": {
+   "id": "BLD_ITEM_TBL_AGD_031_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1128": {
+   "id": "BLD_ITEM_TBL_AGD_031_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1129": {
+   "id": "BLD_ITEM_TBL_AGD_031_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1130": {
+   "id": "BLD_ITEM_TBL_AGD_031_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1131": {
+   "id": "BLD_ITEM_TBL_AGD_031_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1132": {
+   "id": "BLD_ITEM_TBL_AGD_031_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1133": {
+   "id": "BLD_ITEM_TBL_AGD_031_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1134": {
+   "id": "BLD_ITEM_TBL_AGD_031_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1135": {
+   "id": "BLD_ITEM_TBL_AGD_031_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1136": {
+   "id": "BLD_ITEM_TBL_AGD_031_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1137": {
+   "id": "BLD_ITEM_TBL_AGD_031_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1138": {
+   "id": "BLD_ITEM_TBL_AGD_031_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1139": {
+   "id": "BLD_ITEM_TBL_AGD_031_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1140": {
+   "id": "BLD_ITEM_TBL_AGD_031_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1141": {
+   "id": "BLD_ITEM_TBL_AGD_031_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1142": {
+   "id": "BLD_ITEM_TBL_AGD_031_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1143": {
+   "id": "BLD_ITEM_TBL_AGD_031_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1144": {
+   "id": "BLD_ITEM_TBL_AGD_032_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1145": {
+   "id": "BLD_ITEM_TBL_AGD_032_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1146": {
+   "id": "BLD_ITEM_TBL_AGD_032_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1147": {
+   "id": "BLD_ITEM_TBL_AGD_032_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1148": {
+   "id": "BLD_ITEM_TBL_AGD_032_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1149": {
+   "id": "BLD_ITEM_TBL_AGD_032_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1150": {
+   "id": "BLD_ITEM_TBL_AGD_032_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1151": {
+   "id": "BLD_ITEM_TBL_AGD_032_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1152": {
+   "id": "BLD_ITEM_TBL_AGD_032_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1153": {
+   "id": "BLD_ITEM_TBL_AGD_032_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1154": {
+   "id": "BLD_ITEM_TBL_AGD_032_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1155": {
+   "id": "BLD_ITEM_TBL_AGD_032_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1156": {
+   "id": "BLD_ITEM_TBL_AGD_032_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1157": {
+   "id": "BLD_ITEM_TBL_AGD_032_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1158": {
+   "id": "BLD_ITEM_TBL_AGD_032_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1159": {
+   "id": "BLD_ITEM_TBL_AGD_032_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1160": {
+   "id": "BLD_ITEM_TBL_AGD_032_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1161": {
+   "id": "BLD_ITEM_TBL_AGD_032_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1162": {
+   "id": "BLD_ITEM_TBL_AGD_032_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1163": {
+   "id": "BLD_ITEM_TBL_AGD_032_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1164": {
+   "id": "BLD_ITEM_TBL_AGD_032_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1165": {
+   "id": "BLD_ITEM_TBL_AGD_032_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1166": {
+   "id": "BLD_ITEM_TBL_AGD_032_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1167": {
+   "id": "BLD_ITEM_TBL_AGD_032_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1168": {
+   "id": "BLD_ITEM_TBL_AGD_032_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1169": {
+   "id": "BLD_ITEM_TBL_AGD_032_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1170": {
+   "id": "BLD_ITEM_TBL_AGD_032_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1171": {
+   "id": "BLD_ITEM_TBL_AGD_032_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1172": {
+   "id": "BLD_ITEM_TBL_AGD_032_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1173": {
+   "id": "BLD_ITEM_TBL_AGD_032_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1174": {
+   "id": "BLD_ITEM_TBL_AGD_033_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1175": {
+   "id": "BLD_ITEM_TBL_AGD_033_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1176": {
+   "id": "BLD_ITEM_TBL_AGD_033_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1177": {
+   "id": "BLD_ITEM_TBL_AGD_033_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1178": {
+   "id": "BLD_ITEM_TBL_AGD_033_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1179": {
+   "id": "BLD_ITEM_TBL_AGD_033_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1180": {
+   "id": "BLD_ITEM_TBL_AGD_033_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1181": {
+   "id": "BLD_ITEM_TBL_AGD_033_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1182": {
+   "id": "BLD_ITEM_TBL_AGD_033_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1183": {
+   "id": "BLD_ITEM_TBL_AGD_033_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1184": {
+   "id": "BLD_ITEM_TBL_AGD_033_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1185": {
+   "id": "BLD_ITEM_TBL_AGD_033_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1186": {
+   "id": "BLD_ITEM_TBL_AGD_033_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1187": {
+   "id": "BLD_ITEM_TBL_AGD_033_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1188": {
+   "id": "BLD_ITEM_TBL_AGD_033_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1189": {
+   "id": "BLD_ITEM_TBL_AGD_033_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1190": {
+   "id": "BLD_ITEM_TBL_AGD_033_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1191": {
+   "id": "BLD_ITEM_TBL_AGD_033_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1192": {
+   "id": "BLD_ITEM_TBL_AGD_033_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1193": {
+   "id": "BLD_ITEM_TBL_AGD_033_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1194": {
+   "id": "BLD_ITEM_TBL_AGD_033_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1195": {
+   "id": "BLD_ITEM_TBL_AGD_033_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1196": {
+   "id": "BLD_ITEM_TBL_AGD_033_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1197": {
+   "id": "BLD_ITEM_TBL_AGD_033_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1198": {
+   "id": "BLD_ITEM_TBL_AGD_033_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1199": {
+   "id": "BLD_ITEM_TBL_AGD_033_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1200": {
+   "id": "BLD_ITEM_TBL_AGD_033_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1201": {
+   "id": "BLD_ITEM_TBL_AGD_033_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1202": {
+   "id": "BLD_ITEM_TBL_AGD_033_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1203": {
+   "id": "BLD_ITEM_TBL_AGD_033_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1204": {
+   "id": "BLD_ITEM_TBL_AGD_034_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1205": {
+   "id": "BLD_ITEM_TBL_AGD_034_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1206": {
+   "id": "BLD_ITEM_TBL_AGD_034_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1207": {
+   "id": "BLD_ITEM_TBL_AGD_034_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1208": {
+   "id": "BLD_ITEM_TBL_AGD_034_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1209": {
+   "id": "BLD_ITEM_TBL_AGD_034_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1210": {
+   "id": "BLD_ITEM_TBL_AGD_034_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1211": {
+   "id": "BLD_ITEM_TBL_AGD_034_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1212": {
+   "id": "BLD_ITEM_TBL_AGD_034_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1213": {
+   "id": "BLD_ITEM_TBL_AGD_034_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1214": {
+   "id": "BLD_ITEM_TBL_AGD_034_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1215": {
+   "id": "BLD_ITEM_TBL_AGD_034_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1216": {
+   "id": "BLD_ITEM_TBL_AGD_034_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1217": {
+   "id": "BLD_ITEM_TBL_AGD_034_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1218": {
+   "id": "BLD_ITEM_TBL_AGD_034_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1219": {
+   "id": "BLD_ITEM_TBL_AGD_034_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1220": {
+   "id": "BLD_ITEM_TBL_AGD_034_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1221": {
+   "id": "BLD_ITEM_TBL_AGD_034_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1222": {
+   "id": "BLD_ITEM_TBL_AGD_034_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1223": {
+   "id": "BLD_ITEM_TBL_AGD_034_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1224": {
+   "id": "BLD_ITEM_TBL_AGD_034_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1225": {
+   "id": "BLD_ITEM_TBL_AGD_034_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1226": {
+   "id": "BLD_ITEM_TBL_AGD_034_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1227": {
+   "id": "BLD_ITEM_TBL_AGD_034_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1228": {
+   "id": "BLD_ITEM_TBL_AGD_034_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1229": {
+   "id": "BLD_ITEM_TBL_AGD_034_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1230": {
+   "id": "BLD_ITEM_TBL_AGD_034_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1231": {
+   "id": "BLD_ITEM_TBL_AGD_034_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1232": {
+   "id": "BLD_ITEM_TBL_AGD_034_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1233": {
+   "id": "BLD_ITEM_TBL_AGD_034_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1234": {
+   "id": "BLD_ITEM_TBL_AGD_035_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1235": {
+   "id": "BLD_ITEM_TBL_AGD_035_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1236": {
+   "id": "BLD_ITEM_TBL_AGD_035_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1237": {
+   "id": "BLD_ITEM_TBL_AGD_035_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1238": {
+   "id": "BLD_ITEM_TBL_AGD_035_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1239": {
+   "id": "BLD_ITEM_TBL_AGD_035_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1240": {
+   "id": "BLD_ITEM_TBL_AGD_035_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1241": {
+   "id": "BLD_ITEM_TBL_AGD_035_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1242": {
+   "id": "BLD_ITEM_TBL_AGD_035_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1243": {
+   "id": "BLD_ITEM_TBL_AGD_035_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1244": {
+   "id": "BLD_ITEM_TBL_AGD_035_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1245": {
+   "id": "BLD_ITEM_TBL_AGD_035_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1246": {
+   "id": "BLD_ITEM_TBL_AGD_035_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1247": {
+   "id": "BLD_ITEM_TBL_AGD_035_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1248": {
+   "id": "BLD_ITEM_TBL_AGD_035_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1249": {
+   "id": "BLD_ITEM_TBL_AGD_035_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1250": {
+   "id": "BLD_ITEM_TBL_AGD_035_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1251": {
+   "id": "BLD_ITEM_TBL_AGD_035_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1252": {
+   "id": "BLD_ITEM_TBL_AGD_035_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1253": {
+   "id": "BLD_ITEM_TBL_AGD_035_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1254": {
+   "id": "BLD_ITEM_TBL_AGD_035_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1255": {
+   "id": "BLD_ITEM_TBL_AGD_035_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1256": {
+   "id": "BLD_ITEM_TBL_AGD_035_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1257": {
+   "id": "BLD_ITEM_TBL_AGD_035_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1258": {
+   "id": "BLD_ITEM_TBL_AGD_035_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1259": {
+   "id": "BLD_ITEM_TBL_AGD_035_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1260": {
+   "id": "BLD_ITEM_TBL_AGD_035_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1261": {
+   "id": "BLD_ITEM_TBL_AGD_035_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1262": {
+   "id": "BLD_ITEM_TBL_AGD_035_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1263": {
+   "id": "BLD_ITEM_TBL_AGD_035_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1264": {
+   "id": "BLD_ITEM_TBL_AGD_036_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1265": {
+   "id": "BLD_ITEM_TBL_AGD_036_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1266": {
+   "id": "BLD_ITEM_TBL_AGD_036_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1267": {
+   "id": "BLD_ITEM_TBL_AGD_036_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1268": {
+   "id": "BLD_ITEM_TBL_AGD_036_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1269": {
+   "id": "BLD_ITEM_TBL_AGD_036_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1270": {
+   "id": "BLD_ITEM_TBL_AGD_036_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1271": {
+   "id": "BLD_ITEM_TBL_AGD_036_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1272": {
+   "id": "BLD_ITEM_TBL_AGD_036_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1273": {
+   "id": "BLD_ITEM_TBL_AGD_036_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1274": {
+   "id": "BLD_ITEM_TBL_AGD_036_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1275": {
+   "id": "BLD_ITEM_TBL_AGD_036_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1276": {
+   "id": "BLD_ITEM_TBL_AGD_036_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1277": {
+   "id": "BLD_ITEM_TBL_AGD_036_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1278": {
+   "id": "BLD_ITEM_TBL_AGD_036_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1279": {
+   "id": "BLD_ITEM_TBL_AGD_036_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1280": {
+   "id": "BLD_ITEM_TBL_AGD_036_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1281": {
+   "id": "BLD_ITEM_TBL_AGD_036_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1282": {
+   "id": "BLD_ITEM_TBL_AGD_036_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1283": {
+   "id": "BLD_ITEM_TBL_AGD_036_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1284": {
+   "id": "BLD_ITEM_TBL_AGD_036_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1285": {
+   "id": "BLD_ITEM_TBL_AGD_036_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1286": {
+   "id": "BLD_ITEM_TBL_AGD_036_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1287": {
+   "id": "BLD_ITEM_TBL_AGD_036_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1288": {
+   "id": "BLD_ITEM_TBL_AGD_036_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1289": {
+   "id": "BLD_ITEM_TBL_AGD_036_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1290": {
+   "id": "BLD_ITEM_TBL_AGD_036_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1291": {
+   "id": "BLD_ITEM_TBL_AGD_036_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1292": {
+   "id": "BLD_ITEM_TBL_AGD_036_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1293": {
+   "id": "BLD_ITEM_TBL_AGD_036_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1294": {
+   "id": "BLD_ITEM_TBL_AGD_037_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1295": {
+   "id": "BLD_ITEM_TBL_AGD_037_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1296": {
+   "id": "BLD_ITEM_TBL_AGD_037_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1297": {
+   "id": "BLD_ITEM_TBL_AGD_037_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1298": {
+   "id": "BLD_ITEM_TBL_AGD_037_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1299": {
+   "id": "BLD_ITEM_TBL_AGD_037_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1300": {
+   "id": "BLD_ITEM_TBL_AGD_037_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1301": {
+   "id": "BLD_ITEM_TBL_AGD_037_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1302": {
+   "id": "BLD_ITEM_TBL_AGD_037_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1303": {
+   "id": "BLD_ITEM_TBL_AGD_037_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1304": {
+   "id": "BLD_ITEM_TBL_AGD_037_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1305": {
+   "id": "BLD_ITEM_TBL_AGD_037_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1306": {
+   "id": "BLD_ITEM_TBL_AGD_037_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1307": {
+   "id": "BLD_ITEM_TBL_AGD_037_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1308": {
+   "id": "BLD_ITEM_TBL_AGD_037_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1309": {
+   "id": "BLD_ITEM_TBL_AGD_037_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1310": {
+   "id": "BLD_ITEM_TBL_AGD_037_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1311": {
+   "id": "BLD_ITEM_TBL_AGD_037_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1312": {
+   "id": "BLD_ITEM_TBL_AGD_037_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1313": {
+   "id": "BLD_ITEM_TBL_AGD_037_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1314": {
+   "id": "BLD_ITEM_TBL_AGD_037_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1315": {
+   "id": "BLD_ITEM_TBL_AGD_037_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1316": {
+   "id": "BLD_ITEM_TBL_AGD_037_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1317": {
+   "id": "BLD_ITEM_TBL_AGD_037_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1318": {
+   "id": "BLD_ITEM_TBL_AGD_037_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1319": {
+   "id": "BLD_ITEM_TBL_AGD_037_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1320": {
+   "id": "BLD_ITEM_TBL_AGD_037_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1321": {
+   "id": "BLD_ITEM_TBL_AGD_037_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1322": {
+   "id": "BLD_ITEM_TBL_AGD_037_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1323": {
+   "id": "BLD_ITEM_TBL_AGD_037_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1324": {
+   "id": "BLD_ITEM_TBL_AGD_038_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1325": {
+   "id": "BLD_ITEM_TBL_AGD_038_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1326": {
+   "id": "BLD_ITEM_TBL_AGD_038_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1327": {
+   "id": "BLD_ITEM_TBL_AGD_038_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1328": {
+   "id": "BLD_ITEM_TBL_AGD_038_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1329": {
+   "id": "BLD_ITEM_TBL_AGD_038_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1330": {
+   "id": "BLD_ITEM_TBL_AGD_038_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1331": {
+   "id": "BLD_ITEM_TBL_AGD_038_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1332": {
+   "id": "BLD_ITEM_TBL_AGD_038_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1333": {
+   "id": "BLD_ITEM_TBL_AGD_038_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1334": {
+   "id": "BLD_ITEM_TBL_AGD_038_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1335": {
+   "id": "BLD_ITEM_TBL_AGD_038_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1336": {
+   "id": "BLD_ITEM_TBL_AGD_038_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1337": {
+   "id": "BLD_ITEM_TBL_AGD_038_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1338": {
+   "id": "BLD_ITEM_TBL_AGD_038_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1339": {
+   "id": "BLD_ITEM_TBL_AGD_038_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1340": {
+   "id": "BLD_ITEM_TBL_AGD_038_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1341": {
+   "id": "BLD_ITEM_TBL_AGD_038_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1342": {
+   "id": "BLD_ITEM_TBL_AGD_038_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1343": {
+   "id": "BLD_ITEM_TBL_AGD_038_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1344": {
+   "id": "BLD_ITEM_TBL_AGD_038_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1345": {
+   "id": "BLD_ITEM_TBL_AGD_038_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1346": {
+   "id": "BLD_ITEM_TBL_AGD_038_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1347": {
+   "id": "BLD_ITEM_TBL_AGD_038_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1348": {
+   "id": "BLD_ITEM_TBL_AGD_038_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1349": {
+   "id": "BLD_ITEM_TBL_AGD_038_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1350": {
+   "id": "BLD_ITEM_TBL_AGD_038_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1351": {
+   "id": "BLD_ITEM_TBL_AGD_038_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1352": {
+   "id": "BLD_ITEM_TBL_AGD_038_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1353": {
+   "id": "BLD_ITEM_TBL_AGD_038_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1354": {
+   "id": "BLD_ITEM_TBL_AGD_039_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1355": {
+   "id": "BLD_ITEM_TBL_AGD_039_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1356": {
+   "id": "BLD_ITEM_TBL_AGD_039_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1357": {
+   "id": "BLD_ITEM_TBL_AGD_039_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1358": {
+   "id": "BLD_ITEM_TBL_AGD_039_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1359": {
+   "id": "BLD_ITEM_TBL_AGD_039_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1360": {
+   "id": "BLD_ITEM_TBL_AGD_039_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1361": {
+   "id": "BLD_ITEM_TBL_AGD_039_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1362": {
+   "id": "BLD_ITEM_TBL_AGD_039_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1363": {
+   "id": "BLD_ITEM_TBL_AGD_039_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1364": {
+   "id": "BLD_ITEM_TBL_AGD_039_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1365": {
+   "id": "BLD_ITEM_TBL_AGD_039_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1366": {
+   "id": "BLD_ITEM_TBL_AGD_039_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1367": {
+   "id": "BLD_ITEM_TBL_AGD_039_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1368": {
+   "id": "BLD_ITEM_TBL_AGD_039_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1369": {
+   "id": "BLD_ITEM_TBL_AGD_039_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1370": {
+   "id": "BLD_ITEM_TBL_AGD_039_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1371": {
+   "id": "BLD_ITEM_TBL_AGD_039_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1372": {
+   "id": "BLD_ITEM_TBL_AGD_039_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1373": {
+   "id": "BLD_ITEM_TBL_AGD_039_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1374": {
+   "id": "BLD_ITEM_TBL_AGD_039_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1375": {
+   "id": "BLD_ITEM_TBL_AGD_039_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1376": {
+   "id": "BLD_ITEM_TBL_AGD_039_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1377": {
+   "id": "BLD_ITEM_TBL_AGD_039_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1378": {
+   "id": "BLD_ITEM_TBL_AGD_039_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1379": {
+   "id": "BLD_ITEM_TBL_AGD_039_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1380": {
+   "id": "BLD_ITEM_TBL_AGD_039_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1381": {
+   "id": "BLD_ITEM_TBL_AGD_039_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1382": {
+   "id": "BLD_ITEM_TBL_AGD_039_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1383": {
+   "id": "BLD_ITEM_TBL_AGD_039_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1384": {
+   "id": "BLD_ITEM_TBL_AGD_040_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1385": {
+   "id": "BLD_ITEM_TBL_AGD_040_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1386": {
+   "id": "BLD_ITEM_TBL_AGD_040_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1387": {
+   "id": "BLD_ITEM_TBL_AGD_040_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1388": {
+   "id": "BLD_ITEM_TBL_AGD_040_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1389": {
+   "id": "BLD_ITEM_TBL_AGD_040_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1390": {
+   "id": "BLD_ITEM_TBL_AGD_040_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1391": {
+   "id": "BLD_ITEM_TBL_AGD_040_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1392": {
+   "id": "BLD_ITEM_TBL_AGD_040_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1393": {
+   "id": "BLD_ITEM_TBL_AGD_040_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1394": {
+   "id": "BLD_ITEM_TBL_AGD_040_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1395": {
+   "id": "BLD_ITEM_TBL_AGD_040_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1396": {
+   "id": "BLD_ITEM_TBL_AGD_040_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1397": {
+   "id": "BLD_ITEM_TBL_AGD_040_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1398": {
+   "id": "BLD_ITEM_TBL_AGD_040_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1399": {
+   "id": "BLD_ITEM_TBL_AGD_040_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1400": {
+   "id": "BLD_ITEM_TBL_AGD_040_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1401": {
+   "id": "BLD_ITEM_TBL_AGD_040_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1402": {
+   "id": "BLD_ITEM_TBL_AGD_040_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1403": {
+   "id": "BLD_ITEM_TBL_AGD_040_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1404": {
+   "id": "BLD_ITEM_TBL_AGD_040_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1405": {
+   "id": "BLD_ITEM_TBL_AGD_040_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1406": {
+   "id": "BLD_ITEM_TBL_AGD_040_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1407": {
+   "id": "BLD_ITEM_TBL_AGD_040_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1408": {
+   "id": "BLD_ITEM_TBL_AGD_040_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1409": {
+   "id": "BLD_ITEM_TBL_AGD_040_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1410": {
+   "id": "BLD_ITEM_TBL_AGD_040_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1411": {
+   "id": "BLD_ITEM_TBL_AGD_040_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1412": {
+   "id": "BLD_ITEM_TBL_AGD_040_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1413": {
+   "id": "BLD_ITEM_TBL_AGD_040_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1414": {
+   "id": "BLD_ITEM_TBL_AGD_041_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1415": {
+   "id": "BLD_ITEM_TBL_AGD_041_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1416": {
+   "id": "BLD_ITEM_TBL_AGD_041_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1417": {
+   "id": "BLD_ITEM_TBL_AGD_041_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1418": {
+   "id": "BLD_ITEM_TBL_AGD_041_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1419": {
+   "id": "BLD_ITEM_TBL_AGD_041_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1420": {
+   "id": "BLD_ITEM_TBL_AGD_041_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1421": {
+   "id": "BLD_ITEM_TBL_AGD_041_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1422": {
+   "id": "BLD_ITEM_TBL_AGD_041_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1423": {
+   "id": "BLD_ITEM_TBL_AGD_041_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1424": {
+   "id": "BLD_ITEM_TBL_AGD_041_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1425": {
+   "id": "BLD_ITEM_TBL_AGD_041_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1426": {
+   "id": "BLD_ITEM_TBL_AGD_041_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1427": {
+   "id": "BLD_ITEM_TBL_AGD_041_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1428": {
+   "id": "BLD_ITEM_TBL_AGD_041_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1429": {
+   "id": "BLD_ITEM_TBL_AGD_041_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1430": {
+   "id": "BLD_ITEM_TBL_AGD_041_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1431": {
+   "id": "BLD_ITEM_TBL_AGD_041_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1432": {
+   "id": "BLD_ITEM_TBL_AGD_041_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1433": {
+   "id": "BLD_ITEM_TBL_AGD_041_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1434": {
+   "id": "BLD_ITEM_TBL_AGD_041_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1435": {
+   "id": "BLD_ITEM_TBL_AGD_041_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1436": {
+   "id": "BLD_ITEM_TBL_AGD_041_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1437": {
+   "id": "BLD_ITEM_TBL_AGD_041_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1438": {
+   "id": "BLD_ITEM_TBL_AGD_041_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1439": {
+   "id": "BLD_ITEM_TBL_AGD_041_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1440": {
+   "id": "BLD_ITEM_TBL_AGD_041_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1441": {
+   "id": "BLD_ITEM_TBL_AGD_041_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1442": {
+   "id": "BLD_ITEM_TBL_AGD_041_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1443": {
+   "id": "BLD_ITEM_TBL_AGD_041_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1444": {
+   "id": "BLD_ITEM_TBL_AGD_042_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1445": {
+   "id": "BLD_ITEM_TBL_AGD_042_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1446": {
+   "id": "BLD_ITEM_TBL_AGD_042_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1447": {
+   "id": "BLD_ITEM_TBL_AGD_042_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1448": {
+   "id": "BLD_ITEM_TBL_AGD_042_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1449": {
+   "id": "BLD_ITEM_TBL_AGD_042_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1450": {
+   "id": "BLD_ITEM_TBL_AGD_042_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1451": {
+   "id": "BLD_ITEM_TBL_AGD_042_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1452": {
+   "id": "BLD_ITEM_TBL_AGD_042_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1453": {
+   "id": "BLD_ITEM_TBL_AGD_042_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1454": {
+   "id": "BLD_ITEM_TBL_AGD_042_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1455": {
+   "id": "BLD_ITEM_TBL_AGD_042_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1456": {
+   "id": "BLD_ITEM_TBL_AGD_042_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1457": {
+   "id": "BLD_ITEM_TBL_AGD_042_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1458": {
+   "id": "BLD_ITEM_TBL_AGD_042_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1459": {
+   "id": "BLD_ITEM_TBL_AGD_042_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1460": {
+   "id": "BLD_ITEM_TBL_AGD_042_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1461": {
+   "id": "BLD_ITEM_TBL_AGD_042_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1462": {
+   "id": "BLD_ITEM_TBL_AGD_042_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1463": {
+   "id": "BLD_ITEM_TBL_AGD_042_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1464": {
+   "id": "BLD_ITEM_TBL_AGD_042_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1465": {
+   "id": "BLD_ITEM_TBL_AGD_042_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1466": {
+   "id": "BLD_ITEM_TBL_AGD_042_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1467": {
+   "id": "BLD_ITEM_TBL_AGD_042_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1468": {
+   "id": "BLD_ITEM_TBL_AGD_042_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1469": {
+   "id": "BLD_ITEM_TBL_AGD_042_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1470": {
+   "id": "BLD_ITEM_TBL_AGD_042_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1471": {
+   "id": "BLD_ITEM_TBL_AGD_042_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1472": {
+   "id": "BLD_ITEM_TBL_AGD_042_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1473": {
+   "id": "BLD_ITEM_TBL_AGD_042_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  },
+  "1474": {
+   "id": "BLD_ITEM_TBL_AGD_043_001",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 30
+  },
+  "1475": {
+   "id": "BLD_ITEM_TBL_AGD_043_001",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 50
+  },
+  "1476": {
+   "id": "BLD_ITEM_TBL_AGD_043_002",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 50
+  },
+  "1477": {
+   "id": "BLD_ITEM_TBL_AGD_043_002",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 200
+  },
+  "1478": {
+   "id": "BLD_ITEM_TBL_AGD_043_003",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "1479": {
+   "id": "BLD_ITEM_TBL_AGD_043_003",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 500
+  },
+  "1480": {
+   "id": "BLD_ITEM_TBL_AGD_043_003",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 200
+  },
+  "1481": {
+   "id": "BLD_ITEM_TBL_AGD_043_004",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 150
+  },
+  "1482": {
+   "id": "BLD_ITEM_TBL_AGD_043_004",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 750
+  },
+  "1483": {
+   "id": "BLD_ITEM_TBL_AGD_043_004",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 400
+  },
+  "1484": {
+   "id": "BLD_ITEM_TBL_AGD_043_005",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1485": {
+   "id": "BLD_ITEM_TBL_AGD_043_005",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 900
+  },
+  "1486": {
+   "id": "BLD_ITEM_TBL_AGD_043_005",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 600
+  },
+  "1487": {
+   "id": "BLD_ITEM_TBL_AGD_043_006",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 250
+  },
+  "1488": {
+   "id": "BLD_ITEM_TBL_AGD_043_006",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1200
+  },
+  "1489": {
+   "id": "BLD_ITEM_TBL_AGD_043_006",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 800
+  },
+  "1490": {
+   "id": "BLD_ITEM_TBL_AGD_043_007",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "1491": {
+   "id": "BLD_ITEM_TBL_AGD_043_007",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1492": {
+   "id": "BLD_ITEM_TBL_AGD_043_007",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1493": {
+   "id": "BLD_ITEM_TBL_AGD_043_008",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 350
+  },
+  "1494": {
+   "id": "BLD_ITEM_TBL_AGD_043_008",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 1500
+  },
+  "1495": {
+   "id": "BLD_ITEM_TBL_AGD_043_008",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1000
+  },
+  "1496": {
+   "id": "BLD_ITEM_TBL_AGD_043_009",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "1497": {
+   "id": "BLD_ITEM_TBL_AGD_043_009",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2000
+  },
+  "1498": {
+   "id": "BLD_ITEM_TBL_AGD_043_009",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 500
+  },
+  "1499": {
+   "id": "BLD_ITEM_TBL_AGD_043_009",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 1500
+  },
+  "1500": {
+   "id": "BLD_ITEM_TBL_AGD_043_010",
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "1501": {
+   "id": "BLD_ITEM_TBL_AGD_043_010",
+   "item_id": "ITM_BLM_001_001",
+   "quantity": 2500
+  },
+  "1502": {
+   "id": "BLD_ITEM_TBL_AGD_043_010",
+   "item_id": "ITM_BLM_001_002",
+   "quantity": 1000
+  },
+  "1503": {
+   "id": "BLD_ITEM_TBL_AGD_043_010",
+   "item_id": "ITM_BLM_002_001",
+   "quantity": 2000
+  }
+ }
+}

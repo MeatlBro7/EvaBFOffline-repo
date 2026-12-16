@@ -1,0 +1,13 @@
+{
+ "rowStruct": "PRJMasterMenuAudioTableRow",
+ "rows": {
+  "AUDIO_LOGINBONUS_001": {
+   "chunkIdx": 0,
+   "path": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_01"
+  },
+  "AUDIO_LOGINBONUS_002": {
+   "chunkIdx": 0,
+   "path": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_03"
+  }
+ }
+}

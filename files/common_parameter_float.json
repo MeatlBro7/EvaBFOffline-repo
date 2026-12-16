@@ -1,0 +1,20 @@
+{
+ "rowStruct": "PRJMasterCommonParameterFloatTableRow",
+ "rows": {
+  "pvp_approach_wait_time": {
+   "value": 4.0
+  },
+  "pvp_approach_wait_time_for_dead": {
+   "value": 2.0
+  },
+  "pve_approach_wait_time": {
+   "value": 4.0
+  },
+  "pve_approach_wait_time_for_dead": {
+   "value": 2.0
+  },
+  "pva_approach_wait_time": {
+   "value": 0.0
+  }
+ }
+}

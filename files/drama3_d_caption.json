@@ -1,0 +1,3493 @@
+{
+ "rowStruct": "PRJMasterDrama3DCaptionTableRow",
+ "rows": {
+  "MOV_S01_001_A_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_01"
+  },
+  "MOV_S01_001_A_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_02"
+  },
+  "MOV_S01_001_A_TEXT_03": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_03"
+  },
+  "MOV_S01_001_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_04"
+  },
+  "MOV_S01_001_A_TEXT_05": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_05"
+  },
+  "MOV_S01_001_A_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_06"
+  },
+  "MOV_S01_001_A_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_07"
+  },
+  "MOV_S01_001_A_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_08"
+  },
+  "MOV_S01_001_A_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_09"
+  },
+  "MOV_S01_001_A_TEXT_10": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_A_TEXT_10"
+  },
+  "MOV_S01_001_B_TEXT_01": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_01"
+  },
+  "MOV_S01_001_B_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_02"
+  },
+  "MOV_S01_001_B_TEXT_03": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_03"
+  },
+  "MOV_S01_001_B_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_04"
+  },
+  "MOV_S01_001_B_TEXT_05": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_05"
+  },
+  "MOV_S01_001_B_TEXT_06": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_06"
+  },
+  "MOV_S01_001_B_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_07"
+  },
+  "MOV_S01_001_B_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_08"
+  },
+  "MOV_S01_001_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_09"
+  },
+  "MOV_S01_001_B_TEXT_10": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_10"
+  },
+  "MOV_S01_001_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_B_TEXT_11"
+  },
+  "MOV_S01_001_C_TEXT_01": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_01"
+  },
+  "MOV_S01_001_C_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_02"
+  },
+  "MOV_S01_001_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_03"
+  },
+  "MOV_S01_001_C_TEXT_04": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_04"
+  },
+  "MOV_S01_001_C_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_05"
+  },
+  "MOV_S01_001_C_TEXT_06": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_06"
+  },
+  "MOV_S01_001_C_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_07"
+  },
+  "MOV_S01_001_C_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_08"
+  },
+  "MOV_S01_001_C_TEXT_09": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_09"
+  },
+  "MOV_S01_001_C_TEXT_10": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_10"
+  },
+  "MOV_S01_001_C_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_11"
+  },
+  "MOV_S01_001_C_TEXT_12": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_001_C_TEXT_12"
+  },
+  "MOV_S01_002_A_TEXT_01": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_01"
+  },
+  "MOV_S01_002_A_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_02"
+  },
+  "MOV_S01_002_A_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_03"
+  },
+  "MOV_S01_002_A_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_04"
+  },
+  "MOV_S01_002_A_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_05"
+  },
+  "MOV_S01_002_A_TEXT_06": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_06"
+  },
+  "MOV_S01_002_A_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_07"
+  },
+  "MOV_S01_002_A_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_08"
+  },
+  "MOV_S01_002_A_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_09"
+  },
+  "MOV_S01_002_A_TEXT_10": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_A_TEXT_10"
+  },
+  "MOV_S01_002_B_TEXT_01": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_01"
+  },
+  "MOV_S01_002_B_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_02"
+  },
+  "MOV_S01_002_B_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_03"
+  },
+  "MOV_S01_002_B_TEXT_04": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_04"
+  },
+  "MOV_S01_002_B_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_05"
+  },
+  "MOV_S01_002_B_TEXT_06": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_06"
+  },
+  "MOV_S01_002_B_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_07"
+  },
+  "MOV_S01_002_B_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_08"
+  },
+  "MOV_S01_002_B_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_09"
+  },
+  "MOV_S01_002_B_TEXT_10_A": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_10_A"
+  },
+  "MOV_S01_002_B_TEXT_10_B": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_10_B"
+  },
+  "MOV_S01_002_B_TEXT_11": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_B_TEXT_11"
+  },
+  "MOV_S01_002_C_TEXT_01": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_01"
+  },
+  "MOV_S01_002_C_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_02"
+  },
+  "MOV_S01_002_C_TEXT_03": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_03"
+  },
+  "MOV_S01_002_C_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_04"
+  },
+  "MOV_S01_002_C_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_05"
+  },
+  "MOV_S01_002_C_TEXT_06": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_06"
+  },
+  "MOV_S01_002_C_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_07"
+  },
+  "MOV_S01_002_C_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_08"
+  },
+  "MOV_S01_002_C_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_09"
+  },
+  "MOV_S01_002_C_TEXT_10_A": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_10_A"
+  },
+  "MOV_S01_002_C_TEXT_10_B": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_10_B"
+  },
+  "MOV_S01_002_C_TEXT_11": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_002_C_TEXT_11"
+  },
+  "MOV_S01_003_A_TEXT_01": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_01"
+  },
+  "MOV_S01_003_A_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_02"
+  },
+  "MOV_S01_003_A_TEXT_03": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_03"
+  },
+  "MOV_S01_003_A_TEXT_04": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_04"
+  },
+  "MOV_S01_003_A_TEXT_05": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_05"
+  },
+  "MOV_S01_003_A_TEXT_06": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_06"
+  },
+  "MOV_S01_003_A_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_07"
+  },
+  "MOV_S01_003_A_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_08"
+  },
+  "MOV_S01_003_A_TEXT_09": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_09"
+  },
+  "MOV_S01_003_A_TEXT_10": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_10"
+  },
+  "MOV_S01_003_A_TEXT_11": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_11"
+  },
+  "MOV_S01_003_A_TEXT_12": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_A_TEXT_12"
+  },
+  "MOV_S01_003_B_TEXT_01": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_01"
+  },
+  "MOV_S01_003_B_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_02"
+  },
+  "MOV_S01_003_B_TEXT_03": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_03"
+  },
+  "MOV_S01_003_B_TEXT_04": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_04"
+  },
+  "MOV_S01_003_B_TEXT_05": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_05"
+  },
+  "MOV_S01_003_B_TEXT_06_A": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_06_A"
+  },
+  "MOV_S01_003_B_TEXT_06_B": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_06_B"
+  },
+  "MOV_S01_003_B_TEXT_07_A": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_07_A"
+  },
+  "MOV_S01_003_B_TEXT_07_B": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_07_B"
+  },
+  "MOV_S01_003_B_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_08"
+  },
+  "MOV_S01_003_B_TEXT_09": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_09"
+  },
+  "MOV_S01_003_B_TEXT_10": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_10"
+  },
+  "MOV_S01_003_B_TEXT_11": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_B_TEXT_11"
+  },
+  "MOV_S01_003_C_TEXT_01": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_01"
+  },
+  "MOV_S01_003_C_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_02"
+  },
+  "MOV_S01_003_C_TEXT_03_A": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_03_A"
+  },
+  "MOV_S01_003_C_TEXT_03_B": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_03_B"
+  },
+  "MOV_S01_003_C_TEXT_04": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_04"
+  },
+  "MOV_S01_003_C_TEXT_05": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_05"
+  },
+  "MOV_S01_003_C_TEXT_06": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_06"
+  },
+  "MOV_S01_003_C_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_07"
+  },
+  "MOV_S01_003_C_TEXT_08_A": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_08_A"
+  },
+  "MOV_S01_003_C_TEXT_08_B": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_08_B"
+  },
+  "MOV_S01_003_C_TEXT_09": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_09"
+  },
+  "MOV_S01_003_C_TEXT_10_A": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_10_A"
+  },
+  "MOV_S01_003_C_TEXT_10_B": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_10_B"
+  },
+  "MOV_S01_003_C_TEXT_11": {
+   "speaker": "MOV_CHR_KNS_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_11"
+  },
+  "MOV_S01_003_C_TEXT_12": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S01_003_C_TEXT_12"
+  },
+  "MOV_S01_004_A_TEXT_01": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_01"
+  },
+  "MOV_S01_004_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_02"
+  },
+  "MOV_S01_004_A_TEXT_03": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_03"
+  },
+  "MOV_S01_004_A_TEXT_04": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_04"
+  },
+  "MOV_S01_004_A_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_05"
+  },
+  "MOV_S01_004_A_TEXT_06": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_06"
+  },
+  "MOV_S01_004_A_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_07"
+  },
+  "MOV_S01_004_A_TEXT_08": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_08"
+  },
+  "MOV_S01_004_A_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_09"
+  },
+  "MOV_S01_004_A_TEXT_10": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_10"
+  },
+  "MOV_S01_004_A_TEXT_11": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_11"
+  },
+  "MOV_S01_004_A_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_A_TEXT_12"
+  },
+  "MOV_S01_004_B_TEXT_01": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_01"
+  },
+  "MOV_S01_004_B_TEXT_02": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_02"
+  },
+  "MOV_S01_004_B_TEXT_03": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_03"
+  },
+  "MOV_S01_004_B_TEXT_04": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_04"
+  },
+  "MOV_S01_004_B_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_05"
+  },
+  "MOV_S01_004_B_TEXT_06": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_06"
+  },
+  "MOV_S01_004_B_TEXT_07": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_07"
+  },
+  "MOV_S01_004_B_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_08"
+  },
+  "MOV_S01_004_B_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_09"
+  },
+  "MOV_S01_004_B_TEXT_10": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_10"
+  },
+  "MOV_S01_004_B_TEXT_11": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_11"
+  },
+  "MOV_S01_004_B_TEXT_12": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_12"
+  },
+  "MOV_S01_004_B_TEXT_13_A": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_13_A"
+  },
+  "MOV_S01_004_B_TEXT_13_B": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_13_B"
+  },
+  "MOV_S01_004_B_TEXT_14": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_B_TEXT_14"
+  },
+  "MOV_S01_004_C_TEXT_01": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_01"
+  },
+  "MOV_S01_004_C_TEXT_02": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_02"
+  },
+  "MOV_S01_004_C_TEXT_03": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_03"
+  },
+  "MOV_S01_004_C_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_04"
+  },
+  "MOV_S01_004_C_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_05"
+  },
+  "MOV_S01_004_C_TEXT_06": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_06"
+  },
+  "MOV_S01_004_C_TEXT_07": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_07"
+  },
+  "MOV_S01_004_C_TEXT_08": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_08"
+  },
+  "MOV_S01_004_C_TEXT_09_A": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_09_A"
+  },
+  "MOV_S01_004_C_TEXT_09_B": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_09_B"
+  },
+  "MOV_S01_004_C_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_10"
+  },
+  "MOV_S01_004_C_TEXT_11": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_11"
+  },
+  "MOV_S01_004_C_TEXT_12": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_12"
+  },
+  "MOV_S01_004_C_TEXT_13": {
+   "speaker": "MOV_CHR_HKR_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_13"
+  },
+  "MOV_S01_004_C_TEXT_14": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_004_C_TEXT_14"
+  },
+  "MOV_S01_005_A_TEXT_01": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_01"
+  },
+  "MOV_S01_005_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_02"
+  },
+  "MOV_S01_005_A_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_03"
+  },
+  "MOV_S01_005_A_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_04"
+  },
+  "MOV_S01_005_A_TEXT_05": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_05"
+  },
+  "MOV_S01_005_A_TEXT_06_A": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_06_A"
+  },
+  "MOV_S01_005_A_TEXT_06_B": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_06_B"
+  },
+  "MOV_S01_005_A_TEXT_07": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_07"
+  },
+  "MOV_S01_005_A_TEXT_08": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_08"
+  },
+  "MOV_S01_005_A_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_09"
+  },
+  "MOV_S01_005_A_TEXT_10": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_10"
+  },
+  "MOV_S01_005_A_TEXT_11": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_11"
+  },
+  "MOV_S01_005_A_TEXT_12": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_12"
+  },
+  "MOV_S01_005_A_TEXT_13": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_13"
+  },
+  "MOV_S01_005_A_TEXT_14_A": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_14_A"
+  },
+  "MOV_S01_005_A_TEXT_14_B": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_A_TEXT_14_B"
+  },
+  "MOV_S01_005_B_TEXT_01": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_01"
+  },
+  "MOV_S01_005_B_TEXT_02": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_02"
+  },
+  "MOV_S01_005_B_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_03"
+  },
+  "MOV_S01_005_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_04"
+  },
+  "MOV_S01_005_B_TEXT_05": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_05"
+  },
+  "MOV_S01_005_B_TEXT_06": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_06"
+  },
+  "MOV_S01_005_B_TEXT_07": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_07"
+  },
+  "MOV_S01_005_B_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_08"
+  },
+  "MOV_S01_005_B_TEXT_09": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_09"
+  },
+  "MOV_S01_005_B_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_B_TEXT_10"
+  },
+  "MOV_S01_005_C_TEXT_01": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_01"
+  },
+  "MOV_S01_005_C_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_02"
+  },
+  "MOV_S01_005_C_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_03"
+  },
+  "MOV_S01_005_C_TEXT_04": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_04"
+  },
+  "MOV_S01_005_C_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_05"
+  },
+  "MOV_S01_005_C_TEXT_06": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_06"
+  },
+  "MOV_S01_005_C_TEXT_07": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_07"
+  },
+  "MOV_S01_005_C_TEXT_08": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_08"
+  },
+  "MOV_S01_005_C_TEXT_09": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_09"
+  },
+  "MOV_S01_005_C_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_10"
+  },
+  "MOV_S01_005_C_TEXT_11": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_11"
+  },
+  "MOV_S01_005_C_TEXT_12": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_12"
+  },
+  "MOV_S01_005_C_TEXT_13": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_005_C_TEXT_13"
+  },
+  "MOV_S01_006_A_TEXT_01": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_01"
+  },
+  "MOV_S01_006_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_02"
+  },
+  "MOV_S01_006_A_TEXT_03": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_03"
+  },
+  "MOV_S01_006_A_TEXT_04_A": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_04_A"
+  },
+  "MOV_S01_006_A_TEXT_04_B": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_04_B"
+  },
+  "MOV_S01_006_A_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_05"
+  },
+  "MOV_S01_006_A_TEXT_06_A": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_06_A"
+  },
+  "MOV_S01_006_A_TEXT_06_B": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_06_B"
+  },
+  "MOV_S01_006_A_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_A_TEXT_07"
+  },
+  "MOV_S01_006_B_TEXT_01": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_01"
+  },
+  "MOV_S01_006_B_TEXT_02": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_02"
+  },
+  "MOV_S01_006_B_TEXT_03": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_03"
+  },
+  "MOV_S01_006_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_04"
+  },
+  "MOV_S01_006_B_TEXT_05": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_05"
+  },
+  "MOV_S01_006_B_TEXT_06": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_06"
+  },
+  "MOV_S01_006_B_TEXT_07_A": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_07_A"
+  },
+  "MOV_S01_006_B_TEXT_07_B": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_07_B"
+  },
+  "MOV_S01_006_B_TEXT_08": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_08"
+  },
+  "MOV_S01_006_B_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_09"
+  },
+  "MOV_S01_006_B_TEXT_10": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_10"
+  },
+  "MOV_S01_006_B_TEXT_11": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_11"
+  },
+  "MOV_S01_006_B_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_B_TEXT_12"
+  },
+  "MOV_S01_006_C_TEXT_01": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_01"
+  },
+  "MOV_S01_006_C_TEXT_02": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_02"
+  },
+  "MOV_S01_006_C_TEXT_03": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_03"
+  },
+  "MOV_S01_006_C_TEXT_04": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_04"
+  },
+  "MOV_S01_006_C_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_05"
+  },
+  "MOV_S01_006_C_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_06"
+  },
+  "MOV_S01_006_C_TEXT_07": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_07"
+  },
+  "MOV_S01_006_C_TEXT_08": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S01_006_C_TEXT_08"
+  },
+  "MOV_S01_007_A_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_01"
+  },
+  "MOV_S01_007_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_02"
+  },
+  "MOV_S01_007_A_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_03"
+  },
+  "MOV_S01_007_A_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_04"
+  },
+  "MOV_S01_007_A_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_05"
+  },
+  "MOV_S01_007_A_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_06"
+  },
+  "MOV_S01_007_A_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_07"
+  },
+  "MOV_S01_007_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_08"
+  },
+  "MOV_S01_007_A_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_09"
+  },
+  "MOV_S01_007_A_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_10"
+  },
+  "MOV_S01_007_A_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_11"
+  },
+  "MOV_S01_007_A_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_12"
+  },
+  "MOV_S01_007_A_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_A_TEXT_13"
+  },
+  "MOV_S01_007_B_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_01"
+  },
+  "MOV_S01_007_B_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_02"
+  },
+  "MOV_S01_007_B_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_03"
+  },
+  "MOV_S01_007_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_04"
+  },
+  "MOV_S01_007_B_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_05"
+  },
+  "MOV_S01_007_B_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_06"
+  },
+  "MOV_S01_007_B_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_07"
+  },
+  "MOV_S01_007_B_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_08"
+  },
+  "MOV_S01_007_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_09"
+  },
+  "MOV_S01_007_B_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_10"
+  },
+  "MOV_S01_007_B_TEXT_11": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_11"
+  },
+  "MOV_S01_007_B_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_12"
+  },
+  "MOV_S01_007_B_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_13"
+  },
+  "MOV_S01_007_B_TEXT_14": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_14"
+  },
+  "MOV_S01_007_B_TEXT_15": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_B_TEXT_15"
+  },
+  "MOV_S01_007_C_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_01"
+  },
+  "MOV_S01_007_C_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_02"
+  },
+  "MOV_S01_007_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_03"
+  },
+  "MOV_S01_007_C_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_04"
+  },
+  "MOV_S01_007_C_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_05"
+  },
+  "MOV_S01_007_C_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_06"
+  },
+  "MOV_S01_007_C_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_07"
+  },
+  "MOV_S01_007_C_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_08"
+  },
+  "MOV_S01_007_C_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_09"
+  },
+  "MOV_S01_007_C_TEXT_10_A": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_10_A"
+  },
+  "MOV_S01_007_C_TEXT_10_B": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_10_B"
+  },
+  "MOV_S01_007_C_TEXT_11": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_11"
+  },
+  "MOV_S01_007_C_TEXT_12_A": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_12_A"
+  },
+  "MOV_S01_007_C_TEXT_12_B": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_007_C_TEXT_12_B"
+  },
+  "MOV_S01_008_A_TEXT_01": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_01"
+  },
+  "MOV_S01_008_A_TEXT_02": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_02"
+  },
+  "MOV_S01_008_A_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_03"
+  },
+  "MOV_S01_008_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_04"
+  },
+  "MOV_S01_008_A_TEXT_05": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_05"
+  },
+  "MOV_S01_008_A_TEXT_06": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_06"
+  },
+  "MOV_S01_008_A_TEXT_07": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_07"
+  },
+  "MOV_S01_008_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_08"
+  },
+  "MOV_S01_008_A_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_09"
+  },
+  "MOV_S01_008_A_TEXT_10": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_10"
+  },
+  "MOV_S01_008_A_TEXT_11": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_11"
+  },
+  "MOV_S01_008_A_TEXT_12": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_12"
+  },
+  "MOV_S01_008_A_TEXT_13": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_13"
+  },
+  "MOV_S01_008_A_TEXT_14": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_A_TEXT_14"
+  },
+  "MOV_S01_008_B_TEXT_01": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_01"
+  },
+  "MOV_S01_008_B_TEXT_02": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_02"
+  },
+  "MOV_S01_008_B_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_03"
+  },
+  "MOV_S01_008_B_TEXT_04": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_04"
+  },
+  "MOV_S01_008_B_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_05"
+  },
+  "MOV_S01_008_B_TEXT_06": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_06"
+  },
+  "MOV_S01_008_B_TEXT_07": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_07"
+  },
+  "MOV_S01_008_B_TEXT_08": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_08"
+  },
+  "MOV_S01_008_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_09"
+  },
+  "MOV_S01_008_B_TEXT_10": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_10"
+  },
+  "MOV_S01_008_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_11"
+  },
+  "MOV_S01_008_B_TEXT_12": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_12"
+  },
+  "MOV_S01_008_B_TEXT_13": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_B_TEXT_13"
+  },
+  "MOV_S01_008_C_TEXT_01": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_01"
+  },
+  "MOV_S01_008_C_TEXT_02": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_02"
+  },
+  "MOV_S01_008_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_03"
+  },
+  "MOV_S01_008_C_TEXT_04": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_04"
+  },
+  "MOV_S01_008_C_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_05"
+  },
+  "MOV_S01_008_C_TEXT_06": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_06"
+  },
+  "MOV_S01_008_C_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_07"
+  },
+  "MOV_S01_008_C_TEXT_08": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_08"
+  },
+  "MOV_S01_008_C_TEXT_09": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_09"
+  },
+  "MOV_S01_008_C_TEXT_10_A": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_10_A"
+  },
+  "MOV_S01_008_C_TEXT_10_B": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_10_B"
+  },
+  "MOV_S01_008_C_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_11"
+  },
+  "MOV_S01_008_C_TEXT_12": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_12"
+  },
+  "MOV_S01_008_C_TEXT_13": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_13"
+  },
+  "MOV_S01_008_C_TEXT_14": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_14"
+  },
+  "MOV_S01_008_C_TEXT_15": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_15"
+  },
+  "MOV_S01_008_C_TEXT_16": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_16"
+  },
+  "MOV_S01_008_C_TEXT_17": {
+   "speaker": "MOV_CHR_TOJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_17"
+  },
+  "MOV_S01_008_C_TEXT_18": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_008_C_TEXT_18"
+  },
+  "MOV_S01_009_A_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_01"
+  },
+  "MOV_S01_009_A_TEXT_02": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_02"
+  },
+  "MOV_S01_009_A_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_03"
+  },
+  "MOV_S01_009_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_04"
+  },
+  "MOV_S01_009_A_TEXT_05": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_05"
+  },
+  "MOV_S01_009_A_TEXT_06_A": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_06_A"
+  },
+  "MOV_S01_009_A_TEXT_06_B": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_06_B"
+  },
+  "MOV_S01_009_A_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_07"
+  },
+  "MOV_S01_009_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_08"
+  },
+  "MOV_S01_009_A_TEXT_09": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_09"
+  },
+  "MOV_S01_009_A_TEXT_10": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_10"
+  },
+  "MOV_S01_009_A_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_11"
+  },
+  "MOV_S01_009_A_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_12"
+  },
+  "MOV_S01_009_A_TEXT_13": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_A_TEXT_13"
+  },
+  "MOV_S01_009_B_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_01"
+  },
+  "MOV_S01_009_B_TEXT_02": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_02"
+  },
+  "MOV_S01_009_B_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_03"
+  },
+  "MOV_S01_009_B_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_04"
+  },
+  "MOV_S01_009_B_TEXT_05": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_05"
+  },
+  "MOV_S01_009_B_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_06"
+  },
+  "MOV_S01_009_B_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_07"
+  },
+  "MOV_S01_009_B_TEXT_08": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_08"
+  },
+  "MOV_S01_009_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_09"
+  },
+  "MOV_S01_009_B_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_10"
+  },
+  "MOV_S01_009_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_11"
+  },
+  "MOV_S01_009_B_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_12"
+  },
+  "MOV_S01_009_B_TEXT_13": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_B_TEXT_13"
+  },
+  "MOV_S01_009_C_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_01"
+  },
+  "MOV_S01_009_C_TEXT_02": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_02"
+  },
+  "MOV_S01_009_C_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_03"
+  },
+  "MOV_S01_009_C_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_04"
+  },
+  "MOV_S01_009_C_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_05"
+  },
+  "MOV_S01_009_C_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_06"
+  },
+  "MOV_S01_009_C_TEXT_07": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_07"
+  },
+  "MOV_S01_009_C_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_08"
+  },
+  "MOV_S01_009_C_TEXT_09": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_09"
+  },
+  "MOV_S01_009_C_TEXT_10": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_10"
+  },
+  "MOV_S01_009_C_TEXT_11": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_11"
+  },
+  "MOV_S01_009_C_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S01_009_C_TEXT_12"
+  },
+  "MOV_S02_001_A_TEXT_01": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_01"
+  },
+  "MOV_S02_001_A_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_02"
+  },
+  "MOV_S02_001_A_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_03"
+  },
+  "MOV_S02_001_A_TEXT_04": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_04"
+  },
+  "MOV_S02_001_A_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_05"
+  },
+  "MOV_S02_001_A_TEXT_06": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_06"
+  },
+  "MOV_S02_001_A_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_07"
+  },
+  "MOV_S02_001_A_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_08"
+  },
+  "MOV_S02_001_A_TEXT_09": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_09"
+  },
+  "MOV_S02_001_A_TEXT_10": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_10"
+  },
+  "MOV_S02_001_A_TEXT_11": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_11"
+  },
+  "MOV_S02_001_A_TEXT_12": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_A_TEXT_12"
+  },
+  "MOV_S02_001_B_TEXT_01": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_01"
+  },
+  "MOV_S02_001_B_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_02"
+  },
+  "MOV_S02_001_B_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_03"
+  },
+  "MOV_S02_001_B_TEXT_04": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_04"
+  },
+  "MOV_S02_001_B_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_05"
+  },
+  "MOV_S02_001_B_TEXT_06": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_06"
+  },
+  "MOV_S02_001_B_TEXT_07": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_07"
+  },
+  "MOV_S02_001_B_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_B_TEXT_08"
+  },
+  "MOV_S02_001_C_TEXT_01": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_01"
+  },
+  "MOV_S02_001_C_TEXT_02": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_02"
+  },
+  "MOV_S02_001_C_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_03"
+  },
+  "MOV_S02_001_C_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_04"
+  },
+  "MOV_S02_001_C_TEXT_05": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_05"
+  },
+  "MOV_S02_001_C_TEXT_06": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_06"
+  },
+  "MOV_S02_001_C_TEXT_07": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_07"
+  },
+  "MOV_S02_001_C_TEXT_08": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_08"
+  },
+  "MOV_S02_001_C_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_09"
+  },
+  "MOV_S02_001_C_TEXT_10": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_10"
+  },
+  "MOV_S02_001_C_TEXT_11": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_11"
+  },
+  "MOV_S02_001_C_TEXT_12": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_12"
+  },
+  "MOV_S02_001_C_TEXT_13": {
+   "speaker": "MOV_CHR_MAR_001_NAME_01",
+   "statement": "MOV_S02_001_C_TEXT_13"
+  },
+  "MOV_S02_002_A_TEXT_01": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_01"
+  },
+  "MOV_S02_002_A_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_02"
+  },
+  "MOV_S02_002_A_TEXT_03": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_03"
+  },
+  "MOV_S02_002_A_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_04"
+  },
+  "MOV_S02_002_A_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_05"
+  },
+  "MOV_S02_002_A_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_06"
+  },
+  "MOV_S02_002_A_TEXT_07": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_07"
+  },
+  "MOV_S02_002_A_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_08"
+  },
+  "MOV_S02_002_A_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_09"
+  },
+  "MOV_S02_002_A_TEXT_10": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_10"
+  },
+  "MOV_S02_002_A_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_11"
+  },
+  "MOV_S02_002_A_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_12"
+  },
+  "MOV_S02_002_A_TEXT_13": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_A_TEXT_13"
+  },
+  "MOV_S02_002_B_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_01"
+  },
+  "MOV_S02_002_B_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_02"
+  },
+  "MOV_S02_002_B_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_03"
+  },
+  "MOV_S02_002_B_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_04"
+  },
+  "MOV_S02_002_B_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_05"
+  },
+  "MOV_S02_002_B_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_06"
+  },
+  "MOV_S02_002_B_TEXT_07": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_07"
+  },
+  "MOV_S02_002_B_TEXT_08": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_08"
+  },
+  "MOV_S02_002_B_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_09"
+  },
+  "MOV_S02_002_B_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_10"
+  },
+  "MOV_S02_002_B_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_11"
+  },
+  "MOV_S02_002_B_TEXT_12": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_12"
+  },
+  "MOV_S02_002_B_TEXT_13": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_B_TEXT_13"
+  },
+  "MOV_S02_002_C_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_01"
+  },
+  "MOV_S02_002_C_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_02"
+  },
+  "MOV_S02_002_C_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_03"
+  },
+  "MOV_S02_002_C_TEXT_03B": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_03B"
+  },
+  "MOV_S02_002_C_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_04"
+  },
+  "MOV_S02_002_C_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_05"
+  },
+  "MOV_S02_002_C_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_06"
+  },
+  "MOV_S02_002_C_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_07"
+  },
+  "MOV_S02_002_C_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_08"
+  },
+  "MOV_S02_002_C_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_09"
+  },
+  "MOV_S02_002_C_TEXT_10": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_10"
+  },
+  "MOV_S02_002_C_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_11"
+  },
+  "MOV_S02_002_C_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_12"
+  },
+  "MOV_S02_002_C_TEXT_13": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_002_C_TEXT_13"
+  },
+  "MOV_S02_003_A_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_01"
+  },
+  "MOV_S02_003_A_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_02"
+  },
+  "MOV_S02_003_A_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_03"
+  },
+  "MOV_S02_003_A_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_04"
+  },
+  "MOV_S02_003_A_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_05"
+  },
+  "MOV_S02_003_A_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_06"
+  },
+  "MOV_S02_003_A_TEXT_07": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_07"
+  },
+  "MOV_S02_003_A_TEXT_08": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_08"
+  },
+  "MOV_S02_003_A_TEXT_09": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_A_TEXT_09"
+  },
+  "MOV_S02_003_B_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_01"
+  },
+  "MOV_S02_003_B_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_02"
+  },
+  "MOV_S02_003_B_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_03"
+  },
+  "MOV_S02_003_B_TEXT_04": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_04"
+  },
+  "MOV_S02_003_B_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_05"
+  },
+  "MOV_S02_003_B_TEXT_06": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_06"
+  },
+  "MOV_S02_003_B_TEXT_07": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_B_TEXT_07"
+  },
+  "MOV_S02_003_C_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_01"
+  },
+  "MOV_S02_003_C_TEXT_01B": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_01B"
+  },
+  "MOV_S02_003_C_TEXT_02": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_02"
+  },
+  "MOV_S02_003_C_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_03"
+  },
+  "MOV_S02_003_C_TEXT_04": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_04"
+  },
+  "MOV_S02_003_C_TEXT_05": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_05"
+  },
+  "MOV_S02_003_C_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_06"
+  },
+  "MOV_S02_003_C_TEXT_07": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_07"
+  },
+  "MOV_S02_003_C_TEXT_08": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_08"
+  },
+  "MOV_S02_003_C_TEXT_09": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_09"
+  },
+  "MOV_S02_003_C_TEXT_10": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_10"
+  },
+  "MOV_S02_003_C_TEXT_11": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_11"
+  },
+  "MOV_S02_003_C_TEXT_12": {
+   "speaker": "MOV_CHR_ASK_001_NAME_01",
+   "statement": "MOV_S02_003_C_TEXT_12"
+  },
+  "MOV_S02_004_A_TEXT_01": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_01"
+  },
+  "MOV_S02_004_A_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_02"
+  },
+  "MOV_S02_004_A_TEXT_03": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_03"
+  },
+  "MOV_S02_004_A_TEXT_04": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_04"
+  },
+  "MOV_S02_004_A_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_05"
+  },
+  "MOV_S02_004_A_TEXT_06": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_06"
+  },
+  "MOV_S02_004_A_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_A_TEXT_07"
+  },
+  "MOV_S02_004_B_TEXT_01": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_01"
+  },
+  "MOV_S02_004_B_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_02"
+  },
+  "MOV_S02_004_B_TEXT_03": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_03"
+  },
+  "MOV_S02_004_B_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_04"
+  },
+  "MOV_S02_004_B_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_05"
+  },
+  "MOV_S02_004_B_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_07"
+  },
+  "MOV_S02_004_B_TEXT_08": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_08"
+  },
+  "MOV_S02_004_B_TEXT_08B": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_08B"
+  },
+  "MOV_S02_004_B_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_B_TEXT_09"
+  },
+  "MOV_S02_004_C_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_01"
+  },
+  "MOV_S02_004_C_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_02"
+  },
+  "MOV_S02_004_C_TEXT_03": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_03"
+  },
+  "MOV_S02_004_C_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_04"
+  },
+  "MOV_S02_004_C_TEXT_05": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_05"
+  },
+  "MOV_S02_004_C_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_06"
+  },
+  "MOV_S02_004_C_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_07"
+  },
+  "MOV_S02_004_C_TEXT_08": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_08"
+  },
+  "MOV_S02_004_C_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_09"
+  },
+  "MOV_S02_004_C_TEXT_10": {
+   "speaker": "MOV_CHR_GND_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_10"
+  },
+  "MOV_S02_004_C_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_004_C_TEXT_11"
+  },
+  "MOV_S02_005_A_TEXT_01": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_01"
+  },
+  "MOV_S02_005_A_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_02"
+  },
+  "MOV_S02_005_A_TEXT_03": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_03"
+  },
+  "MOV_S02_005_A_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_04"
+  },
+  "MOV_S02_005_A_TEXT_05": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_05"
+  },
+  "MOV_S02_005_A_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_06"
+  },
+  "MOV_S02_005_A_TEXT_07": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_07"
+  },
+  "MOV_S02_005_A_TEXT_08": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_08"
+  },
+  "MOV_S02_005_A_TEXT_08B": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_08B"
+  },
+  "MOV_S02_005_A_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_09"
+  },
+  "MOV_S02_005_A_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_10"
+  },
+  "MOV_S02_005_A_TEXT_11": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_11"
+  },
+  "MOV_S02_005_A_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_12"
+  },
+  "MOV_S02_005_A_TEXT_13": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_A_TEXT_13"
+  },
+  "MOV_S02_005_B_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_01"
+  },
+  "MOV_S02_005_B_TEXT_02": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_02"
+  },
+  "MOV_S02_005_B_TEXT_03": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_03"
+  },
+  "MOV_S02_005_B_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_04"
+  },
+  "MOV_S02_005_B_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_05"
+  },
+  "MOV_S02_005_B_TEXT_06": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_06"
+  },
+  "MOV_S02_005_B_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_07"
+  },
+  "MOV_S02_005_B_TEXT_08": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_08"
+  },
+  "MOV_S02_005_B_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_09"
+  },
+  "MOV_S02_005_B_TEXT_10": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_10"
+  },
+  "MOV_S02_005_B_TEXT_11": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_11"
+  },
+  "MOV_S02_005_B_TEXT_11B": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_11B"
+  },
+  "MOV_S02_005_B_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_12"
+  },
+  "MOV_S02_005_B_TEXT_13": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_B_TEXT_13"
+  },
+  "MOV_S02_005_C_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_01"
+  },
+  "MOV_S02_005_C_TEXT_02": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_02"
+  },
+  "MOV_S02_005_C_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_03"
+  },
+  "MOV_S02_005_C_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_04"
+  },
+  "MOV_S02_005_C_TEXT_05": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_05"
+  },
+  "MOV_S02_005_C_TEXT_06": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_06"
+  },
+  "MOV_S02_005_C_TEXT_06B": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_06B"
+  },
+  "MOV_S02_005_C_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_07"
+  },
+  "MOV_S02_005_C_TEXT_08": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_08"
+  },
+  "MOV_S02_005_C_TEXT_09": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_09"
+  },
+  "MOV_S02_005_C_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_10"
+  },
+  "MOV_S02_005_C_TEXT_11": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_11"
+  },
+  "MOV_S02_005_C_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_12"
+  },
+  "MOV_S02_005_C_TEXT_13": {
+   "speaker": "MOV_CHR_RTK_001_NAME_01",
+   "statement": "MOV_S02_005_C_TEXT_13"
+  },
+  "MOV_S02_006_A_TEXT_01": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_01"
+  },
+  "MOV_S02_006_A_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_02"
+  },
+  "MOV_S02_006_A_TEXT_03": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_03"
+  },
+  "MOV_S02_006_A_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_04"
+  },
+  "MOV_S02_006_A_TEXT_05": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_05"
+  },
+  "MOV_S02_006_A_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_06"
+  },
+  "MOV_S02_006_A_TEXT_06B": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_06B"
+  },
+  "MOV_S02_006_A_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_07"
+  },
+  "MOV_S02_006_A_TEXT_08": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_08"
+  },
+  "MOV_S02_006_A_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_09"
+  },
+  "MOV_S02_006_A_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_10"
+  },
+  "MOV_S02_006_A_TEXT_10B": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_10B"
+  },
+  "MOV_S02_006_A_TEXT_11": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_11"
+  },
+  "MOV_S02_006_A_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_A_TEXT_12"
+  },
+  "MOV_S02_006_B_TEXT_01": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_01"
+  },
+  "MOV_S02_006_B_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_02"
+  },
+  "MOV_S02_006_B_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_03"
+  },
+  "MOV_S02_006_B_TEXT_04": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_04"
+  },
+  "MOV_S02_006_B_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_05"
+  },
+  "MOV_S02_006_B_TEXT_06": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_06"
+  },
+  "MOV_S02_006_B_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_07"
+  },
+  "MOV_S02_006_B_TEXT_08": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_08"
+  },
+  "MOV_S02_006_B_TEXT_08B": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_08B"
+  },
+  "MOV_S02_006_B_TEXT_09": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_09"
+  },
+  "MOV_S02_006_B_TEXT_10": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_10"
+  },
+  "MOV_S02_006_B_TEXT_11": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_11"
+  },
+  "MOV_S02_006_B_TEXT_11B": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_11B"
+  },
+  "MOV_S02_006_B_TEXT_12": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_12"
+  },
+  "MOV_S02_006_B_TEXT_13": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_13"
+  },
+  "MOV_S02_006_B_TEXT_14": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_14"
+  },
+  "MOV_S02_006_B_TEXT_14B": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_14B"
+  },
+  "MOV_S02_006_B_TEXT_15": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_15"
+  },
+  "MOV_S02_006_B_TEXT_16": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_B_TEXT_16"
+  },
+  "MOV_S02_006_C_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_01"
+  },
+  "MOV_S02_006_C_TEXT_02": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_02"
+  },
+  "MOV_S02_006_C_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_03"
+  },
+  "MOV_S02_006_C_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_04"
+  },
+  "MOV_S02_006_C_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_05"
+  },
+  "MOV_S02_006_C_TEXT_06": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_06"
+  },
+  "MOV_S02_006_C_TEXT_07": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_07"
+  },
+  "MOV_S02_006_C_TEXT_08": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_08"
+  },
+  "MOV_S02_006_C_TEXT_09": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_09"
+  },
+  "MOV_S02_006_C_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_10"
+  },
+  "MOV_S02_006_C_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_11"
+  },
+  "MOV_S02_006_C_TEXT_12": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S02_006_C_TEXT_12"
+  },
+  "MOV_S03_001_A_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_01"
+  },
+  "MOV_S03_001_A_TEXT_02": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_02"
+  },
+  "MOV_S03_001_A_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_03"
+  },
+  "MOV_S03_001_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_04"
+  },
+  "MOV_S03_001_A_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_05"
+  },
+  "MOV_S03_001_A_TEXT_06": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_06"
+  },
+  "MOV_S03_001_A_TEXT_07": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_07"
+  },
+  "MOV_S03_001_A_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_09"
+  },
+  "MOV_S03_001_A_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_10"
+  },
+  "MOV_S03_001_A_TEXT_11": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_11"
+  },
+  "MOV_S03_001_A_TEXT_12": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_12"
+  },
+  "MOV_S03_001_A_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_A_TEXT_13"
+  },
+  "MOV_S03_001_B_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_01"
+  },
+  "MOV_S03_001_B_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_02"
+  },
+  "MOV_S03_001_B_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_03"
+  },
+  "MOV_S03_001_B_TEXT_04": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_04"
+  },
+  "MOV_S03_001_B_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_05"
+  },
+  "MOV_S03_001_B_TEXT_06": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_06"
+  },
+  "MOV_S03_001_B_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_07"
+  },
+  "MOV_S03_001_B_TEXT_08": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_08"
+  },
+  "MOV_S03_001_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_09"
+  },
+  "MOV_S03_001_B_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_10"
+  },
+  "MOV_S03_001_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_11"
+  },
+  "MOV_S03_001_B_TEXT_12": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_12"
+  },
+  "MOV_S03_001_B_TEXT_13": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_13"
+  },
+  "MOV_S03_001_B_TEXT_14": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_14"
+  },
+  "MOV_S03_001_B_TEXT_15": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_15"
+  },
+  "MOV_S03_001_B_TEXT_16": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_16"
+  },
+  "MOV_S03_001_B_TEXT_17": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_B_TEXT_17"
+  },
+  "MOV_S03_001_C_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_01"
+  },
+  "MOV_S03_001_C_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_02"
+  },
+  "MOV_S03_001_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_03"
+  },
+  "MOV_S03_001_C_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_04"
+  },
+  "MOV_S03_001_C_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_05"
+  },
+  "MOV_S03_001_C_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_07"
+  },
+  "MOV_S03_001_C_TEXT_08": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_08"
+  },
+  "MOV_S03_001_C_TEXT_09": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_09"
+  },
+  "MOV_S03_001_C_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_10"
+  },
+  "MOV_S03_001_C_TEXT_11": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_11"
+  },
+  "MOV_S03_001_C_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_12"
+  },
+  "MOV_S03_001_C_TEXT_13": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_13"
+  },
+  "MOV_S03_001_C_TEXT_14": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_001_C_TEXT_14"
+  },
+  "MOV_S03_002_A_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_A_TEXT_01"
+  },
+  "MOV_S03_002_A_TEXT_02": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_A_TEXT_02"
+  },
+  "MOV_S03_002_A_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_A_TEXT_03"
+  },
+  "MOV_S03_002_B_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_B_TEXT_01"
+  },
+  "MOV_S03_002_B_TEXT_02": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_B_TEXT_02"
+  },
+  "MOV_S03_002_C_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_C_TEXT_01"
+  },
+  "MOV_S03_002_C_TEXT_02": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_C_TEXT_02"
+  },
+  "MOV_S03_002_C_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_002_C_TEXT_03"
+  },
+  "MOV_S03_003_A_TEXT_01": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_01"
+  },
+  "MOV_S03_003_A_TEXT_02": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_02"
+  },
+  "MOV_S03_003_A_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_03"
+  },
+  "MOV_S03_003_A_TEXT_04": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_04"
+  },
+  "MOV_S03_003_A_TEXT_05": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_05"
+  },
+  "MOV_S03_003_A_TEXT_06": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_A_TEXT_06"
+  },
+  "MOV_S03_003_B_TEXT_01": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_B_TEXT_01"
+  },
+  "MOV_S03_003_B_TEXT_02": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_B_TEXT_02"
+  },
+  "MOV_S03_003_B_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_B_TEXT_03"
+  },
+  "MOV_S03_003_C_TEXT_01": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_01"
+  },
+  "MOV_S03_003_C_TEXT_02": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_02"
+  },
+  "MOV_S03_003_C_TEXT_03": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_03"
+  },
+  "MOV_S03_003_C_TEXT_04": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_04"
+  },
+  "MOV_S03_003_C_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_05"
+  },
+  "MOV_S03_003_C_TEXT_06": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_06"
+  },
+  "MOV_S03_003_C_TEXT_07": {
+   "speaker": "MOV_CHR_FYT_001_NAME_01",
+   "statement": "MOV_S03_003_C_TEXT_07"
+  },
+  "MOV_S03_004_A_TEXT_01": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_01"
+  },
+  "MOV_S03_004_A_TEXT_02": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_02"
+  },
+  "MOV_S03_004_A_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_03"
+  },
+  "MOV_S03_004_A_TEXT_04": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_04"
+  },
+  "MOV_S03_004_A_TEXT_05": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_05"
+  },
+  "MOV_S03_004_A_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_06"
+  },
+  "MOV_S03_004_A_TEXT_07": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_07"
+  },
+  "MOV_S03_004_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_08"
+  },
+  "MOV_S03_004_A_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_09"
+  },
+  "MOV_S03_004_A_TEXT_10": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_10"
+  },
+  "MOV_S03_004_A_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_A_TEXT_11"
+  },
+  "MOV_S03_004_B_TEXT_01": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_01"
+  },
+  "MOV_S03_004_B_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_02"
+  },
+  "MOV_S03_004_B_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_03"
+  },
+  "MOV_S03_004_B_TEXT_04": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_04"
+  },
+  "MOV_S03_004_B_TEXT_05": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_05"
+  },
+  "MOV_S03_004_B_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_06"
+  },
+  "MOV_S03_004_B_TEXT_07": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_07"
+  },
+  "MOV_S03_004_B_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_08"
+  },
+  "MOV_S03_004_B_TEXT_09": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_09"
+  },
+  "MOV_S03_004_B_TEXT_10": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_10"
+  },
+  "MOV_S03_004_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_11"
+  },
+  "MOV_S03_004_B_TEXT_12": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_12"
+  },
+  "MOV_S03_004_B_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_13"
+  },
+  "MOV_S03_004_B_TEXT_14": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_B_TEXT_14"
+  },
+  "MOV_S03_004_C_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_01"
+  },
+  "MOV_S03_004_C_TEXT_02": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_02"
+  },
+  "MOV_S03_004_C_TEXT_03": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_03"
+  },
+  "MOV_S03_004_C_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_04"
+  },
+  "MOV_S03_004_C_TEXT_05": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_05"
+  },
+  "MOV_S03_004_C_TEXT_06": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_06"
+  },
+  "MOV_S03_004_C_TEXT_07": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_07"
+  },
+  "MOV_S03_004_C_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_08"
+  },
+  "MOV_S03_004_C_TEXT_09": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_09"
+  },
+  "MOV_S03_004_C_TEXT_10": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_10"
+  },
+  "MOV_S03_004_C_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_11"
+  },
+  "MOV_S03_004_C_TEXT_12": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_12"
+  },
+  "MOV_S03_004_C_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_13"
+  },
+  "MOV_S03_004_C_TEXT_14": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_14"
+  },
+  "MOV_S03_004_C_TEXT_15": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_15"
+  },
+  "MOV_S03_004_C_TEXT_16": {
+   "speaker": "MOV_CHR_SKR_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_16"
+  },
+  "MOV_S03_004_C_TEXT_17": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_004_C_TEXT_17"
+  },
+  "MOV_S03_005_A_TEXT_01": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_01"
+  },
+  "MOV_S03_005_A_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_02"
+  },
+  "MOV_S03_005_A_TEXT_03": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_03"
+  },
+  "MOV_S03_005_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_04"
+  },
+  "MOV_S03_005_A_TEXT_05": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_05"
+  },
+  "MOV_S03_005_A_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_06"
+  },
+  "MOV_S03_005_A_TEXT_07": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_07"
+  },
+  "MOV_S03_005_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_08"
+  },
+  "MOV_S03_005_A_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_09"
+  },
+  "MOV_S03_005_A_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_10"
+  },
+  "MOV_S03_005_A_TEXT_11": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_11"
+  },
+  "MOV_S03_005_A_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_13"
+  },
+  "MOV_S03_005_A_TEXT_14": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_14"
+  },
+  "MOV_S03_005_A_TEXT_15": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_A_TEXT_15"
+  },
+  "MOV_S03_005_B_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_01"
+  },
+  "MOV_S03_005_B_TEXT_02": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_02"
+  },
+  "MOV_S03_005_B_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_03"
+  },
+  "MOV_S03_005_B_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_04"
+  },
+  "MOV_S03_005_B_TEXT_05": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_05"
+  },
+  "MOV_S03_005_B_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_06"
+  },
+  "MOV_S03_005_B_TEXT_07": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_07"
+  },
+  "MOV_S03_005_B_TEXT_08": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_08"
+  },
+  "MOV_S03_005_B_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_09"
+  },
+  "MOV_S03_005_B_TEXT_10": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_10"
+  },
+  "MOV_S03_005_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_11"
+  },
+  "MOV_S03_005_B_TEXT_12": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_12"
+  },
+  "MOV_S03_005_B_TEXT_14": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_14"
+  },
+  "MOV_S03_005_B_TEXT_15": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_B_TEXT_15"
+  },
+  "MOV_S03_005_C_TEXT_01": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_01"
+  },
+  "MOV_S03_005_C_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_02"
+  },
+  "MOV_S03_005_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_03"
+  },
+  "MOV_S03_005_C_TEXT_04": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_04"
+  },
+  "MOV_S03_005_C_TEXT_05": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_05"
+  },
+  "MOV_S03_005_C_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_06"
+  },
+  "MOV_S03_005_C_TEXT_07": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_07"
+  },
+  "MOV_S03_005_C_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_08"
+  },
+  "MOV_S03_005_C_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_09"
+  },
+  "MOV_S03_005_C_TEXT_10": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_10"
+  },
+  "MOV_S03_005_C_TEXT_11": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_11"
+  },
+  "MOV_S03_005_C_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_12"
+  },
+  "MOV_S03_005_C_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_13"
+  },
+  "MOV_S03_005_C_TEXT_14": {
+   "speaker": "MOV_CHR_MYA_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_14"
+  },
+  "MOV_S03_005_C_TEXT_15": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_005_C_TEXT_15"
+  },
+  "MOV_S03_006_A_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_01"
+  },
+  "MOV_S03_006_A_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_02"
+  },
+  "MOV_S03_006_A_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_03"
+  },
+  "MOV_S03_006_A_TEXT_04": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_04"
+  },
+  "MOV_S03_006_A_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_05"
+  },
+  "MOV_S03_006_A_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_06"
+  },
+  "MOV_S03_006_A_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_07"
+  },
+  "MOV_S03_006_A_TEXT_08": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_08"
+  },
+  "MOV_S03_006_A_TEXT_09": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_09"
+  },
+  "MOV_S03_006_A_TEXT_10": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_10"
+  },
+  "MOV_S03_006_A_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_11"
+  },
+  "MOV_S03_006_A_TEXT_12": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_A_TEXT_12"
+  },
+  "MOV_S03_006_B_TEXT_01": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_01"
+  },
+  "MOV_S03_006_B_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_02"
+  },
+  "MOV_S03_006_B_TEXT_03": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_03"
+  },
+  "MOV_S03_006_B_TEXT_04": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_04"
+  },
+  "MOV_S03_006_B_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_05"
+  },
+  "MOV_S03_006_B_TEXT_06": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_06"
+  },
+  "MOV_S03_006_B_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_07"
+  },
+  "MOV_S03_006_B_TEXT_08": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_08"
+  },
+  "MOV_S03_006_B_TEXT_09": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_09"
+  },
+  "MOV_S03_006_B_TEXT_10": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_10"
+  },
+  "MOV_S03_006_B_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_11"
+  },
+  "MOV_S03_006_B_TEXT_12": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_12"
+  },
+  "MOV_S03_006_B_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_13"
+  },
+  "MOV_S03_006_B_TEXT_14": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_B_TEXT_14"
+  },
+  "MOV_S03_006_C_TEXT_01": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_01"
+  },
+  "MOV_S03_006_C_TEXT_02": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_02"
+  },
+  "MOV_S03_006_C_TEXT_03": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_03"
+  },
+  "MOV_S03_006_C_TEXT_04": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_04"
+  },
+  "MOV_S03_006_C_TEXT_05": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_05"
+  },
+  "MOV_S03_006_C_TEXT_06": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_06"
+  },
+  "MOV_S03_006_C_TEXT_07": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_07"
+  },
+  "MOV_S03_006_C_TEXT_08": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_08"
+  },
+  "MOV_S03_006_C_TEXT_09": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_09"
+  },
+  "MOV_S03_006_C_TEXT_10": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_10"
+  },
+  "MOV_S03_006_C_TEXT_11": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_11"
+  },
+  "MOV_S03_006_C_TEXT_12": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_12"
+  },
+  "MOV_S03_006_C_TEXT_13": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_13"
+  },
+  "MOV_S03_006_C_TEXT_14": {
+   "speaker": "MOV_CHR_MST_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_14"
+  },
+  "MOV_S03_006_C_TEXT_16": {
+   "speaker": "MOV_CHR_SNJ_001_NAME_01",
+   "statement": "MOV_S03_006_C_TEXT_16"
+  },
+  "MOV_S03_007_A_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_01"
+  },
+  "MOV_S03_007_A_TEXT_02": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_02"
+  },
+  "MOV_S03_007_A_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_03"
+  },
+  "MOV_S03_007_A_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_04"
+  },
+  "MOV_S03_007_A_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_05"
+  },
+  "MOV_S03_007_A_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_06"
+  },
+  "MOV_S03_007_A_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_07"
+  },
+  "MOV_S03_007_A_TEXT_08": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_08"
+  },
+  "MOV_S03_007_A_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_09"
+  },
+  "MOV_S03_007_A_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_10"
+  },
+  "MOV_S03_007_A_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_11"
+  },
+  "MOV_S03_007_A_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_12"
+  },
+  "MOV_S03_007_A_TEXT_13": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_13"
+  },
+  "MOV_S03_007_A_TEXT_14": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_14"
+  },
+  "MOV_S03_007_A_TEXT_15": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_15"
+  },
+  "MOV_S03_007_A_TEXT_16": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_A_TEXT_16"
+  },
+  "MOV_S03_007_B_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_01"
+  },
+  "MOV_S03_007_B_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_02"
+  },
+  "MOV_S03_007_B_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_03"
+  },
+  "MOV_S03_007_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_04"
+  },
+  "MOV_S03_007_B_TEXT_05": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_05"
+  },
+  "MOV_S03_007_B_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_06"
+  },
+  "MOV_S03_007_B_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_07"
+  },
+  "MOV_S03_007_B_TEXT_08": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_08"
+  },
+  "MOV_S03_007_B_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_09"
+  },
+  "MOV_S03_007_B_TEXT_10": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_10"
+  },
+  "MOV_S03_007_B_TEXT_11": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_11"
+  },
+  "MOV_S03_007_B_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_12"
+  },
+  "MOV_S03_007_B_TEXT_13": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_13"
+  },
+  "MOV_S03_007_B_TEXT_14": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_14"
+  },
+  "MOV_S03_007_B_TEXT_15": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_15"
+  },
+  "MOV_S03_007_B_TEXT_16": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_B_TEXT_16"
+  },
+  "MOV_S03_007_C_TEXT_01": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_01"
+  },
+  "MOV_S03_007_C_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_02"
+  },
+  "MOV_S03_007_C_TEXT_03": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_03"
+  },
+  "MOV_S03_007_C_TEXT_04": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_04"
+  },
+  "MOV_S03_007_C_TEXT_05": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_05"
+  },
+  "MOV_S03_007_C_TEXT_06": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_06"
+  },
+  "MOV_S03_007_C_TEXT_07": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_07"
+  },
+  "MOV_S03_007_C_TEXT_08": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_08"
+  },
+  "MOV_S03_007_C_TEXT_09": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_09"
+  },
+  "MOV_S03_007_C_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_10"
+  },
+  "MOV_S03_007_C_TEXT_11": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_11"
+  },
+  "MOV_S03_007_C_TEXT_12": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_12"
+  },
+  "MOV_S03_007_C_TEXT_13": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_13"
+  },
+  "MOV_S03_007_C_TEXT_14": {
+   "speaker": "MOV_CHR_KTN_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_14"
+  },
+  "MOV_S03_007_C_TEXT_16": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_007_C_TEXT_16"
+  },
+  "MOV_S03_008_A_TEXT_01": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_01"
+  },
+  "MOV_S03_008_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_02"
+  },
+  "MOV_S03_008_A_TEXT_03": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_03"
+  },
+  "MOV_S03_008_A_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_04"
+  },
+  "MOV_S03_008_A_TEXT_05": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_05"
+  },
+  "MOV_S03_008_A_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_06"
+  },
+  "MOV_S03_008_A_TEXT_07": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_07"
+  },
+  "MOV_S03_008_A_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_08"
+  },
+  "MOV_S03_008_A_TEXT_09": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_09"
+  },
+  "MOV_S03_008_A_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_10"
+  },
+  "MOV_S03_008_A_TEXT_11": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_11"
+  },
+  "MOV_S03_008_A_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_A_TEXT_12"
+  },
+  "MOV_S03_008_B_TEXT_01": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_01"
+  },
+  "MOV_S03_008_B_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_02"
+  },
+  "MOV_S03_008_B_TEXT_03": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_03"
+  },
+  "MOV_S03_008_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_04"
+  },
+  "MOV_S03_008_B_TEXT_05": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_05"
+  },
+  "MOV_S03_008_B_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_06"
+  },
+  "MOV_S03_008_B_TEXT_07": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_07"
+  },
+  "MOV_S03_008_B_TEXT_08": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_08"
+  },
+  "MOV_S03_008_B_TEXT_09": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_09"
+  },
+  "MOV_S03_008_B_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_10"
+  },
+  "MOV_S03_008_B_TEXT_11": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_11"
+  },
+  "MOV_S03_008_B_TEXT_12": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_B_TEXT_12"
+  },
+  "MOV_S03_008_C_TEXT_01": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_01"
+  },
+  "MOV_S03_008_C_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_02"
+  },
+  "MOV_S03_008_C_TEXT_03": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_03"
+  },
+  "MOV_S03_008_C_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_04"
+  },
+  "MOV_S03_008_C_TEXT_05": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_05"
+  },
+  "MOV_S03_008_C_TEXT_06": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_06"
+  },
+  "MOV_S03_008_C_TEXT_07": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_07"
+  },
+  "MOV_S03_008_C_TEXT_08": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_08"
+  },
+  "MOV_S03_008_C_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_09"
+  },
+  "MOV_S03_008_C_TEXT_10": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_10"
+  },
+  "MOV_S03_008_C_TEXT_11": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_11"
+  },
+  "MOV_S03_008_C_TEXT_12": {
+   "speaker": "MOV_CHR_HTM_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_12"
+  },
+  "MOV_S03_008_C_TEXT_13": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_008_C_TEXT_13"
+  },
+  "MOV_S03_009_A_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_01"
+  },
+  "MOV_S03_009_A_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_02"
+  },
+  "MOV_S03_009_A_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_03"
+  },
+  "MOV_S03_009_A_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_04"
+  },
+  "MOV_S03_009_A_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_05"
+  },
+  "MOV_S03_009_A_TEXT_06": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_06"
+  },
+  "MOV_S03_009_A_TEXT_07": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_07"
+  },
+  "MOV_S03_009_A_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_08"
+  },
+  "MOV_S03_009_A_TEXT_09": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_09"
+  },
+  "MOV_S03_009_A_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_10"
+  },
+  "MOV_S03_009_A_TEXT_11": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_11"
+  },
+  "MOV_S03_009_A_TEXT_12": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_A_TEXT_12"
+  },
+  "MOV_S03_009_B_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_01"
+  },
+  "MOV_S03_009_B_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_02"
+  },
+  "MOV_S03_009_B_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_03"
+  },
+  "MOV_S03_009_B_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_04"
+  },
+  "MOV_S03_009_B_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_05"
+  },
+  "MOV_S03_009_B_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_06"
+  },
+  "MOV_S03_009_B_TEXT_07": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_07"
+  },
+  "MOV_S03_009_B_TEXT_08": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_08"
+  },
+  "MOV_S03_009_B_TEXT_09": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_09"
+  },
+  "MOV_S03_009_B_TEXT_10": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_10"
+  },
+  "MOV_S03_009_B_TEXT_11": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_11"
+  },
+  "MOV_S03_009_B_TEXT_12": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_12"
+  },
+  "MOV_S03_009_B_TEXT_13": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_B_TEXT_13"
+  },
+  "MOV_S03_009_C_TEXT_01": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_01"
+  },
+  "MOV_S03_009_C_TEXT_02": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_02"
+  },
+  "MOV_S03_009_C_TEXT_03": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_03"
+  },
+  "MOV_S03_009_C_TEXT_04": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_04"
+  },
+  "MOV_S03_009_C_TEXT_05": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_05"
+  },
+  "MOV_S03_009_C_TEXT_06": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_06"
+  },
+  "MOV_S03_009_C_TEXT_07": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_07"
+  },
+  "MOV_S03_009_C_TEXT_08": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_08"
+  },
+  "MOV_S03_009_C_TEXT_09": {
+   "speaker": "MOV_CHR_KWR_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_09"
+  },
+  "MOV_S03_009_C_TEXT_10": {
+   "speaker": "MOV_CHR_REI_001_NAME_01",
+   "statement": "MOV_S03_009_C_TEXT_10"
+  }
+ }
+}

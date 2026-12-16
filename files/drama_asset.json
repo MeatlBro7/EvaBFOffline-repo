@@ -1,0 +1,5261 @@
+{
+ "rowStruct": "PRJMasterDramaAssetTableRow",
+ "rows": {
+  "MEA_CHR_SNJ_001_P01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_smile03"
+  },
+  "MEA_CHR_SNJ_001_P01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_shocked02"
+  },
+  "MEA_CHR_SNJ_001_P01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_sad02"
+  },
+  "MEA_CHR_SNJ_002_U01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_smile03"
+  },
+  "MEA_CHR_SNJ_002_U01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_shocked02"
+  },
+  "MEA_CHR_SNJ_002_U01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_sad02"
+  },
+  "MEA_CHR_SNJ_005_C01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_smile03"
+  },
+  "MEA_CHR_SNJ_005_C01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_shocked02"
+  },
+  "MEA_CHR_SNJ_005_C01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_sad02"
+  },
+  "MEA_CHR_SNJ_003_P02_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_smile03"
+  },
+  "MEA_CHR_SNJ_003_P02_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_shocked02"
+  },
+  "MEA_CHR_SNJ_003_P02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_sad02"
+  },
+  "MEA_CHR_SNJ_007_U02_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_smile03"
+  },
+  "MEA_CHR_SNJ_007_U02_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_shocked02"
+  },
+  "MEA_CHR_SNJ_007_U02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_sad02"
+  },
+  "MEA_CHR_SNJ_008_U03_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_normal"
+  },
+  "MEA_CHR_SNJ_008_U03_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_normal02"
+  },
+  "MEA_CHR_SNJ_008_U03_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_smile01"
+  },
+  "MEA_CHR_SNJ_008_U03_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_smile02"
+  },
+  "MEA_CHR_SNJ_008_U03_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_angry02"
+  },
+  "MEA_CHR_SNJ_008_U03_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_sad01"
+  },
+  "MEA_CHR_SNJ_008_U03_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_impatient01"
+  },
+  "MEA_CHR_SNJ_008_U03_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_serious01"
+  },
+  "MEA_CHR_SNJ_008_U03_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_shy01"
+  },
+  "MEA_CHR_SNJ_008_U03_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_shocked01"
+  },
+  "MEA_CHR_SNJ_008_U03_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_smile03"
+  },
+  "MEA_CHR_SNJ_008_U03_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_shocked02"
+  },
+  "MEA_CHR_SNJ_008_U03_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_008_U03_sad02"
+  },
+  "MEA_CHR_MAR_001_P01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_smile02"
+  },
+  "MEA_CHR_MAR_002_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_smile02"
+  },
+  "MEA_CHR_MAR_005_P02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_smile02"
+  },
+  "MEA_CHR_KTN_001_P01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_smile01"
+  },
+  "MEA_CHR_KTN_001_P01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_sad02"
+  },
+  "MEA_CHR_KTN_001_P01_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_unique02"
+  },
+  "MEA_CHR_KTN_002_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_smile01"
+  },
+  "MEA_CHR_KTN_002_U01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_sad02"
+  },
+  "MEA_CHR_KTN_002_U01_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_unique02"
+  },
+  "MEA_CHR_KTN_003_C01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_smile01"
+  },
+  "MEA_CHR_KTN_003_C01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_sad02"
+  },
+  "MEA_CHR_KTN_003_C01_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_unique02"
+  },
+  "MEA_CHR_KTN_004_C02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_normal"
+  },
+  "MEA_CHR_KTN_004_C02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_normal02"
+  },
+  "MEA_CHR_KTN_004_C02_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_angry01"
+  },
+  "MEA_CHR_KTN_004_C02_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_smile03"
+  },
+  "MEA_CHR_KTN_004_C02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_angry02"
+  },
+  "MEA_CHR_KTN_004_C02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_shy01"
+  },
+  "MEA_CHR_KTN_004_C02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_impatient01"
+  },
+  "MEA_CHR_KTN_004_C02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_smile02"
+  },
+  "MEA_CHR_KTN_004_C02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_sad01"
+  },
+  "MEA_CHR_KTN_004_C02_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_unique01"
+  },
+  "MEA_CHR_KTN_004_C02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_smile01"
+  },
+  "MEA_CHR_KTN_004_C02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_sad02"
+  },
+  "MEA_CHR_KTN_004_C02_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_004_C02_unique02"
+  },
+  "MEA_CHR_HTM_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_smile01"
+  },
+  "MEA_CHR_HTM_001_U01_IMPATIENT02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_impatient02"
+  },
+  "MEA_CHR_HTM_003_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_normal"
+  },
+  "MEA_CHR_HTM_003_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_sad01"
+  },
+  "MEA_CHR_HTM_003_C01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_sad02"
+  },
+  "MEA_CHR_HTM_003_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_serious01"
+  },
+  "MEA_CHR_HTM_003_C01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_angry02"
+  },
+  "MEA_CHR_HTM_003_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_impatient01"
+  },
+  "MEA_CHR_HTM_003_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_smile02"
+  },
+  "MEA_CHR_HTM_003_C01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_smile01"
+  },
+  "MEA_CHR_HTM_003_C01_IMPATIENT02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_003_C01_impatient02"
+  },
+  "MEA_CHR_SMR_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_smile01"
+  },
+  "MEA_CHR_PPN_003_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_PPN_003_C01_normal"
+  },
+  "MEA_CHR_PPN_003_C01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_PPN_003_C01_unique01"
+  },
+  "MEA_2_010_004_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_004_LD"
+  },
+  "MEA_2_010_005_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_005_LD"
+  },
+  "MEA_0_001_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LA"
+  },
+  "MEA_0_001_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LB"
+  },
+  "MEA_0_001_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LC"
+  },
+  "MEA_2_009_004_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_LA"
+  },
+  "MEA_2_009_004_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_LB"
+  },
+  "MEA_2_009_004_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_LC"
+  },
+  "MEA_2_009_005_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_005_LD"
+  },
+  "MEA_2_009_006_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_006_LD"
+  },
+  "MEA_2_009_007_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_LA"
+  },
+  "MEA_2_009_007_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_LB"
+  },
+  "MEA_2_009_007_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_LC"
+  },
+  "MEA_2_010_004_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_004_RD"
+  },
+  "MEA_2_010_005_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_005_RD"
+  },
+  "MEA_0_001_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RA"
+  },
+  "MEA_0_001_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RB"
+  },
+  "MEA_0_001_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RC"
+  },
+  "MEA_2_009_004_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_RA"
+  },
+  "MEA_2_009_004_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_RB"
+  },
+  "MEA_2_009_004_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_004_RC"
+  },
+  "MEA_2_009_005_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_005_RD"
+  },
+  "MEA_2_009_006_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_006_RD"
+  },
+  "MEA_2_009_007_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_RA"
+  },
+  "MEA_2_009_007_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_RB"
+  },
+  "MEA_2_009_007_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_007_RC"
+  },
+  "T_UI_MEA_CHR_KTN_004_C02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KTN_004_C02_NOTICE"
+  },
+  "T_UI_MEA_CHR_HTM_003_C01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_HTM_003_C01_NOTICE"
+  },
+  "T_UI_MEA_CHR_PPN_001_C01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_PPN_001_C01_NOTICE"
+  },
+  "T_UI_MEA_CHR_PPN_003_C01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_PPN_003_C01_NOTICE"
+  },
+  "MEA_CHR_ASK_004_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_normal"
+  },
+  "MEA_CHR_ASK_004_C01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_normal02"
+  },
+  "MEA_CHR_ASK_004_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_smile02"
+  },
+  "MEA_CHR_ASK_004_C01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_angry03"
+  },
+  "MEA_CHR_ASK_004_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_sad01"
+  },
+  "MEA_CHR_ASK_004_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_impatient01"
+  },
+  "MEA_CHR_ASK_004_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_serious01"
+  },
+  "MEA_CHR_ASK_004_C01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_shy01"
+  },
+  "MEA_CHR_ASK_004_C01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_shocked01"
+  },
+  "MEA_CHR_ASK_004_C01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_004_C01_shocked02"
+  },
+  "MEA_CHR_KTN_005_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_normal"
+  },
+  "MEA_CHR_KTN_005_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_normal02"
+  },
+  "MEA_CHR_KTN_005_P02_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_angry01"
+  },
+  "MEA_CHR_KTN_005_P02_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_smile03"
+  },
+  "MEA_CHR_KTN_005_P02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_angry02"
+  },
+  "MEA_CHR_KTN_005_P02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_shy01"
+  },
+  "MEA_CHR_KTN_005_P02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_impatient01"
+  },
+  "MEA_CHR_KTN_005_P02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_smile02"
+  },
+  "MEA_CHR_KTN_005_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_sad01"
+  },
+  "MEA_CHR_KTN_005_P02_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_unique01"
+  },
+  "MEA_CHR_KTN_005_P02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_smile01"
+  },
+  "MEA_CHR_KTN_005_P02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_sad02"
+  },
+  "MEA_CHR_KTN_005_P02_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_005_P02_unique02"
+  },
+  "MEA_CHR_RTK_003_U03_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_sad01"
+  },
+  "MEA_CHR_RTK_004_U04_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_sad01"
+  },
+  "MEA_CHR_KAJ_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_smile02"
+  },
+  "MEA_CHR_HTM_004_C02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_normal"
+  },
+  "MEA_CHR_HTM_004_C02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_sad01"
+  },
+  "MEA_CHR_HTM_004_C02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_sad02"
+  },
+  "MEA_CHR_HTM_004_C02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_serious01"
+  },
+  "MEA_CHR_HTM_004_C02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_angry02"
+  },
+  "MEA_CHR_HTM_004_C02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_impatient01"
+  },
+  "MEA_CHR_HTM_004_C02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_smile02"
+  },
+  "MEA_CHR_HTM_004_C02_IMPATIENT02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_impatient02"
+  },
+  "MEA_CHR_HTM_004_C02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_004_C02_smile01"
+  },
+  "MEA_CHR_HKR_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_normal02"
+  },
+  "MEA_CHR_KOJ_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_smile01"
+  },
+  "MEA_CHR_SNJ_009_C02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_normal"
+  },
+  "MEA_CHR_SNJ_009_C02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_normal02"
+  },
+  "MEA_CHR_SNJ_009_C02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_smile01"
+  },
+  "MEA_CHR_SNJ_009_C02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_smile02"
+  },
+  "MEA_CHR_SNJ_009_C02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_angry02"
+  },
+  "MEA_CHR_SNJ_009_C02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_sad01"
+  },
+  "MEA_CHR_SNJ_009_C02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_impatient01"
+  },
+  "MEA_CHR_SNJ_009_C02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_serious01"
+  },
+  "MEA_CHR_SNJ_009_C02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_shy01"
+  },
+  "MEA_CHR_SNJ_009_C02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_shocked01"
+  },
+  "MEA_CHR_SNJ_009_C02_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_smile03"
+  },
+  "MEA_CHR_SNJ_009_C02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_sad02"
+  },
+  "MEA_CHR_SNJ_009_C02_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_009_C02_angry03"
+  },
+  "MEA_CHR_SNJ_001_P01_ANGRY03": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_angry03"
+  },
+  "MEA_CHR_ASK_008_P04_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_normal"
+  },
+  "MEA_CHR_ASK_008_P04_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_normal02"
+  },
+  "MEA_CHR_ASK_008_P04_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_smile02"
+  },
+  "MEA_CHR_ASK_008_P04_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_angry03"
+  },
+  "MEA_CHR_ASK_008_P04_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_sad01"
+  },
+  "MEA_CHR_ASK_008_P04_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_impatient01"
+  },
+  "MEA_CHR_ASK_008_P04_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_serious01"
+  },
+  "MEA_CHR_ASK_008_P04_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_shy01"
+  },
+  "MEA_CHR_ASK_008_P04_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_shocked01"
+  },
+  "MEA_CHR_ASK_008_P04_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_008_P04_shocked02"
+  },
+  "MEA_CHR_MAR_006_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_normal"
+  },
+  "MEA_CHR_MAR_006_C01_NORMAL02": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_normal02"
+  },
+  "MEA_CHR_MAR_006_C01_SMILE01": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_smile01"
+  },
+  "MEA_CHR_MAR_006_C01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_angry01"
+  },
+  "MEA_CHR_MAR_006_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_sad01"
+  },
+  "MEA_CHR_MAR_006_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_impatient01"
+  },
+  "MEA_CHR_MAR_006_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_serious01"
+  },
+  "MEA_CHR_MAR_006_C01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_shocked01"
+  },
+  "MEA_CHR_KWR_003_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_normal02"
+  },
+  "MEA_CHR_KWR_002_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_normal02"
+  },
+  "MEA_CHR_KWR_001_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_normal02"
+  },
+  "MEA_CHR_KWR_004_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_normal"
+  },
+  "MEA_CHR_KWR_004_C01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_normal02"
+  },
+  "MEA_CHR_KWR_004_C01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_smile01"
+  },
+  "MEA_CHR_KWR_004_C01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_angry02"
+  },
+  "MEA_CHR_KWR_004_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_sad01"
+  },
+  "MEA_CHR_KTN_006_C03_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_normal"
+  },
+  "MEA_CHR_KTN_006_C03_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_normal02"
+  },
+  "MEA_CHR_KTN_006_C03_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_angry01"
+  },
+  "MEA_CHR_KTN_006_C03_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_smile03"
+  },
+  "MEA_CHR_KTN_006_C03_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_angry02"
+  },
+  "MEA_CHR_KTN_006_C03_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_shy01"
+  },
+  "MEA_CHR_KTN_006_C03_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_impatient01"
+  },
+  "MEA_CHR_KTN_006_C03_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_smile02"
+  },
+  "MEA_CHR_KTN_006_C03_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_sad01"
+  },
+  "MEA_CHR_KTN_006_C03_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_unique01"
+  },
+  "MEA_CHR_KTN_006_C03_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_smile01"
+  },
+  "MEA_CHR_KTN_006_C03_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_sad02"
+  },
+  "MEA_CHR_KTN_006_C03_UNIQUE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_006_C03_unique02"
+  },
+  "MEA_CHR_HTM_005_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_normal"
+  },
+  "MEA_CHR_HTM_005_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_sad01"
+  },
+  "MEA_CHR_HTM_005_U02_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_sad02"
+  },
+  "MEA_CHR_HTM_005_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_serious01"
+  },
+  "MEA_CHR_HTM_005_U02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_angry02"
+  },
+  "MEA_CHR_HTM_005_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_impatient01"
+  },
+  "MEA_CHR_HTM_005_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_smile02"
+  },
+  "MEA_CHR_HTM_005_U02_IMPATIENT02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_impatient02"
+  },
+  "MEA_CHR_HTM_005_U02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_005_U02_smile01"
+  },
+  "MEA_CHR_MAR_004_P03_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_004_P03_NORMAL02"
+  },
+  "MEA_CHR_MAR_004_P03_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_004_P03_SMILE01"
+  },
+  "MEA_CHR_MAR_004_P03_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_004_P03_SMILE02"
+  },
+  "MEA_CHR_MAR_004_P03_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_004_P03_ANGRY01"
+  },
+  "MEA_CHR_ASK_005_P05_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_005_P05_NORMAL"
+  },
+  "MEA_CHR_ASK_005_P05_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_005_P05_SMILE02"
+  },
+  "MEA_CHR_ASK_005_P05_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_005_P05_SHOCKED01"
+  },
+  "MEA_CHR_ASK_005_P05_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_005_P05_SHOCKED02"
+  },
+  "MEA_CHR_ASK_007_P03_NORMAL03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_NORMAL03A"
+  },
+  "MEA_CHR_ASK_007_P03_NORMAL04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_NORMAL03B"
+  },
+  "MEA_CHR_EVA_UN014_RA_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_RA_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_RB_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_RB_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_RC_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_RC_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_LA_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_LA_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_LB_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_LB_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_LC_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_LC_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_LD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_LD_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN014_RD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN014_RD_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN015_RA_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_RA_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_RB_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_RB_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_RC_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_RC_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_RD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_RD_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN015_LA_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_LA_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_LB_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_LB_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_LC_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_LC_PAUSE01_"
+  },
+  "MEA_CHR_EVA_UN015_LD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN015_LD_PAUSE01"
+  },
+  "MEA_CHR_MST_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_smile01"
+  },
+  "MEA_CHR_MST_001_U02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U02_smile01"
+  },
+  "MEA_CHR_MST_001_C01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_C01_smile01"
+  },
+  "MEA_CHR_MAR_006_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_006_C01_smile02"
+  },
+  "MEA_CHR_KWR_004_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_smile02"
+  },
+  "MEA_CHR_KWR_004_C01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_sad02"
+  },
+  "MEA_CHR_RTK_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_smile02"
+  },
+  "MEA_CHR_RTK_002_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_smile02"
+  },
+  "MEA_CHR_AOB_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_smile01"
+  },
+  "MEA_CHR_MKT_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_smile01"
+  },
+  "MEA_CHR_MYA_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_smile01"
+  },
+  "MEA_CHR_KWR_002_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_smile02"
+  },
+  "MEA_CHR_KWR_002_U01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_sad02"
+  },
+  "MEA_CHR_KWR_004_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_004_C01_serious01"
+  },
+  "MEA_CHR_KWR_003_P01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_angry01"
+  },
+  "MEA_CHR_KWR_002_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_angry01"
+  },
+  "MEA_CHR_SNJ_002_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_angry03"
+  },
+  "MEA_CHR_ASK_002_P01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_angry02"
+  },
+  "MEA_CHR_EVA_UN016_RD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN016_RD_PAUSE01"
+  },
+  "MEA_CHR_EVA_UN016_LD_PAUSE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_EVA_UN016_LD_PAUSE01"
+  },
+  "MEA_CHR_KTM_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTM_001_U01_normal"
+  },
+  "MEA_2_001_004_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_004_LD"
+  },
+  "MEA_2_002_004_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_004_LA"
+  },
+  "MEA_2_002_004_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_004_LB"
+  },
+  "MEA_2_001_004_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_004_RD"
+  },
+  "MEA_2_002_004_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_004_RA"
+  },
+  "MEA_2_002_004_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_004_RB"
+  },
+  "MEA_2_007_003_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_003_LC"
+  },
+  "MEA_2_007_003_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_003_RC"
+  },
+  "MEA_2_007_004_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_004_LA"
+  },
+  "MEA_2_007_004_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_004_RA"
+  },
+  "MEA_2_007_005_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_005_LA"
+  },
+  "MEA_2_007_005_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_005_RA"
+  },
+  "MEA_1_001_008_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_008_LD"
+  },
+  "MEA_1_001_008_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_008_RD"
+  },
+  "MEA_1_001_009_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_009_LD"
+  },
+  "MEA_1_001_009_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_009_RD"
+  },
+  "MEA_2_003_005_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_005_LD"
+  },
+  "MEA_2_003_005_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_005_RD"
+  },
+  "MEA_1_001_004_LE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_004_LE"
+  },
+  "MEA_1_001_004_RE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_004_RE"
+  },
+  "MEA_2_011_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_LA"
+  },
+  "MEA_2_011_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_LB"
+  },
+  "MEA_2_011_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_LC"
+  },
+  "MEA_2_011_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_RA"
+  },
+  "MEA_2_011_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_RB"
+  },
+  "MEA_2_011_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_011_001_RC"
+  },
+  "MEA_2_006_004_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_LA"
+  },
+  "MEA_2_006_004_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_LB"
+  },
+  "MEA_2_006_004_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_LC"
+  },
+  "MEA_2_006_004_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_RA"
+  },
+  "MEA_2_006_004_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_RB"
+  },
+  "MEA_2_006_004_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_004_RC"
+  },
+  "MEA_1_001_010_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_010_LD"
+  },
+  "MEA_1_001_010_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_010_RD"
+  },
+  "MEA_2_001_005_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_005_LD"
+  },
+  "MEA_2_001_005_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_005_RD"
+  },
+  "MEA_2_001_006_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_006_LD"
+  },
+  "MEA_2_001_006_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_006_RD"
+  },
+  "MEA_2_009_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RD"
+  },
+  "MEA_2_009_002_RE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RE"
+  },
+  "MEA_2_009_002_RF": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RF"
+  },
+  "MEA_2_009_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LD"
+  },
+  "MEA_2_009_002_LE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LE"
+  },
+  "MEA_2_009_002_LF": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LF"
+  },
+  "MEA_2_010_004_RE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_004_RE"
+  },
+  "MEA_2_010_004_LE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_004_LE"
+  },
+  "MEA_0_001_004_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_004_RD"
+  },
+  "MEA_0_001_004_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_004_LD"
+  },
+  "MEA_1_001_012_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_012_RD"
+  },
+  "MEA_1_001_012_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_012_LD"
+  },
+  "MEA_0_001_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RD"
+  },
+  "MEA_0_001_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LD"
+  },
+  "MEA_0_001_002_RE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RE"
+  },
+  "MEA_0_001_002_LE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LE"
+  },
+  "MEA_0_001_002_RF": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_RF"
+  },
+  "MEA_0_001_002_LF": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_002_LF"
+  },
+  "DM_CONFIG_S_CUE": {
+   "chunkIdx": 1,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/CONFIG_S"
+  },
+  "DM_PvE1_S_CUE": {
+   "chunkIdx": 1,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/PvE1_S"
+  },
+  "DM_PvE2_S_CUE": {
+   "chunkIdx": 1,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/PvE2_S"
+  },
+  "DMPvP_S_CUE": {
+   "chunkIdx": 1,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/PvP_S"
+  },
+  "MEA_CHR_SNJ_001_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_normal"
+  },
+  "MEA_CHR_SNJ_001_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_normal02"
+  },
+  "MEA_CHR_SNJ_001_P01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_smile01"
+  },
+  "MEA_CHR_SNJ_001_P01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_smile02"
+  },
+  "MEA_CHR_SNJ_001_P01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_angry02"
+  },
+  "MEA_CHR_SNJ_001_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_sad01"
+  },
+  "MEA_CHR_SNJ_001_P01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_impatient01"
+  },
+  "MEA_CHR_SNJ_001_P01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_serious01"
+  },
+  "MEA_CHR_SNJ_001_P01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_shy01"
+  },
+  "MEA_CHR_SNJ_001_P01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_001_P01_shocked01"
+  },
+  "MEA_CHR_SNJ_002_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_normal"
+  },
+  "MEA_CHR_SNJ_002_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_normal02"
+  },
+  "MEA_CHR_SNJ_002_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_smile01"
+  },
+  "MEA_CHR_SNJ_002_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_smile02"
+  },
+  "MEA_CHR_SNJ_002_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_angry02"
+  },
+  "MEA_CHR_SNJ_002_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_sad01"
+  },
+  "MEA_CHR_SNJ_002_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_impatient01"
+  },
+  "MEA_CHR_SNJ_002_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_serious01"
+  },
+  "MEA_CHR_SNJ_002_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_shy01"
+  },
+  "MEA_CHR_SNJ_002_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_002_U01_shocked01"
+  },
+  "MEA_CHR_SNJ_005_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_normal"
+  },
+  "MEA_CHR_SNJ_005_C01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_normal02"
+  },
+  "MEA_CHR_SNJ_005_C01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_smile01"
+  },
+  "MEA_CHR_SNJ_005_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_smile02"
+  },
+  "MEA_CHR_SNJ_005_C01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_angry02"
+  },
+  "MEA_CHR_SNJ_005_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_sad01"
+  },
+  "MEA_CHR_SNJ_005_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_impatient01"
+  },
+  "MEA_CHR_SNJ_005_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_serious01"
+  },
+  "MEA_CHR_SNJ_005_C01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_shy01"
+  },
+  "MEA_CHR_SNJ_005_C01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_005_C01_shocked01"
+  },
+  "MEA_CHR_SNJ_003_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_normal"
+  },
+  "MEA_CHR_SNJ_003_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_normal02"
+  },
+  "MEA_CHR_SNJ_003_P02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_smile01"
+  },
+  "MEA_CHR_SNJ_003_P02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_smile02"
+  },
+  "MEA_CHR_SNJ_003_P02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_angry02"
+  },
+  "MEA_CHR_SNJ_003_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_sad01"
+  },
+  "MEA_CHR_SNJ_003_P02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_impatient01"
+  },
+  "MEA_CHR_SNJ_003_P02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_serious01"
+  },
+  "MEA_CHR_SNJ_003_P02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_shy01"
+  },
+  "MEA_CHR_SNJ_003_P02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_003_P02_shocked01"
+  },
+  "MEA_CHR_SNJ_007_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_normal"
+  },
+  "MEA_CHR_SNJ_007_U02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_normal02"
+  },
+  "MEA_CHR_SNJ_007_U02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_smile01"
+  },
+  "MEA_CHR_SNJ_007_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_smile02"
+  },
+  "MEA_CHR_SNJ_007_U02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_angry02"
+  },
+  "MEA_CHR_SNJ_007_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_sad01"
+  },
+  "MEA_CHR_SNJ_007_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_impatient01"
+  },
+  "MEA_CHR_SNJ_007_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_serious01"
+  },
+  "MEA_CHR_SNJ_007_U02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_shy01"
+  },
+  "MEA_CHR_SNJ_007_U02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SNJ_007_U02_shocked01"
+  },
+  "MEA_CHR_REI_001_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_normal"
+  },
+  "MEA_CHR_REI_001_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_normal02"
+  },
+  "MEA_CHR_REI_001_P01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_smile01"
+  },
+  "MEA_CHR_REI_001_P01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_angry02"
+  },
+  "MEA_CHR_REI_001_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_sad01"
+  },
+  "MEA_CHR_REI_001_P01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_serious01"
+  },
+  "MEA_CHR_REI_001_P01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_001_P01_shy01"
+  },
+  "MEA_CHR_REI_002_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_normal"
+  },
+  "MEA_CHR_REI_002_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_normal02"
+  },
+  "MEA_CHR_REI_002_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_smile01"
+  },
+  "MEA_CHR_REI_002_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_angry02"
+  },
+  "MEA_CHR_REI_002_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_sad01"
+  },
+  "MEA_CHR_REI_002_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_serious01"
+  },
+  "MEA_CHR_REI_002_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_002_U01_shy01"
+  },
+  "MEA_CHR_REI_005_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_normal"
+  },
+  "MEA_CHR_REI_005_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_normal02"
+  },
+  "MEA_CHR_REI_005_P02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_smile01"
+  },
+  "MEA_CHR_REI_005_P02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_angry02"
+  },
+  "MEA_CHR_REI_005_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_sad01"
+  },
+  "MEA_CHR_REI_005_P02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_serious01"
+  },
+  "MEA_CHR_REI_005_P02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_REI_005_P02_shy01"
+  },
+  "MEA_CHR_ASK_002_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_normal"
+  },
+  "MEA_CHR_ASK_002_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_normal02"
+  },
+  "MEA_CHR_ASK_002_P01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_smile02"
+  },
+  "MEA_CHR_ASK_002_P01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_angry03"
+  },
+  "MEA_CHR_ASK_002_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_sad01"
+  },
+  "MEA_CHR_ASK_002_P01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_impatient01"
+  },
+  "MEA_CHR_ASK_002_P01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_serious01"
+  },
+  "MEA_CHR_ASK_002_P01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_shy01"
+  },
+  "MEA_CHR_ASK_002_P01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_shocked01"
+  },
+  "MEA_CHR_ASK_002_P01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_002_P01_shocked02"
+  },
+  "MEA_CHR_ASK_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_normal"
+  },
+  "MEA_CHR_ASK_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_normal02"
+  },
+  "MEA_CHR_ASK_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_smile02"
+  },
+  "MEA_CHR_ASK_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_angry03"
+  },
+  "MEA_CHR_ASK_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_sad01"
+  },
+  "MEA_CHR_ASK_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_impatient01"
+  },
+  "MEA_CHR_ASK_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_serious01"
+  },
+  "MEA_CHR_ASK_001_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_shy01"
+  },
+  "MEA_CHR_ASK_001_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_shocked01"
+  },
+  "MEA_CHR_ASK_001_U01_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_001_U01_shocked02"
+  },
+  "MEA_CHR_ASK_006_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_normal"
+  },
+  "MEA_CHR_ASK_006_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_normal02"
+  },
+  "MEA_CHR_ASK_006_P02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_smile02"
+  },
+  "MEA_CHR_ASK_006_P02_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_angry03"
+  },
+  "MEA_CHR_ASK_006_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_sad01"
+  },
+  "MEA_CHR_ASK_006_P02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_impatient01"
+  },
+  "MEA_CHR_ASK_006_P02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_serious01"
+  },
+  "MEA_CHR_ASK_006_P02_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_shy01"
+  },
+  "MEA_CHR_ASK_006_P02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_shocked01"
+  },
+  "MEA_CHR_ASK_006_P02_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_006_P02_shocked02"
+  },
+  "MEA_CHR_ASK_007_P03_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_normal"
+  },
+  "MEA_CHR_ASK_007_P03_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_normal02"
+  },
+  "MEA_CHR_ASK_007_P03_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_smile02"
+  },
+  "MEA_CHR_ASK_007_P03_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_angry03"
+  },
+  "MEA_CHR_ASK_007_P03_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_sad01"
+  },
+  "MEA_CHR_ASK_007_P03_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_impatient01"
+  },
+  "MEA_CHR_ASK_007_P03_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_serious01"
+  },
+  "MEA_CHR_ASK_007_P03_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_shy01"
+  },
+  "MEA_CHR_ASK_007_P03_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_shocked01"
+  },
+  "MEA_CHR_ASK_007_P03_SHOCKED02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_ASK_007_P03_shocked02"
+  },
+  "MEA_CHR_MAR_005_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_normal"
+  },
+  "MEA_CHR_MAR_005_P02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_normal02"
+  },
+  "MEA_CHR_MAR_005_P02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_smile01"
+  },
+  "MEA_CHR_MAR_005_P02_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_angry01"
+  },
+  "MEA_CHR_MAR_005_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_sad01"
+  },
+  "MEA_CHR_MAR_005_P02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_impatient01"
+  },
+  "MEA_CHR_MAR_005_P02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_serious01"
+  },
+  "MEA_CHR_MAR_005_P02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_005_P02_shocked01"
+  },
+  "MEA_CHR_MAR_001_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_normal"
+  },
+  "MEA_CHR_MAR_001_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_normal02"
+  },
+  "MEA_CHR_MAR_001_P01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_smile01"
+  },
+  "MEA_CHR_MAR_001_P01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_angry01"
+  },
+  "MEA_CHR_MAR_001_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_sad01"
+  },
+  "MEA_CHR_MAR_001_P01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_impatient01"
+  },
+  "MEA_CHR_MAR_001_P01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_serious01"
+  },
+  "MEA_CHR_MAR_001_P01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_001_P01_shocked01"
+  },
+  "MEA_CHR_MAR_002_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_normal"
+  },
+  "MEA_CHR_MAR_002_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_normal02"
+  },
+  "MEA_CHR_MAR_002_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_smile01"
+  },
+  "MEA_CHR_MAR_002_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_angry01"
+  },
+  "MEA_CHR_MAR_002_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_sad01"
+  },
+  "MEA_CHR_MAR_002_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_impatient01"
+  },
+  "MEA_CHR_MAR_002_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_serious01"
+  },
+  "MEA_CHR_MAR_002_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MAR_002_U01_shocked01"
+  },
+  "MEA_CHR_KWR_003_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_normal"
+  },
+  "MEA_CHR_KWR_003_P01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_smile01"
+  },
+  "MEA_CHR_KWR_003_P01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_angry02"
+  },
+  "MEA_CHR_KWR_003_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_sad01"
+  },
+  "MEA_CHR_KWR_003_P01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_003_P01_serious01"
+  },
+  "MEA_CHR_KWR_002_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_normal"
+  },
+  "MEA_CHR_KWR_002_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_smile01"
+  },
+  "MEA_CHR_KWR_002_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_angry02"
+  },
+  "MEA_CHR_KWR_002_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_sad01"
+  },
+  "MEA_CHR_KWR_002_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_002_U01_serious01"
+  },
+  "MEA_CHR_KWR_001_P02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_normal"
+  },
+  "MEA_CHR_KWR_001_P02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_smile01"
+  },
+  "MEA_CHR_KWR_001_P02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_angry02"
+  },
+  "MEA_CHR_KWR_001_P02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_sad01"
+  },
+  "MEA_CHR_KWR_001_P02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KWR_001_P02_serious01"
+  },
+  "MEA_CHR_KTN_001_P01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_normal"
+  },
+  "MEA_CHR_KTN_001_P01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_normal02"
+  },
+  "MEA_CHR_KTN_001_P01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_angry01"
+  },
+  "MEA_CHR_KTN_001_P01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_smile03"
+  },
+  "MEA_CHR_KTN_001_P01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_angry02"
+  },
+  "MEA_CHR_KTN_001_P01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_shy01"
+  },
+  "MEA_CHR_KTN_001_P01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_impatient01"
+  },
+  "MEA_CHR_KTN_001_P01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_smile02"
+  },
+  "MEA_CHR_KTN_001_P01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_sad01"
+  },
+  "MEA_CHR_KTN_001_P01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_001_P01_unique01"
+  },
+  "MEA_CHR_KTN_002_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_normal"
+  },
+  "MEA_CHR_KTN_002_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_normal02"
+  },
+  "MEA_CHR_KTN_002_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_angry01"
+  },
+  "MEA_CHR_KTN_002_U01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_smile03"
+  },
+  "MEA_CHR_KTN_002_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_angry02"
+  },
+  "MEA_CHR_KTN_002_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_shy01"
+  },
+  "MEA_CHR_KTN_002_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_impatient01"
+  },
+  "MEA_CHR_KTN_002_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_smile02"
+  },
+  "MEA_CHR_KTN_002_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_sad01"
+  },
+  "MEA_CHR_KTN_002_U01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_002_U01_unique01"
+  },
+  "MEA_CHR_KTN_003_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_normal"
+  },
+  "MEA_CHR_KTN_003_C01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_normal02"
+  },
+  "MEA_CHR_KTN_003_C01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_angry01"
+  },
+  "MEA_CHR_KTN_003_C01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_smile03"
+  },
+  "MEA_CHR_KTN_003_C01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_angry02"
+  },
+  "MEA_CHR_KTN_003_C01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_shy01"
+  },
+  "MEA_CHR_KTN_003_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_impatient01"
+  },
+  "MEA_CHR_KTN_003_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_smile02"
+  },
+  "MEA_CHR_KTN_003_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_sad01"
+  },
+  "MEA_CHR_KTN_003_C01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KTN_003_C01_unique01"
+  },
+  "MEA_CHR_MST_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_normal"
+  },
+  "MEA_CHR_MST_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_smile02"
+  },
+  "MEA_CHR_MST_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_angry01"
+  },
+  "MEA_CHR_MST_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_angry03"
+  },
+  "MEA_CHR_MST_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_sad01"
+  },
+  "MEA_CHR_MST_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_impatient01"
+  },
+  "MEA_CHR_MST_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_serious01"
+  },
+  "MEA_CHR_MST_001_U01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_001_U01_unique01"
+  },
+  "MEA_CHR_MST_004_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_normal"
+  },
+  "MEA_CHR_MST_004_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_smile02"
+  },
+  "MEA_CHR_MST_004_U02_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_angry01"
+  },
+  "MEA_CHR_MST_004_U02_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_angry03"
+  },
+  "MEA_CHR_MST_004_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_sad01"
+  },
+  "MEA_CHR_MST_004_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_impatient01"
+  },
+  "MEA_CHR_MST_004_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_serious01"
+  },
+  "MEA_CHR_MST_004_U02_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_004_U02_unique01"
+  },
+  "MEA_CHR_MST_003_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_normal"
+  },
+  "MEA_CHR_MST_003_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_smile02"
+  },
+  "MEA_CHR_MST_003_C01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_angry01"
+  },
+  "MEA_CHR_MST_003_C01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_angry03"
+  },
+  "MEA_CHR_MST_003_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_sad01"
+  },
+  "MEA_CHR_MST_003_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_impatient01"
+  },
+  "MEA_CHR_MST_003_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_serious01"
+  },
+  "MEA_CHR_MST_003_C01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_003_C01_unique01"
+  },
+  "MEA_CHR_MST_002_U04_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_normal"
+  },
+  "MEA_CHR_MST_002_U04_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_smile01"
+  },
+  "MEA_CHR_MST_002_U04_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_angry01"
+  },
+  "MEA_CHR_MST_002_U04_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_angry03"
+  },
+  "MEA_CHR_MST_002_U04_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_sad01"
+  },
+  "MEA_CHR_MST_002_U04_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_impatient01"
+  },
+  "MEA_CHR_MST_002_U04_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_serious01"
+  },
+  "MEA_CHR_MST_002_U04_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_002_U04_shocked01"
+  },
+  "MEA_CHR_MST_006_U05_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_normal"
+  },
+  "MEA_CHR_MST_006_U05_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_smile01"
+  },
+  "MEA_CHR_MST_006_U05_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_angry01"
+  },
+  "MEA_CHR_MST_006_U05_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_angry03"
+  },
+  "MEA_CHR_MST_006_U05_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_sad01"
+  },
+  "MEA_CHR_MST_006_U05_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_impatient01"
+  },
+  "MEA_CHR_MST_006_U05_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_serious01"
+  },
+  "MEA_CHR_MST_006_U05_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MST_006_U05_shocked01"
+  },
+  "MEA_CHR_RTK_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_normal"
+  },
+  "MEA_CHR_RTK_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_normal02"
+  },
+  "MEA_CHR_RTK_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_smile01"
+  },
+  "MEA_CHR_RTK_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_angry03"
+  },
+  "MEA_CHR_RTK_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_sad01"
+  },
+  "MEA_CHR_RTK_001_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_001_U01_shocked01"
+  },
+  "MEA_CHR_RTK_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_normal"
+  },
+  "MEA_CHR_RTK_002_U02_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_normal02"
+  },
+  "MEA_CHR_RTK_002_U02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_smile01"
+  },
+  "MEA_CHR_RTK_002_U02_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_angry03"
+  },
+  "MEA_CHR_RTK_002_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_sad01"
+  },
+  "MEA_CHR_RTK_002_U02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_002_U02_shocked01"
+  },
+  "MEA_CHR_RTK_003_U03_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_normal"
+  },
+  "MEA_CHR_RTK_003_U03_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_smile01"
+  },
+  "MEA_CHR_RTK_003_U03_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_angry02"
+  },
+  "MEA_CHR_RTK_003_U03_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_angry03"
+  },
+  "MEA_CHR_RTK_003_U03_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_003_U03_serious01"
+  },
+  "MEA_CHR_RTK_004_U04_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_normal"
+  },
+  "MEA_CHR_RTK_004_U04_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_smile01"
+  },
+  "MEA_CHR_RTK_004_U04_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_angry02"
+  },
+  "MEA_CHR_RTK_004_U04_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_angry03"
+  },
+  "MEA_CHR_RTK_004_U04_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_RTK_004_U04_serious01"
+  },
+  "MEA_CHR_KAJ_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_normal"
+  },
+  "MEA_CHR_KAJ_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_smile01"
+  },
+  "MEA_CHR_KAJ_001_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_angry02"
+  },
+  "MEA_CHR_KAJ_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_sad01"
+  },
+  "MEA_CHR_KAJ_001_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KAJ_001_U01_shocked01"
+  },
+  "MEA_CHR_GND_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_001_U01_normal"
+  },
+  "MEA_CHR_GND_001_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_001_U01_angry02"
+  },
+  "MEA_CHR_GND_001_U01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_001_U01_unique01"
+  },
+  "MEA_CHR_GND_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_002_U02_normal"
+  },
+  "MEA_CHR_GND_002_U02_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_002_U02_angry02"
+  },
+  "MEA_CHR_GND_002_U02_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_GND_002_U02_unique01"
+  },
+  "MEA_CHR_FYT_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_001_U01_normal"
+  },
+  "MEA_CHR_FYT_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_001_U01_smile01"
+  },
+  "MEA_CHR_FYT_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_001_U01_angry01"
+  },
+  "MEA_CHR_FYT_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_001_U01_sad01"
+  },
+  "MEA_CHR_FYT_001_U01_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_001_U01_shocked01"
+  },
+  "MEA_CHR_FYT_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_002_U02_normal"
+  },
+  "MEA_CHR_FYT_002_U02_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_002_U02_smile01"
+  },
+  "MEA_CHR_FYT_002_U02_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_002_U02_angry01"
+  },
+  "MEA_CHR_FYT_002_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_002_U02_sad01"
+  },
+  "MEA_CHR_FYT_002_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_FYT_002_U02_serious01"
+  },
+  "MEA_CHR_YUI_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_YUI_001_U01_normal"
+  },
+  "MEA_CHR_YUI_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_YUI_001_U01_smile01"
+  },
+  "MEA_CHR_YUI_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_YUI_001_U01_sad01"
+  },
+  "MEA_CHR_MYA_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_normal"
+  },
+  "MEA_CHR_MYA_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_smile02"
+  },
+  "MEA_CHR_MYA_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_angry03"
+  },
+  "MEA_CHR_MYA_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_sad01"
+  },
+  "MEA_CHR_MYA_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_impatient01"
+  },
+  "MEA_CHR_MYA_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_001_U01_serious01"
+  },
+  "MEA_CHR_MYA_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_normal"
+  },
+  "MEA_CHR_MYA_002_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_smile02"
+  },
+  "MEA_CHR_MYA_002_U02_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_angry03"
+  },
+  "MEA_CHR_MYA_002_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_sad01"
+  },
+  "MEA_CHR_MYA_002_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_impatient01"
+  },
+  "MEA_CHR_MYA_002_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_serious01"
+  },
+  "MEA_CHR_MYA_002_U02_SHOCKED01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MYA_002_U02_shocked01"
+  },
+  "MEA_CHR_AOB_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_normal"
+  },
+  "MEA_CHR_AOB_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_smile02"
+  },
+  "MEA_CHR_AOB_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_angry03"
+  },
+  "MEA_CHR_AOB_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_impatient01"
+  },
+  "MEA_CHR_AOB_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_001_U01_serious01"
+  },
+  "MEA_CHR_AOB_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_002_U02_normal"
+  },
+  "MEA_CHR_AOB_002_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_002_U02_smile02"
+  },
+  "MEA_CHR_AOB_002_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_002_U02_sad01"
+  },
+  "MEA_CHR_AOB_002_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_002_U02_impatient01"
+  },
+  "MEA_CHR_AOB_002_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_AOB_002_U02_serious01"
+  },
+  "MEA_CHR_MKT_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_normal"
+  },
+  "MEA_CHR_MKT_001_U01_SMILE03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_smile03"
+  },
+  "MEA_CHR_MKT_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_angry03"
+  },
+  "MEA_CHR_MKT_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_sad01"
+  },
+  "MEA_CHR_MKT_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_001_U01_impatient01"
+  },
+  "MEA_CHR_MKT_002_U02_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_002_U02_normal"
+  },
+  "MEA_CHR_MKT_002_U02_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_002_U02_smile02"
+  },
+  "MEA_CHR_MKT_002_U02_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_002_U02_sad01"
+  },
+  "MEA_CHR_MKT_002_U02_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_002_U02_impatient01"
+  },
+  "MEA_CHR_MKT_002_U02_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MKT_002_U02_serious01"
+  },
+  "MEA_CHR_HTM_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_normal"
+  },
+  "MEA_CHR_HTM_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_sad01"
+  },
+  "MEA_CHR_HTM_001_U01_SAD02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_sad02"
+  },
+  "MEA_CHR_HTM_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_serious01"
+  },
+  "MEA_CHR_HTM_001_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_angry02"
+  },
+  "MEA_CHR_HTM_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_impatient01"
+  },
+  "MEA_CHR_HTM_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HTM_001_U01_smile02"
+  },
+  "MEA_CHR_TOJ_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_normal"
+  },
+  "MEA_CHR_TOJ_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_normal02"
+  },
+  "MEA_CHR_TOJ_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_smile02"
+  },
+  "MEA_CHR_TOJ_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_angry01"
+  },
+  "MEA_CHR_TOJ_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_angry03"
+  },
+  "MEA_CHR_TOJ_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_sad01"
+  },
+  "MEA_CHR_TOJ_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_impatient01"
+  },
+  "MEA_CHR_TOJ_001_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_001_U01_shy01"
+  },
+  "MEA_CHR_TOJ_002_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_normal"
+  },
+  "MEA_CHR_TOJ_002_C01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_normal02"
+  },
+  "MEA_CHR_TOJ_002_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_smile02"
+  },
+  "MEA_CHR_TOJ_002_C01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_angry01"
+  },
+  "MEA_CHR_TOJ_002_C01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_angry03"
+  },
+  "MEA_CHR_TOJ_002_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_sad01"
+  },
+  "MEA_CHR_TOJ_002_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_impatient01"
+  },
+  "MEA_CHR_TOJ_002_C01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_TOJ_002_C01_shy01"
+  },
+  "MEA_CHR_KNS_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_normal"
+  },
+  "MEA_CHR_KNS_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_smile02"
+  },
+  "MEA_CHR_KNS_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_angry03"
+  },
+  "MEA_CHR_KNS_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_sad01"
+  },
+  "MEA_CHR_KNS_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_impatient01"
+  },
+  "MEA_CHR_KNS_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_serious01"
+  },
+  "MEA_CHR_KNS_001_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_001_U01_shy01"
+  },
+  "MEA_CHR_KNS_002_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_normal"
+  },
+  "MEA_CHR_KNS_002_C01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_smile02"
+  },
+  "MEA_CHR_KNS_002_C01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_angry03"
+  },
+  "MEA_CHR_KNS_002_C01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_sad01"
+  },
+  "MEA_CHR_KNS_002_C01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_impatient01"
+  },
+  "MEA_CHR_KNS_002_C01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_serious01"
+  },
+  "MEA_CHR_KNS_002_C01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KNS_002_C01_shy01"
+  },
+  "MEA_CHR_HKR_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_normal"
+  },
+  "MEA_CHR_HKR_001_U01_SMILE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_smile01"
+  },
+  "MEA_CHR_HKR_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_smile02"
+  },
+  "MEA_CHR_HKR_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_angry01"
+  },
+  "MEA_CHR_HKR_001_U01_ANGRY03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_angry03"
+  },
+  "MEA_CHR_HKR_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_sad01"
+  },
+  "MEA_CHR_HKR_001_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HKR_001_U01_shy01"
+  },
+  "MEA_CHR_PPN_001_C01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_PPN_001_C01_normal"
+  },
+  "MEA_CHR_PPN_001_C01_UNIQUE01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_PPN_001_C01_unique01"
+  },
+  "MEA_CHR_SKR_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_normal"
+  },
+  "MEA_CHR_SKR_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_normal02"
+  },
+  "MEA_CHR_SKR_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_smile02"
+  },
+  "MEA_CHR_SKR_001_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_angry02"
+  },
+  "MEA_CHR_SKR_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_sad01"
+  },
+  "MEA_CHR_SKR_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_impatient01"
+  },
+  "MEA_CHR_SKR_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_serious01"
+  },
+  "MEA_CHR_SKR_001_U01_SHY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SKR_001_U01_shy01"
+  },
+  "MEA_CHR_SMR_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_normal"
+  },
+  "MEA_CHR_SMR_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_smile02"
+  },
+  "MEA_CHR_SMR_001_U01_ANGRY02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_angry02"
+  },
+  "MEA_CHR_SMR_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_sad01"
+  },
+  "MEA_CHR_SMR_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_impatient01"
+  },
+  "MEA_CHR_SMR_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_SMR_001_U01_serious01"
+  },
+  "MEA_CHR_MDR_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MDR_001_U01_normal"
+  },
+  "MEA_CHR_MDR_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MDR_001_U01_smile02"
+  },
+  "MEA_CHR_MDR_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MDR_001_U01_angry01"
+  },
+  "MEA_CHR_MDR_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MDR_001_U01_sad01"
+  },
+  "MEA_CHR_MDR_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_MDR_001_U01_serious01"
+  },
+  "MEA_CHR_KOJ_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_normal"
+  },
+  "MEA_CHR_KOJ_001_U01_NORMAL02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_normal02"
+  },
+  "MEA_CHR_KOJ_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_smile02"
+  },
+  "MEA_CHR_KOJ_001_U01_ANGRY01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_angry01"
+  },
+  "MEA_CHR_KOJ_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_sad01"
+  },
+  "MEA_CHR_KOJ_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_impatient01"
+  },
+  "MEA_CHR_KOJ_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_KOJ_001_U01_serious01"
+  },
+  "MEA_CHR_HDK_001_U01_NORMAL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HDK_001_U01_normal"
+  },
+  "MEA_CHR_HDK_001_U01_SMILE02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HDK_001_U01_smile02"
+  },
+  "MEA_CHR_HDK_001_U01_SAD01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HDK_001_U01_sad01"
+  },
+  "MEA_CHR_HDK_001_U01_IMPATIENT01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HDK_001_U01_impatient01"
+  },
+  "MEA_CHR_HDK_001_U01_SERIOUS01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_Chara/Texture/T_UI_MEA_CHR_HDK_001_U01_serious01"
+  },
+  "MEA_0_001_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_001_RD"
+  },
+  "MEA_1_001_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_001_RD"
+  },
+  "MEA_1_001_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_002_RD"
+  },
+  "MEA_1_001_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_003_RD"
+  },
+  "MEA_1_001_004_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_004_RD"
+  },
+  "MEA_1_001_005_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_005_RD"
+  },
+  "MEA_1_001_006_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_006_RD"
+  },
+  "MEA_1_001_007_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_007_RD"
+  },
+  "MEA_2_001_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_RA"
+  },
+  "MEA_2_001_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_RB"
+  },
+  "MEA_2_001_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_RC"
+  },
+  "MEA_2_001_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_002_RD"
+  },
+  "MEA_2_001_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_003_RD"
+  },
+  "MEA_2_002_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_RA"
+  },
+  "MEA_2_002_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_RB"
+  },
+  "MEA_2_002_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_RC"
+  },
+  "MEA_2_002_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_RA"
+  },
+  "MEA_2_002_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_RB"
+  },
+  "MEA_2_002_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_RC"
+  },
+  "MEA_2_002_003_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_RA"
+  },
+  "MEA_2_002_003_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_RB"
+  },
+  "MEA_2_002_003_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_RC"
+  },
+  "MEA_2_003_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_001_RD"
+  },
+  "MEA_2_003_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_002_RD"
+  },
+  "MEA_2_003_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_003_RD"
+  },
+  "MEA_2_004_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RA"
+  },
+  "MEA_2_004_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RB"
+  },
+  "MEA_2_004_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RC"
+  },
+  "MEA_2_004_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_002_RD"
+  },
+  "MEA_2_004_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_003_RD"
+  },
+  "MEA_2_005_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_005_001_RD"
+  },
+  "MEA_2_005_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RA"
+  },
+  "MEA_2_005_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RB"
+  },
+  "MEA_2_005_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_RC"
+  },
+  "MEA_2_006_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_RA"
+  },
+  "MEA_2_006_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_RB"
+  },
+  "MEA_2_006_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_RC"
+  },
+  "MEA_2_006_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_RA"
+  },
+  "MEA_2_006_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_RB"
+  },
+  "MEA_2_006_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_RC"
+  },
+  "MEA_2_006_003_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_RA"
+  },
+  "MEA_2_006_003_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_RB"
+  },
+  "MEA_2_006_003_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_RC"
+  },
+  "MEA_2_007_001_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_RA"
+  },
+  "MEA_2_007_001_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_RB"
+  },
+  "MEA_2_007_001_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_RC"
+  },
+  "MEA_2_007_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_RA"
+  },
+  "MEA_2_007_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_RB"
+  },
+  "MEA_2_007_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_RC"
+  },
+  "MEA_2_009_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_001_RD"
+  },
+  "MEA_2_009_002_RA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RA"
+  },
+  "MEA_2_009_002_RB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RB"
+  },
+  "MEA_2_009_002_RC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_RC"
+  },
+  "MEA_2_009_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_003_RD"
+  },
+  "MEA_2_010_001_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_001_RD"
+  },
+  "MEA_2_010_002_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_002_RD"
+  },
+  "MEA_2_010_003_RD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_003_RD"
+  },
+  "MEA_0_001_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_0_001_001_LD"
+  },
+  "MEA_1_001_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_001_LD"
+  },
+  "MEA_1_001_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_002_LD"
+  },
+  "MEA_1_001_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_003_LD"
+  },
+  "MEA_1_001_004_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_004_LD"
+  },
+  "MEA_1_001_005_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_005_LD"
+  },
+  "MEA_1_001_006_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_006_LD"
+  },
+  "MEA_1_001_007_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_1_001_007_LD"
+  },
+  "MEA_2_001_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_LA"
+  },
+  "MEA_2_001_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_LB"
+  },
+  "MEA_2_001_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_001_LC"
+  },
+  "MEA_2_001_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_002_LD"
+  },
+  "MEA_2_001_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_001_003_LD"
+  },
+  "MEA_2_002_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_LA"
+  },
+  "MEA_2_002_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_LB"
+  },
+  "MEA_2_002_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_001_LC"
+  },
+  "MEA_2_002_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_LA"
+  },
+  "MEA_2_002_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_LB"
+  },
+  "MEA_2_002_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_002_LC"
+  },
+  "MEA_2_002_003_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_LA"
+  },
+  "MEA_2_002_003_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_LB"
+  },
+  "MEA_2_002_003_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_002_003_LC"
+  },
+  "MEA_2_003_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_001_LD"
+  },
+  "MEA_2_003_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_002_LD"
+  },
+  "MEA_2_003_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_003_003_LD"
+  },
+  "MEA_2_004_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LA"
+  },
+  "MEA_2_004_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LB"
+  },
+  "MEA_2_004_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LC"
+  },
+  "MEA_2_004_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_002_LD"
+  },
+  "MEA_2_004_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_003_LD"
+  },
+  "MEA_2_005_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_005_001_LD"
+  },
+  "MEA_2_005_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LA"
+  },
+  "MEA_2_005_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LB"
+  },
+  "MEA_2_005_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_004_001_LC"
+  },
+  "MEA_2_006_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_LA"
+  },
+  "MEA_2_006_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_LB"
+  },
+  "MEA_2_006_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_001_LC"
+  },
+  "MEA_2_006_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_LA"
+  },
+  "MEA_2_006_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_LB"
+  },
+  "MEA_2_006_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_002_LC"
+  },
+  "MEA_2_006_003_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_LA"
+  },
+  "MEA_2_006_003_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_LB"
+  },
+  "MEA_2_006_003_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_006_003_LC"
+  },
+  "MEA_2_007_001_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_LA"
+  },
+  "MEA_2_007_001_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_LB"
+  },
+  "MEA_2_007_001_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_001_LC"
+  },
+  "MEA_2_007_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_LA"
+  },
+  "MEA_2_007_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_LB"
+  },
+  "MEA_2_007_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_007_002_LC"
+  },
+  "MEA_2_009_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_001_LD"
+  },
+  "MEA_2_009_002_LA": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LA"
+  },
+  "MEA_2_009_002_LB": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LB"
+  },
+  "MEA_2_009_002_LC": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_002_LC"
+  },
+  "MEA_2_009_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_009_003_LD"
+  },
+  "MEA_2_010_001_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_001_LD"
+  },
+  "MEA_2_010_002_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_002_LD"
+  },
+  "MEA_2_010_003_LD": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama2D_BG/Texture/T_UI_MEA_2_010_003_LD"
+  },
+  "CHARAICON_CHR_SNJ_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_SNJ_001"
+  },
+  "CHARAICON_CHR_SNJ_003": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_SNJ_003"
+  },
+  "CHARAICON_CHR_REI_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_REI_001"
+  },
+  "CHARAICON_CHR_REI_005": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_REI_005"
+  },
+  "CHARAICON_CHR_ASK_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_ASK_002"
+  },
+  "CHARAICON_CHR_MAR_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_MAR_001"
+  },
+  "CHARAICON_CHR_KTN_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_KTN_001"
+  },
+  "CHARAICON_CHR_KWR_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Pilot/Texture/CharaIcon_CHR_KWR_001"
+  },
+  "CHARAICON_CHR_SNJ_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_SNJ_002"
+  },
+  "CHARAICON_CHR_SNJ_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_SNJ_006"
+  },
+  "CHARAICON_CHR_REI_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_REI_002"
+  },
+  "CHARAICON_CHR_ASK_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_ASK_001"
+  },
+  "CHARAICON_CHR_MAR_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MAR_002"
+  },
+  "CHARAICON_CHR_KTN_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_KTN_002"
+  },
+  "CHARAICON_CHR_KTN_003": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_KTN_003"
+  },
+  "CHARAICON_CHR_KWR_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_KWR_002"
+  },
+  "CHARAICON_CHR_GND_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_GND_001"
+  },
+  "CHARAICON_CHR_GND_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_GND_002"
+  },
+  "CHARAICON_CHR_FYT_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_FYT_001"
+  },
+  "CHARAICON_CHR_FYT_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_FYT_002"
+  },
+  "CHARAICON_CHR_MST_003": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MST_003"
+  },
+  "CHARAICON_CHR_MST_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MST_001"
+  },
+  "CHARAICON_CHR_MST_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MST_002"
+  },
+  "CHARAICON_CHR_RTK_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_RTK_001"
+  },
+  "CHARAICON_CHR_MYA_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MYA_001"
+  },
+  "CHARAICON_CHR_MYA_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_MYA_002"
+  },
+  "CHARAICON_CHR_HTM_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_HTM_001"
+  },
+  "CHARAICON_CHR_HTM_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_HTM_002"
+  },
+  "CHARAICON_CHR_KNS_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_KNS_001"
+  },
+  "CHARAICON_CHR_TOJ_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_TOJ_001"
+  },
+  "CHARAICON_CHR_HKR_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_HKR_001"
+  },
+  "CHARAICON_CHR_SKR_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/CharaImageIcon/Icon_Support/Texture/CharaIcon_CHR_SKR_001"
+  },
+  "MEA_CHR_SNJ_002_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_SNJ_002_U01_notice"
+  },
+  "MEA_CHR_REI_002_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_REI_002_U01_notice"
+  },
+  "MEA_CHR_ASK_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_ASK_001_U01_notice"
+  },
+  "MEA_CHR_MAR_002_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MAR_002_U01_notice"
+  },
+  "MEA_CHR_KWR_002_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KWR_002_U01_notice"
+  },
+  "MEA_CHR_MST_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MST_001_U01_notice"
+  },
+  "MEA_CHR_KAJ_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KAJ_001_U01_notice"
+  },
+  "MEA_CHR_RTK_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_RTK_001_U01_notice"
+  },
+  "MEA_CHR_GND_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_GND_001_U01_notice"
+  },
+  "MEA_CHR_FYT_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_FYT_001_U01_notice"
+  },
+  "MEA_CHR_YUI_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_YUI_001_U01_notice"
+  },
+  "MEA_CHR_MYA_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MYA_001_U01_notice"
+  },
+  "MEA_CHR_AOB_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_AOB_001_U01_notice"
+  },
+  "MEA_CHR_MKT_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MKT_001_U01_notice"
+  },
+  "MEA_CHR_TOJ_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_TOJ_001_U01_notice"
+  },
+  "MEA_CHR_KNS_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KNS_001_U01_notice"
+  },
+  "MEA_CHR_HKR_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_HKR_001_U01_notice"
+  },
+  "MEA_CHR_KTN_002_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KTN_002_U01_notice"
+  },
+  "MEA_CHR_HTM_001_U01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_HTM_001_U01_notice"
+  },
+  "MEA_CHR_PPN_001_C01_notice": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_PPN_001_C01_notice"
+  },
+  "MEA_CHR_REI_005_P02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_REI_005_P02_NOTICE"
+  },
+  "MEA_CHR_ASK_006_P02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_ASK_006_P02_NOTICE"
+  },
+  "MEA_CHR_MAR_005_P02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MAR_005_P02_NOTICE"
+  },
+  "MEA_CHR_KTN_003_C01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KTN_003_C01_NOTICE"
+  },
+  "MEA_CHR_GND_002_U02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_GND_002_U02_NOTICE"
+  },
+  "MEA_CHR_FYT_002_U02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_FYT_002_U02_NOTICE"
+  },
+  "MEA_CHR_MST_002_U04_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MST_002_U04_NOTICE"
+  },
+  "MEA_CHR_RTK_003_U03_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_RTK_003_U03_NOTICE"
+  },
+  "MEA_CHR_MYA_002_U02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MYA_002_U02_NOTICE"
+  },
+  "MEA_CHR_AOB_002_U02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_AOB_002_U02_NOTICE"
+  },
+  "MEA_CHR_MKT_002_U02_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MKT_002_U02_NOTICE"
+  },
+  "MEA_CHR_SKR_001_U01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_SKR_001_U01_NOTICE"
+  },
+  "MEA_CHR_MDR_001_U01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_MDR_001_U01_NOTICE"
+  },
+  "MEA_CHR_SMR_001_U01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_SMR_001_U01_NOTICE"
+  },
+  "MEA_CHR_KOJ_001_U01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_KOJ_001_U01_NOTICE"
+  },
+  "MEA_CHR_HDK_001_U01_NOTICE": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/DramaNoticeIcon/Texture/T_UI_MEA_CHR_HDK_001_U01_NOTICE"
+  },
+  "DM_COMICAL1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_COMICAL1.DM_COMICAL1"
+  },
+  "DM_COMICAL1b": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_COMICAL1b.DM_COMICAL1b"
+  },
+  "DM_COMICAL2": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_COMICAL2.DM_COMICAL2"
+  },
+  "DM_DANGER1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_DANGER1.DM_DANGER1"
+  },
+  "DM_ORDINARY1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_ORDINARY1.DM_ORDINARY1"
+  },
+  "DM_ORDINARY2": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_ORDINARY2.DM_ORDINARY2"
+  },
+  "DM_RELIEF1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_RELIEF1.DM_RELIEF1"
+  },
+  "DM_RELIEF2": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_RELIEF2.DM_RELIEF2"
+  },
+  "DM_SAD1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_SAD1.DM_SAD1"
+  },
+  "DM_SERIOUS1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_SERIOUS1.DM_SERIOUS1"
+  },
+  "DM_TENSE1": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/BGM/DM_TENSE1.DM_TENSE1"
+  },
+  "MOV_S01_001_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_AL"
+  },
+  "MOV_S01_001_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_BL"
+  },
+  "MOV_S01_001_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_CL"
+  },
+  "MOV_S01_002_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_AL"
+  },
+  "MOV_S01_002_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_BL"
+  },
+  "MOV_S01_002_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_CL"
+  },
+  "MOV_S01_003_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_AL"
+  },
+  "MOV_S01_003_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_BL"
+  },
+  "MOV_S01_003_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_CL"
+  },
+  "MOV_S01_004_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_AL"
+  },
+  "MOV_S01_004_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_BL"
+  },
+  "MOV_S01_004_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_CL"
+  },
+  "MOV_S01_005_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_AL"
+  },
+  "MOV_S01_005_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_BL"
+  },
+  "MOV_S01_005_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_CL"
+  },
+  "MOV_S01_006_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_AL"
+  },
+  "MOV_S01_006_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_BL"
+  },
+  "MOV_S01_006_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_CL"
+  },
+  "MOV_S01_007_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_AL"
+  },
+  "MOV_S01_007_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_BL"
+  },
+  "MOV_S01_007_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_CL"
+  },
+  "MOV_S01_008_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_AL"
+  },
+  "MOV_S01_008_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_BL"
+  },
+  "MOV_S01_008_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_CL"
+  },
+  "MOV_S01_009_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_AL"
+  },
+  "MOV_S01_009_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_BL"
+  },
+  "MOV_S01_009_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_CL"
+  },
+  "MOV_S02_001_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_AL"
+  },
+  "MOV_S02_001_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_BL"
+  },
+  "MOV_S02_001_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_CL"
+  },
+  "MOV_S02_002_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_AL"
+  },
+  "MOV_S02_002_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_BL"
+  },
+  "MOV_S02_002_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_CL"
+  },
+  "MOV_S02_003_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_AL"
+  },
+  "MOV_S02_003_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_BL"
+  },
+  "MOV_S02_003_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_CL"
+  },
+  "MOV_S02_004_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_AL"
+  },
+  "MOV_S02_004_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_BL"
+  },
+  "MOV_S02_004_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_CL"
+  },
+  "MOV_S02_005_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_AL"
+  },
+  "MOV_S02_005_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_BL"
+  },
+  "MOV_S02_005_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_CL"
+  },
+  "MOV_S02_006_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_AL"
+  },
+  "MOV_S02_006_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_BL"
+  },
+  "MOV_S02_006_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_CL"
+  },
+  "MOV_S03_001_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_AL"
+  },
+  "MOV_S03_001_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_BL"
+  },
+  "MOV_S03_001_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_CL"
+  },
+  "MOV_S03_002_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_AL"
+  },
+  "MOV_S03_002_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_BL"
+  },
+  "MOV_S03_002_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_CL"
+  },
+  "MOV_S03_003_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_AL"
+  },
+  "MOV_S03_003_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_BL"
+  },
+  "MOV_S03_003_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_CL"
+  },
+  "MOV_S03_004_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_AL"
+  },
+  "MOV_S03_004_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_BL"
+  },
+  "MOV_S03_004_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_CL"
+  },
+  "MOV_S03_005_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_AL"
+  },
+  "MOV_S03_005_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_BL"
+  },
+  "MOV_S03_005_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_CL"
+  },
+  "MOV_S03_006_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_AL"
+  },
+  "MOV_S03_006_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_BL"
+  },
+  "MOV_S03_006_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_CL"
+  },
+  "MOV_S03_007_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_AL"
+  },
+  "MOV_S03_007_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_BL"
+  },
+  "MOV_S03_007_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_CL"
+  },
+  "MOV_S03_008_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_AL"
+  },
+  "MOV_S03_008_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_BL"
+  },
+  "MOV_S03_008_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_CL"
+  },
+  "MOV_S03_009_AL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_AL"
+  },
+  "MOV_S03_009_BL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_BL"
+  },
+  "MOV_S03_009_CL": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_CL"
+  },
+  "MOV_S01_001_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_AR"
+  },
+  "MOV_S01_001_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_BR"
+  },
+  "MOV_S01_001_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_001_CR"
+  },
+  "MOV_S01_002_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_AR"
+  },
+  "MOV_S01_002_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_BR"
+  },
+  "MOV_S01_002_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_002_CR"
+  },
+  "MOV_S01_003_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_AR"
+  },
+  "MOV_S01_003_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_BR"
+  },
+  "MOV_S01_003_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_003_CR"
+  },
+  "MOV_S01_004_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_AR"
+  },
+  "MOV_S01_004_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_BR"
+  },
+  "MOV_S01_004_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_004_CR"
+  },
+  "MOV_S01_005_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_AR"
+  },
+  "MOV_S01_005_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_BR"
+  },
+  "MOV_S01_005_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_005_CR"
+  },
+  "MOV_S01_006_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_AR"
+  },
+  "MOV_S01_006_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_BR"
+  },
+  "MOV_S01_006_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_006_CR"
+  },
+  "MOV_S01_007_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_AR"
+  },
+  "MOV_S01_007_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_BR"
+  },
+  "MOV_S01_007_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_007_CR"
+  },
+  "MOV_S01_008_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_AR"
+  },
+  "MOV_S01_008_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_BR"
+  },
+  "MOV_S01_008_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_008_CR"
+  },
+  "MOV_S01_009_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_AR"
+  },
+  "MOV_S01_009_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_BR"
+  },
+  "MOV_S01_009_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S01_009_CR"
+  },
+  "MOV_S02_001_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_AR"
+  },
+  "MOV_S02_001_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_BR"
+  },
+  "MOV_S02_001_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_001_CR"
+  },
+  "MOV_S02_002_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_AR"
+  },
+  "MOV_S02_002_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_BR"
+  },
+  "MOV_S02_002_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_002_CR"
+  },
+  "MOV_S02_003_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_AR"
+  },
+  "MOV_S02_003_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_BR"
+  },
+  "MOV_S02_003_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_003_CR"
+  },
+  "MOV_S02_004_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_AR"
+  },
+  "MOV_S02_004_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_BR"
+  },
+  "MOV_S02_004_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_004_CR"
+  },
+  "MOV_S02_005_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_AR"
+  },
+  "MOV_S02_005_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_BR"
+  },
+  "MOV_S02_005_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_005_CR"
+  },
+  "MOV_S02_006_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_AR"
+  },
+  "MOV_S02_006_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_BR"
+  },
+  "MOV_S02_006_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S02_006_CR"
+  },
+  "MOV_S03_001_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_AR"
+  },
+  "MOV_S03_001_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_BR"
+  },
+  "MOV_S03_001_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_001_CR"
+  },
+  "MOV_S03_002_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_AR"
+  },
+  "MOV_S03_002_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_BR"
+  },
+  "MOV_S03_002_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_002_CR"
+  },
+  "MOV_S03_003_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_AR"
+  },
+  "MOV_S03_003_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_BR"
+  },
+  "MOV_S03_003_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_003_CR"
+  },
+  "MOV_S03_004_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_AR"
+  },
+  "MOV_S03_004_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_BR"
+  },
+  "MOV_S03_004_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_004_CR"
+  },
+  "MOV_S03_005_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_AR"
+  },
+  "MOV_S03_005_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_BR"
+  },
+  "MOV_S03_005_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_005_CR"
+  },
+  "MOV_S03_006_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_AR"
+  },
+  "MOV_S03_006_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_BR"
+  },
+  "MOV_S03_006_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_006_CR"
+  },
+  "MOV_S03_007_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_AR"
+  },
+  "MOV_S03_007_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_BR"
+  },
+  "MOV_S03_007_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_007_CR"
+  },
+  "MOV_S03_008_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_AR"
+  },
+  "MOV_S03_008_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_BR"
+  },
+  "MOV_S03_008_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_008_CR"
+  },
+  "MOV_S03_009_AR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_AR"
+  },
+  "MOV_S03_009_BR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_BR"
+  },
+  "MOV_S03_009_CR": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/Icon/Drama3D/T_UI_MOV_S03_009_CR"
+  },
+  "MEV_SNJ_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_01"
+  },
+  "MEV_SNJ_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_03"
+  },
+  "MEV_SNJ_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_04"
+  },
+  "MEV_SNJ_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_05"
+  },
+  "MEV_SNJ_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_06"
+  },
+  "MEV_SNJ_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_07"
+  },
+  "MEV_SNJ_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_09"
+  },
+  "MEV_SNJ_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_10"
+  },
+  "MEV_SNJ_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_11"
+  },
+  "MEV_SNJ_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_12"
+  },
+  "MEV_SNJ_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_13"
+  },
+  "MEV_SNJ_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_14"
+  },
+  "MEV_SNJ_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_15"
+  },
+  "MEV_SNJ_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_16"
+  },
+  "MEV_SNJ_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_17"
+  },
+  "MEV_SNJ_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_18"
+  },
+  "MEV_SNJ_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI/MEV_SNJ_19"
+  },
+  "MEV_SNJ2_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI2/MEV_SNJ2_01"
+  },
+  "MEV_SNJ2_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI2/MEV_SNJ2_03"
+  },
+  "MEV_SNJ2_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI2/MEV_SNJ2_17"
+  },
+  "MEV_SNJ2_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SHINJI2/MEV_SNJ2_19"
+  },
+  "MEV_REI_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_01"
+  },
+  "MEV_REI_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_03"
+  },
+  "MEV_REI_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_04"
+  },
+  "MEV_REI_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_05"
+  },
+  "MEV_REI_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_06"
+  },
+  "MEV_REI_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_07"
+  },
+  "MEV_REI_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_08"
+  },
+  "MEV_REI_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_09"
+  },
+  "MEV_REI_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_10"
+  },
+  "MEV_REI_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_14"
+  },
+  "MEV_REI_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_15"
+  },
+  "MEV_REI_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_16"
+  },
+  "MEV_REI_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_REI/MEV_REI_17"
+  },
+  "MEV_ASK_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_01"
+  },
+  "MEV_ASK_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_03"
+  },
+  "MEV_ASK_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_04"
+  },
+  "MEV_ASK_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_05"
+  },
+  "MEV_ASK_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_06"
+  },
+  "MEV_ASK_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_07"
+  },
+  "MEV_ASK_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_08"
+  },
+  "MEV_ASK_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_09"
+  },
+  "MEV_ASK_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_10"
+  },
+  "MEV_ASK_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_11"
+  },
+  "MEV_ASK_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_12"
+  },
+  "MEV_ASK_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_13"
+  },
+  "MEV_ASK_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_14"
+  },
+  "MEV_ASK_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_15"
+  },
+  "MEV_ASK_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_16"
+  },
+  "MEV_ASK_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_17"
+  },
+  "MEV_ASK_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_18"
+  },
+  "MEV_ASK_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA/MEV_ASK_19"
+  },
+  "MEV_ASK2_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_09"
+  },
+  "MEV_ASK2_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_11"
+  },
+  "MEV_ASK2_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_15"
+  },
+  "MEV_ASK2_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_16"
+  },
+  "MEV_ASK2_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_17"
+  },
+  "MEV_ASK2_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_18"
+  },
+  "MEV_ASK2_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_ASUKA2/MEV_ASK2_20"
+  },
+  "MEV_MAR_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_04"
+  },
+  "MEV_MAR_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_05"
+  },
+  "MEV_MAR_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_06"
+  },
+  "MEV_MAR_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_08"
+  },
+  "MEV_MAR_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_09"
+  },
+  "MEV_MAR_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_10"
+  },
+  "MEV_MAR_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_11"
+  },
+  "MEV_MAR_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_12"
+  },
+  "MEV_MAR_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_13"
+  },
+  "MEV_MAR_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_15"
+  },
+  "MEV_MAR_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_17"
+  },
+  "MEV_MAR_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI/MEV_MAR_18"
+  },
+  "MEV_MAR2_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_01"
+  },
+  "MEV_MAR2_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_03"
+  },
+  "MEV_MAR2_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_05"
+  },
+  "MEV_MAR2_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_06"
+  },
+  "MEV_MAR2_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_07"
+  },
+  "MEV_MAR2_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_16"
+  },
+  "MEV_MAR2_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_18"
+  },
+  "MEV_MAR2_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MARI2/MEV_MAR2_19"
+  },
+  "MEV_KTN_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_01"
+  },
+  "MEV_KTN_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_02"
+  },
+  "MEV_KTN_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_03"
+  },
+  "MEV_KTN_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_04"
+  },
+  "MEV_KTN_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_05"
+  },
+  "MEV_KTN_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_06"
+  },
+  "MEV_KTN_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_07"
+  },
+  "MEV_KTN_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_08"
+  },
+  "MEV_KTN_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_09"
+  },
+  "MEV_KTN_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_10"
+  },
+  "MEV_KTN_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_11"
+  },
+  "MEV_KTN_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_12"
+  },
+  "MEV_KTN_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_13"
+  },
+  "MEV_KTN_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_14"
+  },
+  "MEV_KTN_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_15"
+  },
+  "MEV_KTN_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_16"
+  },
+  "MEV_KTN_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_17"
+  },
+  "MEV_KTN_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_18"
+  },
+  "MEV_KTN_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_19"
+  },
+  "MEV_KTN_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOTONE/MEV_KTN_20"
+  },
+  "MEV_KWR_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_01"
+  },
+  "MEV_KWR_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_03"
+  },
+  "MEV_KWR_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_04"
+  },
+  "MEV_KWR_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_05"
+  },
+  "MEV_KWR_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_06"
+  },
+  "MEV_KWR_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_07"
+  },
+  "MEV_KWR_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_08"
+  },
+  "MEV_KWR_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_10"
+  },
+  "MEV_KWR_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_13"
+  },
+  "MEV_KWR_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_16"
+  },
+  "MEV_KWR_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_17"
+  },
+  "MEV_KWR_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_19"
+  },
+  "MEV_KWR_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_20"
+  },
+  "MEV_KWR_20b": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KAORU/MEV_KWR_20b"
+  },
+  "MEV_MST_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_01"
+  },
+  "MEV_MST_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_02"
+  },
+  "MEV_MST_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_03"
+  },
+  "MEV_MST_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_04"
+  },
+  "MEV_MST_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_05"
+  },
+  "MEV_MST_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_06"
+  },
+  "MEV_MST_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_07"
+  },
+  "MEV_MST_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_08"
+  },
+  "MEV_MST_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_10"
+  },
+  "MEV_MST_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_11"
+  },
+  "MEV_MST_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_13"
+  },
+  "MEV_MST_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_15"
+  },
+  "MEV_MST_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_16"
+  },
+  "MEV_MST_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_17"
+  },
+  "MEV_MST_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_18"
+  },
+  "MEV_MST_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_19"
+  },
+  "MEV_MST_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO/MEV_MST_20"
+  },
+  "MEV_MST2_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_01"
+  },
+  "MEV_MST2_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_03"
+  },
+  "MEV_MST2_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_04"
+  },
+  "MEV_MST2_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_05"
+  },
+  "MEV_MST2_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_06"
+  },
+  "MEV_MST2_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_09"
+  },
+  "MEV_MST2_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_10"
+  },
+  "MEV_MST2_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_11"
+  },
+  "MEV_MST2_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_15"
+  },
+  "MEV_MST2_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MISATO2/MEV_MST2_18"
+  },
+  "MEV_RTK_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_01"
+  },
+  "MEV_RTK_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_02"
+  },
+  "MEV_RTK_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_03"
+  },
+  "MEV_RTK_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_04"
+  },
+  "MEV_RTK_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_05"
+  },
+  "MEV_RTK_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_06"
+  },
+  "MEV_RTK_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_07"
+  },
+  "MEV_RTK_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_08"
+  },
+  "MEV_RTK_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_09"
+  },
+  "MEV_RTK_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_10"
+  },
+  "MEV_RTK_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_13"
+  },
+  "MEV_RTK_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_15"
+  },
+  "MEV_RTK_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_16"
+  },
+  "MEV_RTK_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_17"
+  },
+  "MEV_RTK_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_18"
+  },
+  "MEV_RTK_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO/MEV_RTK_19"
+  },
+  "MEV_RTK2_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO2/MEV_RTK2_13"
+  },
+  "MEV_RTK2_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_RITSUKO2/MEV_RTK2_20"
+  },
+  "MEV_GND_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_GENDO/MEV_GND_03"
+  },
+  "MEV_GND_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_GENDO/MEV_GND_04"
+  },
+  "MEV_GND_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_GENDO/MEV_GND_05"
+  },
+  "MEV_GND_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_GENDO/MEV_GND_08"
+  },
+  "MEV_GND_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_GENDO/MEV_GND_09"
+  },
+  "MEV_FYT_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_01"
+  },
+  "MEV_FYT_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_02"
+  },
+  "MEV_FYT_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_03"
+  },
+  "MEV_FYT_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_04"
+  },
+  "MEV_FYT_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_05"
+  },
+  "MEV_FYT_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_06"
+  },
+  "MEV_FYT_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_07"
+  },
+  "MEV_FYT_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_08"
+  },
+  "MEV_FYT_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_09"
+  },
+  "MEV_FYT_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_10"
+  },
+  "MEV_FYT_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_11"
+  },
+  "MEV_FYT_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_12"
+  },
+  "MEV_FYT_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_15"
+  },
+  "MEV_FYT_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_16"
+  },
+  "MEV_FYT_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_18"
+  },
+  "MEV_FYT_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_19"
+  },
+  "MEV_FYT_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_FUYUTSUKI/MEV_FYT_20"
+  },
+  "MEV_MYA_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_05"
+  },
+  "MEV_MYA_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_06"
+  },
+  "MEV_MYA_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_07"
+  },
+  "MEV_MYA_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_08"
+  },
+  "MEV_MYA_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_09"
+  },
+  "MEV_MYA_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_12"
+  },
+  "MEV_MYA_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_13"
+  },
+  "MEV_MYA_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_15"
+  },
+  "MEV_MYA_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_17"
+  },
+  "MEV_MYA_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA/MEV_MYA_19"
+  },
+  "MEV_MYA2_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_01"
+  },
+  "MEV_MYA2_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_02"
+  },
+  "MEV_MYA2_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_03"
+  },
+  "MEV_MYA2_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_05"
+  },
+  "MEV_MYA2_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_11"
+  },
+  "MEV_MYA2_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_15"
+  },
+  "MEV_MYA2_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_18"
+  },
+  "MEV_MYA2_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MAYA2/MEV_MYA2_19"
+  },
+  "MEV_HTM_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_01"
+  },
+  "MEV_HTM_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_02"
+  },
+  "MEV_HTM_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_03"
+  },
+  "MEV_HTM_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_04"
+  },
+  "MEV_HTM_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_05"
+  },
+  "MEV_HTM_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_06"
+  },
+  "MEV_HTM_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_07"
+  },
+  "MEV_HTM_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_08"
+  },
+  "MEV_HTM_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_09"
+  },
+  "MEV_HTM_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_10"
+  },
+  "MEV_HTM_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_11"
+  },
+  "MEV_HTM_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_12"
+  },
+  "MEV_HTM_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_13"
+  },
+  "MEV_HTM_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_14"
+  },
+  "MEV_HTM_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_15"
+  },
+  "MEV_HTM_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_16"
+  },
+  "MEV_HTM_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_17"
+  },
+  "MEV_HTM_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_18"
+  },
+  "MEV_HTM_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_19"
+  },
+  "MEV_HTM_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_HITOMI/MEV_HTM_20"
+  },
+  "MEV_TOJ_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_01"
+  },
+  "MEV_TOJ_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_03"
+  },
+  "MEV_TOJ_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_05"
+  },
+  "MEV_TOJ_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_08"
+  },
+  "MEV_TOJ_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_09"
+  },
+  "MEV_TOJ_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_10"
+  },
+  "MEV_TOJ_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_11"
+  },
+  "MEV_TOJ_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_12"
+  },
+  "MEV_TOJ_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_13"
+  },
+  "MEV_TOJ_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_14"
+  },
+  "MEV_TOJ_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_15"
+  },
+  "MEV_TOJ_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_18"
+  },
+  "MEV_TOJ_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_TOUJI/MEV_TOJ_19"
+  },
+  "MEV_KNS_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_03"
+  },
+  "MEV_KNS_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_04"
+  },
+  "MEV_KNS_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_05"
+  },
+  "MEV_KNS_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_08"
+  },
+  "MEV_KNS_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_11"
+  },
+  "MEV_KNS_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_14"
+  },
+  "MEV_KNS_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_15"
+  },
+  "MEV_KNS_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_16"
+  },
+  "MEV_KNS_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_18"
+  },
+  "MEV_KNS_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_19"
+  },
+  "MEV_KNS_20": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KENSUKE/MEV_KNS_20"
+  },
+  "MEV_PPN_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_PENPEN/MEV_PPN_01"
+  },
+  "MEV_PPN_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_PENPEN/MEV_PPN_02"
+  },
+  "MEV_PPN_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_PENPEN/MEV_PPN_03"
+  },
+  "MEV_PPN_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_PENPEN/MEV_PPN_04"
+  },
+  "MEV_SKR_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_01"
+  },
+  "MEV_SKR_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_03"
+  },
+  "MEV_SKR_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_04"
+  },
+  "MEV_SKR_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_05"
+  },
+  "MEV_SKR_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_08"
+  },
+  "MEV_SKR_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_09"
+  },
+  "MEV_SKR_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_10"
+  },
+  "MEV_SKR_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_11"
+  },
+  "MEV_SKR_12": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_12"
+  },
+  "MEV_SKR_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_13"
+  },
+  "MEV_SKR_14": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_14"
+  },
+  "MEV_SKR_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_15"
+  },
+  "MEV_SKR_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_18"
+  },
+  "MEV_SKR_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SAKURA/MEV_SKR_19"
+  },
+  "MEV_MDR_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_01"
+  },
+  "MEV_MDR_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_02"
+  },
+  "MEV_MDR_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_03"
+  },
+  "MEV_MDR_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_04"
+  },
+  "MEV_MDR_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_05"
+  },
+  "MEV_MDR_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_06"
+  },
+  "MEV_MDR_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_08"
+  },
+  "MEV_MDR_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_10"
+  },
+  "MEV_MDR_11": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_11"
+  },
+  "MEV_MDR_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_13"
+  },
+  "MEV_MDR_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_15"
+  },
+  "MEV_MDR_16": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_16"
+  },
+  "MEV_MDR_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_18"
+  },
+  "MEV_MDR_18B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_18B"
+  },
+  "MEV_MDR_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_MIDORI/MEV_MDR_19"
+  },
+  "MEV_SMR_01": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_01"
+  },
+  "MEV_SMR_02": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_02"
+  },
+  "MEV_SMR_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_03"
+  },
+  "MEV_SMR_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_04"
+  },
+  "MEV_SMR_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_05"
+  },
+  "MEV_SMR_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_06"
+  },
+  "MEV_SMR_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_08"
+  },
+  "MEV_SMR_09": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_09"
+  },
+  "MEV_SMR_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_15"
+  },
+  "MEV_SMR_17": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_17"
+  },
+  "MEV_SMR_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_18"
+  },
+  "MEV_SMR_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_SUMIRE/MEV_SMR_19"
+  },
+  "MEV_KOJ_03": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_03"
+  },
+  "MEV_KOJ_04": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_04"
+  },
+  "MEV_KOJ_05": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_05"
+  },
+  "MEV_KOJ_06": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_06"
+  },
+  "MEV_KOJ_07": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_07"
+  },
+  "MEV_KOJ_08": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_08"
+  },
+  "MEV_KOJ_10": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_10"
+  },
+  "MEV_KOJ_13": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_13"
+  },
+  "MEV_KOJ_15": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_15"
+  },
+  "MEV_KOJ_18": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_18"
+  },
+  "MEV_KOJ_19": {
+   "chunkIdx": 0,
+   "icon": "/Game/Audio/DRAMA-2D/VOICE/MEV_KOJI/MEV_KOJ_19"
+  }
+ }
+}

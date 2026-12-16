@@ -1,0 +1,109 @@
+{
+ "rowStruct": "PRJMasterAreaBuildingsTableRow",
+ "rows": {
+  "0": {
+   "id": "ARE_000_001",
+   "building_id": "BLD_1_001"
+  },
+  "1": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_1_006"
+  },
+  "2": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_1_007"
+  },
+  "3": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_2_001"
+  },
+  "4": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_2_002"
+  },
+  "5": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_2_006"
+  },
+  "6": {
+   "id": "ARE_001_001",
+   "building_id": "BLD_3_003"
+  },
+  "7": {
+   "id": "ARE_001_002",
+   "building_id": "BLD_2_004"
+  },
+  "8": {
+   "id": "ARE_001_002",
+   "building_id": "BLD_3_002"
+  },
+  "9": {
+   "id": "ARE_001_002",
+   "building_id": "BLD_4_043"
+  },
+  "10": {
+   "id": "ARE_001_003",
+   "building_id": "BLD_2_003"
+  },
+  "11": {
+   "id": "ARE_001_003",
+   "building_id": "BLD_3_004"
+  },
+  "12": {
+   "id": "ARE_001_003",
+   "building_id": "BLD_4_042"
+  },
+  "13": {
+   "id": "ARE_002_001",
+   "building_id": "BLD_2_005"
+  },
+  "14": {
+   "id": "ARE_002_001",
+   "building_id": "BLD_3_005"
+  },
+  "15": {
+   "id": "ARE_002_002",
+   "building_id": "BLD_2_007"
+  },
+  "16": {
+   "id": "ARE_002_002",
+   "building_id": "BLD_3_001"
+  },
+  "17": {
+   "id": "ARE_003_001",
+   "building_id": "BLD_3_006"
+  },
+  "18": {
+   "id": "ARE_003_002",
+   "building_id": "BLD_3_007"
+  },
+  "19": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_009"
+  },
+  "20": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_010"
+  },
+  "21": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_011"
+  },
+  "22": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_012"
+  },
+  "23": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_013"
+  },
+  "24": {
+   "id": "ARE_003_003",
+   "building_id": "BLD_2_014"
+  },
+  "25": {
+   "id": "ARE_004_001",
+   "building_id": "BLD_3_008"
+  }
+ }
+}

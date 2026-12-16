@@ -1,0 +1,14 @@
+{
+ "rowStruct": "PRJMasterCommonParameterStringTableRow",
+ "rows": {
+  "pvs_stage_id_for_playing_pvp": {
+   "value": "PVS_STAGE_001_006"
+  },
+  "player_created_at_without_playing_pvp_condition": {
+   "value": "2021-07-29T15:00:00+09:00"
+  },
+  "service_end_date": {
+   "value": "2023-06-29T14:00:00+09:00"
+  }
+ }
+}

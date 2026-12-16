@@ -1,0 +1,293 @@
+{
+ "rowStruct": "PRJMasterDrama3DAssetTableRow",
+ "rows": {
+  "MOV_S03_001_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03001a"
+  },
+  "MOV_S03_001_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03001b"
+  },
+  "MOV_S03_001_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03001c"
+  },
+  "MOV_S03_002_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03002a"
+  },
+  "MOV_S03_002_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03002b"
+  },
+  "MOV_S03_002_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03002c"
+  },
+  "MOV_S03_003_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03003a"
+  },
+  "MOV_S03_003_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03003b"
+  },
+  "MOV_S03_003_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03003c"
+  },
+  "MOV_S03_004_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03004a"
+  },
+  "MOV_S03_004_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03004b"
+  },
+  "MOV_S03_004_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03004c"
+  },
+  "MOV_S03_005_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03005a"
+  },
+  "MOV_S03_005_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03005b"
+  },
+  "MOV_S03_005_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03005c"
+  },
+  "MOV_S03_006_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03006a"
+  },
+  "MOV_S03_006_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03006b"
+  },
+  "MOV_S03_006_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03006c"
+  },
+  "MOV_S03_007_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03007a"
+  },
+  "MOV_S03_007_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03007b"
+  },
+  "MOV_S03_007_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03007c"
+  },
+  "MOV_S03_008_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03008a"
+  },
+  "MOV_S03_008_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03008b"
+  },
+  "MOV_S03_008_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03008c"
+  },
+  "MOV_S03_009_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03009a"
+  },
+  "MOV_S03_009_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03009b"
+  },
+  "MOV_S03_009_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S03/map_mov_s03009c"
+  },
+  "MOV_S02_001_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02001a"
+  },
+  "MOV_S02_001_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02001b"
+  },
+  "MOV_S02_001_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02001c"
+  },
+  "MOV_S02_002_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02002a"
+  },
+  "MOV_S02_002_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02002b"
+  },
+  "MOV_S02_002_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02002c"
+  },
+  "MOV_S02_003_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02003a"
+  },
+  "MOV_S02_003_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02003b"
+  },
+  "MOV_S02_003_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02003c"
+  },
+  "MOV_S02_004_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02004a"
+  },
+  "MOV_S02_004_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02004b"
+  },
+  "MOV_S02_004_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02004c"
+  },
+  "MOV_S02_005_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02005a"
+  },
+  "MOV_S02_005_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02005b"
+  },
+  "MOV_S02_005_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02005c"
+  },
+  "MOV_S02_006_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02006a"
+  },
+  "MOV_S02_006_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02006b"
+  },
+  "MOV_S02_006_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S02/map_mov_s02006c"
+  },
+  "MOV_S01_001_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01001a"
+  },
+  "MOV_S01_001_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01001b"
+  },
+  "MOV_S01_001_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01001c"
+  },
+  "MOV_S01_002_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01002a"
+  },
+  "MOV_S01_002_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01002b"
+  },
+  "MOV_S01_002_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01002c"
+  },
+  "MOV_S01_003_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01003a"
+  },
+  "MOV_S01_003_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01003b"
+  },
+  "MOV_S01_003_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01003c"
+  },
+  "MOV_S01_004_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01004a"
+  },
+  "MOV_S01_004_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01004b"
+  },
+  "MOV_S01_004_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01004c"
+  },
+  "MOV_S01_005_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01005a"
+  },
+  "MOV_S01_005_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01005b"
+  },
+  "MOV_S01_005_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01005c"
+  },
+  "MOV_S01_006_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01006a"
+  },
+  "MOV_S01_006_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01006b"
+  },
+  "MOV_S01_006_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01006c"
+  },
+  "MOV_S01_007_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01007a"
+  },
+  "MOV_S01_007_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01007b"
+  },
+  "MOV_S01_007_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01007c"
+  },
+  "MOV_S01_008_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01008a"
+  },
+  "MOV_S01_008_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01008b"
+  },
+  "MOV_S01_008_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01008c"
+  },
+  "MOV_S01_009_A": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01009a"
+  },
+  "MOV_S01_009_B": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01009b"
+  },
+  "MOV_S01_009_C": {
+   "chunkIdx": 0,
+   "levelName": "/Game/Maps/MOV/S01/map_mov_s01009c"
+  }
+ }
+}
