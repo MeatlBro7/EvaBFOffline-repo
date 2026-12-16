@@ -1,0 +1,65 @@
+{
+ "rowStruct": "PRJMasterMenuItemWeaponCategoryParamTableRow",
+ "rows": {
+  "MEL": {
+   "index": 0,
+   "ui_text_id": "UI_TEXT_22_4_0016",
+   "ui_text_id_s": "UI_TEXT_22_19_0007"
+  },
+  "HND": {
+   "index": 1,
+   "ui_text_id": "UI_TEXT_22_4_0007",
+   "ui_text_id_s": "UI_TEXT_22_19_0008"
+  },
+  "SMG": {
+   "index": 2,
+   "ui_text_id": "UI_TEXT_22_4_0008",
+   "ui_text_id_s": "UI_TEXT_22_19_0009"
+  },
+  "ASR": {
+   "index": 3,
+   "ui_text_id": "UI_TEXT_22_4_0009",
+   "ui_text_id_s": "UI_TEXT_22_19_0010"
+  },
+  "SNR": {
+   "index": 4,
+   "ui_text_id": "UI_TEXT_22_4_0010",
+   "ui_text_id_s": "UI_TEXT_22_19_0011"
+  },
+  "GTL": {
+   "index": 5,
+   "ui_text_id": "UI_TEXT_22_4_0011",
+   "ui_text_id_s": "UI_TEXT_22_19_0012"
+  },
+  "BOW": {
+   "index": 6,
+   "ui_text_id": "UI_TEXT_22_4_0012",
+   "ui_text_id_s": "UI_TEXT_22_19_0013"
+  },
+  "LCH": {
+   "index": 7,
+   "ui_text_id": "UI_TEXT_22_4_0013",
+   "ui_text_id_s": "UI_TEXT_22_19_0014"
+  },
+  "EXP": {
+   "index": 8,
+   "ui_text_id": "UI_TEXT_22_4_0014",
+   "ui_text_id_s": "UI_TEXT_22_19_0015"
+  },
+  "STG": {
+   "index": 9,
+   "ui_text_id": "UI_TEXT_22_4_0019",
+   "ui_text_id_s": "UI_TEXT_22_19_0022"
+  },
+  "GLC": {
+   "index": 10,
+   "ui_text_id": "UI_TEXT_22_4_0023",
+   "ui_text_id_s": "UI_TEXT_22_19_0023"
+  },
+  "LMG": {
+   "index": 11,
+   "ui_text_id": "UI_TEXT_22_4_0024",
+   "ui_text_id_s": "UI_TEXT_22_19_0024"
+  }
+ }
+}

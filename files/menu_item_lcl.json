@@ -1,0 +1,21 @@
+{
+ "rowStruct": "PRJMasterItemLclTableRow",
+ "rows": {
+  "ITM_LCL_01": {
+   "enhancement_time": 1,
+   "exp": 200
+  },
+  "ITM_LCL_02": {
+   "enhancement_time": 1,
+   "exp": 500
+  },
+  "ITM_LCL_03": {
+   "enhancement_time": 1,
+   "exp": 2000
+  },
+  "ITM_LCL_04": {
+   "enhancement_time": 1,
+   "exp": 5000
+  }
+ }
+}

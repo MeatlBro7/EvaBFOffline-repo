@@ -1,0 +1,6263 @@
+{
+ "rowStruct": "PRJMasterMenuLoginBonusRewardTableRow",
+ "rows": {
+  "0": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "1": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_03",
+   "quantity": 1
+  },
+  "2": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "3": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_03",
+   "quantity": 1
+  },
+  "4": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "5": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 6,
+   "item_id": "ITM_DRK_000",
+   "quantity": 1
+  },
+  "6": {
+   "id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "7": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "8": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "9": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "10": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "11": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "12": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "13": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "14": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "15": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "16": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "17": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "18": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "19": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "20": {
+   "id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "21": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 1000
+  },
+  "22": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "23": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 500
+  },
+  "24": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "25": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "26": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "27": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "28": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "29": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "30": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "31": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "32": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 500
+  },
+  "33": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "34": {
+   "id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 500
+  },
+  "35": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "36": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "37": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "38": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "39": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "40": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "41": {
+   "id": "BONUS_START_DASH_1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "42": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "43": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "44": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "45": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "46": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "47": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "48": {
+   "id": "BONUS_START_DASH_2_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "49": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "50": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "51": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "52": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "53": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "54": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "55": {
+   "id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "56": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "57": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "58": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "59": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "60": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "61": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "62": {
+   "id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "63": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "64": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "65": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "66": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "67": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "68": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "69": {
+   "id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "70": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "71": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "72": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "73": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "74": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "75": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "76": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "77": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "78": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "79": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "80": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "81": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "82": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "83": {
+   "id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "84": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "85": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "86": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "87": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "88": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "89": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "90": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "91": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "92": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "93": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "94": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "95": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "96": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "97": {
+   "id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "98": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "99": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "100": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "101": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "102": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "103": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "104": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "105": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "106": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "107": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "108": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "109": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "110": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "111": {
+   "id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "112": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "113": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "114": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "115": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "116": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "117": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "118": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "119": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "120": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "121": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "122": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "123": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "124": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "125": {
+   "id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "126": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "127": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "128": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "129": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "130": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "131": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "132": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "133": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "134": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "135": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "136": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "137": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "138": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "139": {
+   "id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "140": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "141": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "142": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "143": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "144": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "145": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "146": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "147": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "148": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "149": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "150": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "151": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "152": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "153": {
+   "id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "154": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "155": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "156": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "157": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "158": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "159": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "160": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "161": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "162": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "163": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "164": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "165": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "166": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "167": {
+   "id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "168": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "169": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "170": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "171": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "172": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "173": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "174": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "175": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "176": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "177": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "178": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "179": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "180": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "181": {
+   "id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "182": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "183": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "184": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "185": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "186": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "187": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "188": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "189": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "190": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "191": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "192": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "193": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "194": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "195": {
+   "id": "BONUS_LOGIN_BONUS_UP12_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "196": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "197": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "198": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "199": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "200": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "201": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "202": {
+   "id": "BONUS_COMEBACK_1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 500
+  },
+  "203": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "204": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "205": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "206": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "207": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "208": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "209": {
+   "id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "210": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "211": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "212": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "213": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "214": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "215": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "216": {
+   "id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "217": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "218": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "219": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "220": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "221": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "222": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "223": {
+   "id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "224": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 1,
+   "item_id": "ITM_SRD_CHR_ASK_002",
+   "quantity": 30
+  },
+  "225": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "226": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "227": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "228": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "229": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "230": {
+   "id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "231": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "232": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "233": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "234": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "235": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "236": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "237": {
+   "id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 500
+  },
+  "238": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "239": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "240": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "241": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "242": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "243": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "244": {
+   "id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "245": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "246": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 80
+  },
+  "247": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "248": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "249": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 80
+  },
+  "250": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "251": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "252": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 80
+  },
+  "253": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "254": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 80
+  },
+  "255": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 600
+  },
+  "256": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 80
+  },
+  "257": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 800
+  },
+  "258": {
+   "id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "259": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "260": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "261": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "262": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "263": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "264": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "265": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "266": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "267": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "268": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "269": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "270": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "271": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "272": {
+   "id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "273": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "274": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "275": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "276": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "277": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "278": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "279": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "280": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "281": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "282": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "283": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "284": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "285": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "286": {
+   "id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "287": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "288": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "289": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "290": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "291": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "292": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "293": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "294": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "295": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "296": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "297": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "298": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "299": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "300": {
+   "id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "301": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "302": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "303": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "304": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "305": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "306": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "307": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "308": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "309": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "310": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "311": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "312": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "313": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "314": {
+   "id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "315": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 1,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 5
+  },
+  "316": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 2,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 5
+  },
+  "317": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 3,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 5
+  },
+  "318": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 4,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 5
+  },
+  "319": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 5,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 5
+  },
+  "320": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 6,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 5
+  },
+  "321": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 7,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 5
+  },
+  "322": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 8,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 5
+  },
+  "323": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 9,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 10
+  },
+  "324": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 10,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 10
+  },
+  "325": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 11,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 10
+  },
+  "326": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 12,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 10
+  },
+  "327": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 13,
+   "item_id": "ITM_SRD_CHR_MAR_004",
+   "quantity": 10
+  },
+  "328": {
+   "id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "day": 14,
+   "item_id": "ITM_SRD_CHR_ASK_005",
+   "quantity": 10
+  },
+  "329": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 200
+  },
+  "330": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "331": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 400
+  },
+  "332": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "333": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 700
+  },
+  "334": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 60
+  },
+  "335": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 7,
+   "item_id": "ITM_LCL_04",
+   "quantity": 1
+  },
+  "336": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 8,
+   "item_id": "ITM_RFM_04",
+   "quantity": 1
+  },
+  "337": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 60
+  },
+  "338": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1700
+  },
+  "339": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "340": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 2
+  },
+  "341": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 13,
+   "item_id": "ITM_RFM_04",
+   "quantity": 2
+  },
+  "342": {
+   "id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "343": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "344": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "345": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "346": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "347": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "348": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "349": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "350": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "351": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "352": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "353": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "354": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "355": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "356": {
+   "id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "357": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "358": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "359": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "360": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "361": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "362": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "363": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "364": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "365": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "366": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "367": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 300
+  },
+  "368": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "369": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 100
+  },
+  "370": {
+   "id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "371": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 1,
+   "item_id": "ITM_ESC_013_B",
+   "quantity": 1
+  },
+  "372": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "373": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "374": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 4,
+   "item_id": "ITM_DRK_000",
+   "quantity": 1
+  },
+  "375": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 5,
+   "item_id": "ITM_ESC_013_B",
+   "quantity": 1
+  },
+  "376": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "377": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "378": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 8,
+   "item_id": "ITM_DRK_000",
+   "quantity": 2
+  },
+  "379": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 9,
+   "item_id": "ITM_ESC_013_B",
+   "quantity": 1
+  },
+  "380": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "381": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 11,
+   "item_id": "ITM_DRK_000",
+   "quantity": 2
+  },
+  "382": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "383": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 13,
+   "item_id": "ITM_ESC_013_B",
+   "quantity": 1
+  },
+  "384": {
+   "id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "385": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "386": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "387": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "388": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "389": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "390": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "391": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "392": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "393": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "394": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "395": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "396": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "397": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "398": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "399": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "400": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "401": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "402": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "403": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "404": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "405": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "406": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "407": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "408": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "409": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "410": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "411": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "412": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "413": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "414": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "415": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "416": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "417": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "418": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "419": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "420": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "421": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "422": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "423": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "424": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "425": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "426": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "427": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "428": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "429": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "430": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "431": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "432": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "433": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "434": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "435": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "436": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "437": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "438": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "439": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "440": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "441": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "442": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "443": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "444": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "445": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "446": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "447": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "448": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "449": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "450": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "451": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "452": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "453": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "454": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "455": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "456": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "457": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "458": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "459": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "460": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "461": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "462": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "463": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "464": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "465": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "466": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "467": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "468": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "469": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "470": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "471": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "472": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "473": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "474": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "475": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "476": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "477": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "478": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "479": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "480": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "481": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "482": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "483": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_01",
+   "quantity": 5
+  },
+  "484": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_01",
+   "quantity": 5
+  },
+  "485": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "486": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_02",
+   "quantity": 5
+  },
+  "487": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 5,
+   "item_id": "ITM_LCL_02",
+   "quantity": 5
+  },
+  "488": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "489": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "490": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "491": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "492": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "493": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "494": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "495": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "496": {
+   "id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "497": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "498": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "499": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "500": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "501": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "502": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "503": {
+   "id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "504": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_01",
+   "quantity": 5
+  },
+  "505": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_01",
+   "quantity": 5
+  },
+  "506": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "507": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_02",
+   "quantity": 5
+  },
+  "508": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 5,
+   "item_id": "ITM_LCL_02",
+   "quantity": 5
+  },
+  "509": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "510": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "511": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "512": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "513": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "514": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "515": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "516": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "517": {
+   "id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "518": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_01",
+   "quantity": 5
+  },
+  "519": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_01",
+   "quantity": 5
+  },
+  "520": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "521": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_02",
+   "quantity": 5
+  },
+  "522": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 5,
+   "item_id": "ITM_LCL_02",
+   "quantity": 5
+  },
+  "523": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "524": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "525": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "526": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "527": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "528": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "529": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "530": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "531": {
+   "id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "532": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "533": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "534": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "535": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "536": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "537": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "538": {
+   "id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "539": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "540": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "541": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "542": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "543": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "544": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "545": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "546": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "547": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "548": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "549": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "550": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "551": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "552": {
+   "id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "553": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "554": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "555": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "556": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "557": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "558": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "559": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "560": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "561": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "562": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "563": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "564": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "565": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "566": {
+   "id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "567": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "568": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_ESC_008_B",
+   "quantity": 50
+  },
+  "569": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "570": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "571": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "572": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "573": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_ESC_008_B",
+   "quantity": 50
+  },
+  "574": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "575": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "576": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "577": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "578": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_ESC_008_B",
+   "quantity": 100
+  },
+  "579": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "580": {
+   "id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "581": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "582": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_ESC_GIFT_007",
+   "quantity": 50
+  },
+  "583": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "584": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "585": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "586": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "587": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_ESC_GIFT_007",
+   "quantity": 50
+  },
+  "588": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "589": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "590": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "591": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "592": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_ESC_GIFT_007",
+   "quantity": 100
+  },
+  "593": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "594": {
+   "id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "595": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "596": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "597": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "598": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "599": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "600": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "601": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "602": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "603": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "604": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "605": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "606": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "607": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "608": {
+   "id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "609": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_01",
+   "quantity": 5
+  },
+  "610": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_01",
+   "quantity": 5
+  },
+  "611": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "612": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_02",
+   "quantity": 5
+  },
+  "613": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_LCL_02",
+   "quantity": 5
+  },
+  "614": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "615": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "616": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "617": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "618": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "619": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "620": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "621": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "622": {
+   "id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "623": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "624": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "625": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "626": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "627": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "628": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "629": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "630": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "631": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "632": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "633": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "634": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "635": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "636": {
+   "id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "637": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "638": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "639": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "640": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "641": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "642": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "643": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_LCL_04",
+   "quantity": 2
+  },
+  "644": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_RFM_04",
+   "quantity": 2
+  },
+  "645": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "646": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "647": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 2
+  },
+  "648": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_04",
+   "quantity": 2
+  },
+  "649": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "650": {
+   "id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "651": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_01",
+   "quantity": 5
+  },
+  "652": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_01",
+   "quantity": 5
+  },
+  "653": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "654": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_02",
+   "quantity": 5
+  },
+  "655": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_LCL_02",
+   "quantity": 5
+  },
+  "656": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "657": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "658": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "659": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "660": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "661": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "662": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "663": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "664": {
+   "id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "665": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "666": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "667": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "668": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "669": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "670": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "671": {
+   "id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "672": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "673": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "674": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "675": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "676": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "677": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "678": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "679": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "680": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "681": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "682": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "683": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "684": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "685": {
+   "id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "686": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "687": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_RFM_01",
+   "quantity": 7
+  },
+  "688": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_LCL_01",
+   "quantity": 7
+  },
+  "689": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "690": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_02",
+   "quantity": 7
+  },
+  "691": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_02",
+   "quantity": 7
+  },
+  "692": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "693": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "694": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "695": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "696": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "697": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "698": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "699": {
+   "id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "700": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "701": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "702": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "703": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "704": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "705": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "706": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "707": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 1,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "708": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 2,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "709": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 3,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "710": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 4,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "711": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 5000
+  },
+  "712": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 6,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "713": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 7,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "714": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 8,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "715": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 9,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "716": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 5000
+  },
+  "717": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 11,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "718": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 12,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "719": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 13,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "720": {
+   "id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "day": 14,
+   "item_id": "WPL_SMG_004_441",
+   "quantity": 1
+  },
+  "721": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 1,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "722": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 2,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "723": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 3,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "724": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1500
+  },
+  "725": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "726": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 6,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "727": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 7,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "728": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 8,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "729": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1500
+  },
+  "730": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "731": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 11,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "732": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 12,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 50
+  },
+  "733": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 13,
+   "item_id": "ITM_ESC_012B",
+   "quantity": 100
+  },
+  "734": {
+   "id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 300
+  },
+  "735": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 250
+  },
+  "736": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 2,
+   "item_id": "ITM_SRD_CHR_KTN_005",
+   "quantity": 25
+  },
+  "737": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 3,
+   "item_id": "ITM_SRD_CHR_ASK_008",
+   "quantity": 25
+  },
+  "738": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 4,
+   "item_id": "WPS_SHD_002_401",
+   "quantity": 2
+  },
+  "739": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2500
+  },
+  "740": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 6,
+   "item_id": "ITM_DRK_000",
+   "quantity": 2
+  },
+  "741": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 7,
+   "item_id": "ITM_SRD_CHR_REI_005",
+   "quantity": 25
+  },
+  "742": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 8,
+   "item_id": "ITM_SRD_CHR_KWR_003",
+   "quantity": 25
+  },
+  "743": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 9,
+   "item_id": "WPS_SHD_002_401",
+   "quantity": 2
+  },
+  "744": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2500
+  },
+  "745": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 11,
+   "item_id": "ITM_DRK_000",
+   "quantity": 3
+  },
+  "746": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 12,
+   "item_id": "ITM_SRD_CHR_MAR_005",
+   "quantity": 25
+  },
+  "747": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 13,
+   "item_id": "ITM_SRD_CHR_SNJ_008",
+   "quantity": 25
+  },
+  "748": {
+   "id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 250
+  },
+  "749": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "750": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "751": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "752": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "753": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "754": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "755": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "756": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "757": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "758": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "759": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "760": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "761": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "762": {
+   "id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "763": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "764": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "765": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "766": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "767": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "768": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "769": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "770": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "771": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "772": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "773": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "774": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "775": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "776": {
+   "id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "777": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "778": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "779": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "780": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "781": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "782": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "783": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "784": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "785": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "786": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "787": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "788": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "789": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "790": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "791": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "792": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "793": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "794": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "795": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "796": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "797": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "798": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "799": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "800": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "801": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "802": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "803": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "804": {
+   "id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "805": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "806": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "807": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "808": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "809": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "810": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "811": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "812": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "813": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "814": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "815": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "816": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "817": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "818": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "819": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "820": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "821": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "822": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "823": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "824": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "825": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "826": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "827": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "828": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "829": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "830": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "831": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "832": {
+   "id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "833": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "834": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "835": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "836": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "837": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "838": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "839": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "840": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "841": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "842": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "843": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "844": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "845": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "846": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "847": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "848": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "849": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "850": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 4,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "851": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "852": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "853": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 7,
+   "item_id": "WPS_TWI_003_401",
+   "quantity": 1
+  },
+  "854": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "855": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 3000
+  },
+  "856": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "857": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "858": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "859": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "860": {
+   "id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "861": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "862": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "863": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "864": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "865": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "866": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "867": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "868": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "869": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "870": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "871": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "872": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "873": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "874": {
+   "id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "875": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "876": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "877": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "878": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "879": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "880": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "881": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "882": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "883": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "884": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "885": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "886": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "887": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "888": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "889": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "890": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "891": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "892": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "893": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "894": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "895": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "896": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "897": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "898": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "899": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "900": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "901": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "902": {
+   "id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "903": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "904": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "905": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "906": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "907": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "908": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "909": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "910": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "911": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "912": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "913": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "914": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "915": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "916": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "917": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "918": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "919": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "920": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "921": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "922": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "923": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "924": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "925": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "926": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "927": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 11,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "928": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 12,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "929": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "930": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "931": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "932": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "933": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "934": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "935": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 150
+  },
+  "936": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "937": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "938": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "939": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "940": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 150
+  },
+  "941": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "942": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "943": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 40
+  },
+  "944": {
+   "id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "day": 14,
+   "item_id": "WPS_LAN_002_001",
+   "quantity": 1
+  },
+  "945": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "946": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "947": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "948": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "949": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "950": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "951": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "952": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "953": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "954": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "955": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "956": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "957": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "958": {
+   "id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "959": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "960": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "961": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "962": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "963": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "964": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "965": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "966": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "967": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "968": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "969": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "970": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "971": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "972": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "973": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "974": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "975": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "976": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "977": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "978": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "979": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "980": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "981": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "982": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "983": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 50
+  },
+  "984": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 2000
+  },
+  "985": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "986": {
+   "id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "987": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 1,
+   "item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "988": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 2,
+   "item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "989": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 3,
+   "item_id": "ITM_RFM_03",
+   "quantity": 3
+  },
+  "990": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 4,
+   "item_id": "ITM_LCL_03",
+   "quantity": 3
+  },
+  "991": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 5,
+   "item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "992": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 6,
+   "item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "993": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 7,
+   "item_id": "ITM_RFM_03",
+   "quantity": 4
+  },
+  "994": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 8,
+   "item_id": "ITM_LCL_03",
+   "quantity": 4
+  },
+  "995": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_CIN_001",
+   "quantity": 1000
+  },
+  "996": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 10,
+   "item_id": "ITM_RFM_04",
+   "quantity": 5
+  },
+  "997": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 11,
+   "item_id": "ITM_LCL_04",
+   "quantity": 5
+  },
+  "998": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 12,
+   "item_id": "ITM_RFM_03",
+   "quantity": 5
+  },
+  "999": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 13,
+   "item_id": "ITM_LCL_03",
+   "quantity": 5
+  },
+  "1000": {
+   "id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "1001": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "1002": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "1003": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 20
+  },
+  "1004": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "1005": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "1006": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 30
+  },
+  "1007": {
+   "id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1008": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1009": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1010": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1011": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1012": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1013": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1014": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1015": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1016": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1017": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1018": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1019": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1020": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1021": {
+   "id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1022": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1023": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1024": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1025": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1026": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1027": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1028": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1029": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 8,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1030": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 9,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1031": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 10,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1032": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 11,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1033": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 12,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1034": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 13,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1035": {
+   "id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "day": 14,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1036": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 1,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1037": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 2,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1038": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 3,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1039": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 4,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1040": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 5,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1041": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 6,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  },
+  "1042": {
+   "id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "day": 7,
+   "item_id": "ITM_PIT_GEM_001",
+   "quantity": 200
+  }
+ }
+}

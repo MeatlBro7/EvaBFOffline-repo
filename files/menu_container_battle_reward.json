@@ -1,0 +1,549 @@
+{
+ "rowStruct": "PRJMasterContainerBattleRewardTableRow",
+ "rows": {
+  "ITM_CNT_BAT_TUT_1": {
+   "grade": "Tutorial",
+   "reward_text_id": "UI_TEXT_11_1_CNT_TUT"
+  },
+  "ITM_CNT_BAT_BRZ_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_1_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_1_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_1_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_10_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_10_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_10_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_10_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_10_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_10_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_10_3": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_10_3": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_10_3": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_11_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_11_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_11_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_11_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_11_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_11_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_11_3": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_11_3": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_11_3": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_11_4": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_11_4": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_11_4": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_12_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_12_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_12_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_12_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_12_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_12_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_13_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_13_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_13_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_13_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_13_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_13_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_14_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_14_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_14_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_14_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_14_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_14_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_15_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_15_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_15_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_15_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_15_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_15_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_15_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_15_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_15_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_16_FH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_16_FH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_16_FH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_16_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_16_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_16_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_17_FH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_17_FH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_17_FH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_17_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_17_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_17_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_18_FH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_18_FH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_18_FH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_18_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_18_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_18_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_19_FH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_19_FH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_19_FH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_19_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_19_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_19_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_20_FH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_20_FH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_20_FH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S20"
+  },
+  "ITM_CNT_BAT_BRZ_20_SH_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_20_SH_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_20_SH_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_2_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_2_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_2_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_2_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_2_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_2_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_3_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_3_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_3_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_4_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_4_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_4_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_4_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_4_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_4_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_5_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_5_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_5_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_5_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_5_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_5_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_6_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_6_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_6_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_6_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_6_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_6_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_7_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_7_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_7_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_7_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_7_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_7_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_7_E": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S7h_E"
+  },
+  "ITM_CNT_BAT_SIL_7_E": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S7h_E"
+  },
+  "ITM_CNT_BAT_GLD_7_E": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S7h_E"
+  },
+  "ITM_CNT_BAT_BRZ_7_3": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_7_3": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_7_3": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_8_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_8_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_8_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_8_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_8_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_8_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_9_1": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_9_1": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_9_1": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  },
+  "ITM_CNT_BAT_BRZ_9_2": {
+   "grade": "Bronze",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Bronze_S1"
+  },
+  "ITM_CNT_BAT_SIL_9_2": {
+   "grade": "Silver",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Silver_S1"
+  },
+  "ITM_CNT_BAT_GLD_9_2": {
+   "grade": "Gold",
+   "reward_text_id": "UI_TEXT_11_1_CNT_Gold_S1"
+  }
+ }
+}

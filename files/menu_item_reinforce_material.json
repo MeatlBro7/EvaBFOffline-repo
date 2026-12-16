@@ -1,0 +1,21 @@
+{
+ "rowStruct": "PRJMasterItemReinforceMaterialTableRow",
+ "rows": {
+  "ITM_RFM_01": {
+   "enhancement_time": 1,
+   "exp": 200
+  },
+  "ITM_RFM_02": {
+   "enhancement_time": 1,
+   "exp": 500
+  },
+  "ITM_RFM_03": {
+   "enhancement_time": 1,
+   "exp": 2000
+  },
+  "ITM_RFM_04": {
+   "enhancement_time": 1,
+   "exp": 5000
+  }
+ }
+}

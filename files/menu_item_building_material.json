@@ -1,0 +1,21 @@
+{
+ "rowStruct": "PRJMasterItemBuildingMaterialTableRow",
+ "rows": {
+  "ITM_BLM_001_001": {
+   "id": "None",
+   "available_materials_num_by_gem": 15
+  },
+  "ITM_BLM_001_002": {
+   "id": "None",
+   "available_materials_num_by_gem": 10
+  },
+  "ITM_BLM_002_001": {
+   "id": "None",
+   "available_materials_num_by_gem": 15
+  },
+  "ITM_BLM_002_002": {
+   "id": "None",
+   "available_materials_num_by_gem": 10
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "rowStruct": "PRJMasterToyLEDTableRow",
+ "rows": {
+  "TOYLED_CONNECT": {
+   "LED_id": "None",
+   "R": 32,
+   "G": 192,
+   "B": 32,
+   "type": 1,
+   "fade": 1,
+   "repeat": 4,
+   "time": 2000,
+   "next_id": "TOYLED_FLAT"
+  },
+  "TOYLED_POWERSAVE": {
+   "LED_id": "None",
+   "R": 0,
+   "G": 0,
+   "B": 3,
+   "type": 0,
+   "fade": 0,
+   "repeat": 0,
+   "time": 0,
+   "next_id": "None"
+  },
+  "TOYLED_LOWBATTERY": {
+   "LED_id": "None",
+   "R": 20,
+   "G": 0,
+   "B": 0,
+   "type": 0,
+   "fade": 0,
+   "repeat": 0,
+   "time": 0,
+   "next_id": "None"
+  },
+  "TOYLED_DEFAULT": {
+   "LED_id": "None",
+   "R": 0,
+   "G": 20,
+   "B": 0,
+   "type": 0,
+   "fade": 0,
+   "repeat": 0,
+   "time": 0,
+   "next_id": "None"
+  },
+  "TOYLED_NFC_ON": {
+   "LED_id": "None",
+   "R": 32,
+   "G": 32,
+   "B": 192,
+   "type": 1,
+   "fade": 1,
+   "repeat": 4,
+   "time": 1500,
+   "next_id": "TOYLED_NFC_LOOP"
+  },
+  "TOYLED_NFC_LOOP": {
+   "LED_id": "None",
+   "R": 32,
+   "G": 32,
+   "B": 192,
+   "type": 0,
+   "fade": 0,
+   "repeat": 0,
+   "time": 0,
+   "next_id": "None"
+  },
+  "TOYLED_BATTLE_SUPPORT": {
+   "LED_id": "None",
+   "R": 32,
+   "G": 192,
+   "B": 192,
+   "type": 1,
+   "fade": 0,
+   "repeat": 4,
+   "time": 2000,
+   "next_id": "TOYLED_FLAT"
+  },
+  "TOYLED_BATTLE_PILOT": {
+   "LED_id": "None",
+   "R": 192,
+   "G": 192,
+   "B": 32,
+   "type": 1,
+   "fade": 0,
+   "repeat": 4,
+   "time": 2000,
+   "next_id": "TOYLED_FLAT"
+  },
+  "TOYLED_BATTLE_SPATTACK": {
+   "LED_id": "None",
+   "R": 0,
+   "G": 0,
+   "B": 0,
+   "type": 2,
+   "fade": 0,
+   "repeat": 0,
+   "time": 10000,
+   "next_id": "TOYLED_FLAT"
+  }
+ }
+}

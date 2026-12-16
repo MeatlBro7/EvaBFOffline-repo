@@ -1,0 +1,17 @@
+{
+ "rowStruct": "PRJMasterMenuTipsTableRow",
+ "rows": {
+  "TIPS_000": {
+   "text_id": "TEXT_N_BLD_1_001_001"
+  },
+  "TIPS_001": {
+   "text_id": "TEXT_N_BLD_1_001_002"
+  },
+  "TIPS_002": {
+   "text_id": "TEXT_N_BLD_1_001_003"
+  },
+  "TIPS_003": {
+   "text_id": "TEXT_N_BLD_1_001_004"
+  }
+ }
+}

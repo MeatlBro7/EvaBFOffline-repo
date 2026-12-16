@@ -1,0 +1,167 @@
+{
+ "rowStruct": "PRJMasterMenuDramaEpisodeTableRow",
+ "rows": {
+  "DCH_MEM_F01_001": {
+   "title": "DCH_MEM_F01_001_TEXT"
+  },
+  "DCH_MEM_F01_002": {
+   "title": "DCH_MEM_F01_002_TEXT"
+  },
+  "DCH_MEM_F01_003": {
+   "title": "DCH_MEM_F01_003_TEXT"
+  },
+  "DCH_MEM_F01_004": {
+   "title": "DCH_MEM_F01_004_TEXT"
+  },
+  "DCH_MEM_F01_005": {
+   "title": "DCH_MEM_F01_005_TEXT"
+  },
+  "DCH_MEM_F01_006": {
+   "title": "DCH_MEM_F01_006_TEXT"
+  },
+  "DCH_MEM_F01_007": {
+   "title": "DCH_MEM_F01_007_TEXT"
+  },
+  "DCH_MEM_F01_008": {
+   "title": "DCH_MEM_F01_008_TEXT"
+  },
+  "DCH_MEM_F01_009": {
+   "title": "DCH_MEM_F01_009_TEXT"
+  },
+  "DCH_MEM_F02_001": {
+   "title": "DCH_MEM_F02_001_TEXT"
+  },
+  "DCH_MEM_F02_002": {
+   "title": "DCH_MEM_F02_002_TEXT"
+  },
+  "DCH_MEM_F02_003": {
+   "title": "DCH_MEM_F02_003_TEXT"
+  },
+  "DCH_MEM_F02_004": {
+   "title": "DCH_MEM_F02_004_TEXT"
+  },
+  "DCH_MEM_F02_005": {
+   "title": "DCH_MEM_F02_005_TEXT"
+  },
+  "DCH_MEM_F02_006": {
+   "title": "DCH_MEM_F02_006_TEXT"
+  },
+  "DCH_MEM_F03_001": {
+   "title": "DCH_MEM_F03_001_TEXT"
+  },
+  "DCH_MEM_F03_002": {
+   "title": "DCH_MEM_F03_002_TEXT"
+  },
+  "DCH_MEM_F03_003": {
+   "title": "DCH_MEM_F03_003_TEXT"
+  },
+  "DCH_MEM_F03_004": {
+   "title": "DCH_MEM_F03_004_TEXT"
+  },
+  "DCH_MEM_F03_005": {
+   "title": "DCH_MEM_F03_005_TEXT"
+  },
+  "DCH_MEM_F03_006": {
+   "title": "DCH_MEM_F03_006_TEXT"
+  },
+  "DCH_MEM_F03_007": {
+   "title": "DCH_MEM_F03_007_TEXT"
+  },
+  "DCH_MEM_F03_008": {
+   "title": "DCH_MEM_F03_008_TEXT"
+  },
+  "DCH_MEM_F03_009": {
+   "title": "DCH_MEM_F03_009_TEXT"
+  },
+  "DCH_MEM_F04_001": {
+   "title": "DCH_MEM_F04_001_TEXT"
+  },
+  "DCH_MEM_F04_002": {
+   "title": "DCH_MEM_F04_002_TEXT"
+  },
+  "DCH_MEM_F04_003": {
+   "title": "DCH_MEM_F04_003_TEXT"
+  },
+  "DCH_MEM_F04_004": {
+   "title": "DCH_MEM_F04_004_TEXT"
+  },
+  "DCH_MEM_F04_005": {
+   "title": "DCH_MEM_F04_005_TEXT"
+  },
+  "DCH_MEM_F04_006": {
+   "title": "DCH_MEM_F04_006_TEXT"
+  },
+  "DCH_MEM_F05_001": {
+   "title": "DCH_MEM_F05_001_TEXT"
+  },
+  "DCH_MEM_F05_002": {
+   "title": "DCH_MEM_F05_002_TEXT"
+  },
+  "DCH_MEM_F05_003": {
+   "title": "DCH_MEM_F05_003_TEXT"
+  },
+  "DCH_MEM_F05_004": {
+   "title": "DCH_MEM_F05_004_TEXT"
+  },
+  "DCH_MEM_F05_005": {
+   "title": "DCH_MEM_F05_005_TEXT"
+  },
+  "DCH_MEM_F05_006": {
+   "title": "DCH_MEM_F05_006_TEXT"
+  },
+  "DCH_MEM_F06_001": {
+   "title": "DCH_MEM_F06_001_TEXT"
+  },
+  "DCH_MEM_F06_002": {
+   "title": "DCH_MEM_F06_002_TEXT"
+  },
+  "DCH_MEM_F06_003": {
+   "title": "DCH_MEM_F06_003_TEXT"
+  },
+  "DCH_MEM_F06_004": {
+   "title": "DCH_MEM_F06_004_TEXT"
+  },
+  "DCH_MEM_F06_005": {
+   "title": "DCH_MEM_F06_005_TEXT"
+  },
+  "DCH_MEM_F06_006": {
+   "title": "DCH_MEM_F06_006_TEXT"
+  },
+  "DCH_MEM_EV009": {
+   "title": "DCH_MEM_EV009_TEXT"
+  },
+  "DCH_MEM_EV010": {
+   "title": "DCH_MEM_EV010_TEXT"
+  },
+  "DCH_MEM_EV011": {
+   "title": "DCH_MEM_EV011_TEXT"
+  },
+  "DCH_MEM_EV012": {
+   "title": "DCH_MEM_EV012_TEXT"
+  },
+  "DCH_MEM_KWRBD2021": {
+   "title": "DCH_MEM_KWRBD2021_TEXT"
+  },
+  "DCH_MEM_ASKBD2021": {
+   "title": "DCH_MEM_ASKBD2021_TEXT"
+  },
+  "DCH_MEM_VLT2022": {
+   "title": "DCH_MEM_VLT2022_TEXT"
+  },
+  "DCH_MEM_WHD2022": {
+   "title": "DCH_MEM_WHD2022_TEXT"
+  },
+  "DCH_MEM_RBD2022": {
+   "title": "DCH_MEM_RBD2022_TEXT"
+  },
+  "DCH_MEM_PVE_S13_2ND": {
+   "title": "DCH_MEM_PVE_S13_2ND_TEXT"
+  },
+  "DCH_MEM_SNJBD2022": {
+   "title": "DCH_MEM_SNJBD2022_TEXT"
+  },
+  "DCH_MEM_KWRBD2022": {
+   "title": "DCH_MEM_KWRBD2022_TEXT"
+  }
+ }
+}

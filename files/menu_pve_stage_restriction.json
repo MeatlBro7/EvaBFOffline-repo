@@ -1,0 +1,113 @@
+{
+ "rowStruct": "PRJMasterMenuPveStageRestrictionTableRow",
+ "rows": {
+  "TEST_RESTRICTION_RULE_001": {
+   "restriction_type": 1,
+   "parameter1": "CHR_SNJ_001\\,CHR_SNJ_003",
+   "parameter2": "2",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_002": {
+   "restriction_type": 2,
+   "parameter1": "EVA_000_001\\,EVA_000_003",
+   "parameter2": "2",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_003": {
+   "restriction_type": 3,
+   "parameter1": "CHR_MST_001\\,CHR_MST_003",
+   "parameter2": "2",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_004": {
+   "restriction_type": 4,
+   "parameter1": "WPS_KNF_001_001\\,WPS_KNF_001_061",
+   "parameter2": "None",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_005": {
+   "restriction_type": 5,
+   "parameter1": "30000",
+   "parameter2": "None",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_006": {
+   "restriction_type": 1,
+   "parameter1": "CHR_REI_001",
+   "parameter2": "None",
+   "parameter3": "None"
+  },
+  "TEST_RESTRICTION_RULE_007": {
+   "restriction_type": 2,
+   "parameter1": "EVA_008_004",
+   "parameter2": "2",
+   "parameter3": "None"
+  },
+  "PVE_RUE01_RESTRICTION_RULE_001": {
+   "restriction_type": 1,
+   "parameter1": "CHR_MAR_007",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_RUE01_RESTRICTION_RULE_002": {
+   "restriction_type": 1,
+   "parameter1": "CHR_ASK_009",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_RUE01_RESTRICTION_RULE_003": {
+   "restriction_type": 2,
+   "parameter1": "EVA_001_004",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_RUE01_RESTRICTION_RULE_004": {
+   "restriction_type": 1,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_RUE01_RESTRICTION_RULE_005": {
+   "restriction_type": 3,
+   "parameter1": "CHR_SNJ_010",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_001": {
+   "restriction_type": 1,
+   "parameter1": "CHR_SNJ_012",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_002": {
+   "restriction_type": 1,
+   "parameter1": "CHR_KTN_007",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_003": {
+   "restriction_type": 1,
+   "parameter1": "CHR_KWR_007",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_004": {
+   "restriction_type": 1,
+   "parameter1": "CHR_REI_009",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_005": {
+   "restriction_type": 1,
+   "parameter1": "CHR_MAR_008",
+   "parameter2": "1",
+   "parameter3": "None"
+  },
+  "PVE_PS_RESTRICTION_RULE_006": {
+   "restriction_type": 1,
+   "parameter1": "CHR_ASK_011",
+   "parameter2": "1",
+   "parameter3": "None"
+  }
+ }
+}

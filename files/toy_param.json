@@ -1,0 +1,44 @@
+{
+ "rowStruct": "PRJMasterToyParamTableRow",
+ "rows": {
+  "AllButtonTimer": {
+   "Value": 0.30000001192092896
+  },
+  "MouseFrontInputThreshold": {
+   "Value": 24.0
+  },
+  "MouseBackInputThreshold": {
+   "Value": 24.0
+  },
+  "MouseHorizontalInputThreshold": {
+   "Value": 21.5
+  },
+  "MouseFrontInputHysteresis": {
+   "Value": 3.0
+  },
+  "MouseBackInputHysteresis": {
+   "Value": 3.0
+  },
+  "MouseHorizontalInputHysteresis": {
+   "Value": 3.0
+  },
+  "MouseAngle": {
+   "Value": 45.0
+  },
+  "MouseCalcFrameNum": {
+   "Value": 3.0
+  },
+  "AutoScanTime": {
+   "Value": 5.0
+  },
+  "BatteryCheckTime": {
+   "Value": 60.0
+  },
+  "BatteryLow": {
+   "Value": 3.4000000953674316
+  },
+  "ChargeRigidTime": {
+   "Value": 0.5
+  }
+ }
+}

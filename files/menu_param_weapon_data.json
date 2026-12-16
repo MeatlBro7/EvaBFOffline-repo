@@ -1,0 +1,134 @@
+{
+ "rowStruct": "PRJMasterMenuParamWeaponDataTableRow",
+ "rows": {
+  "WPS_KNF_000_000": {
+   "order": 5
+  },
+  "WPS_LAN_000_000": {
+   "order": 6
+  },
+  "WPS_BYO_000_000": {
+   "order": 7
+  },
+  "WPS_SHD_000_000": {
+   "order": 8
+  },
+  "WPS_KNF_001_001": {
+   "order": 10
+  },
+  "WPS_LAN_001_001": {
+   "order": 11
+  },
+  "WPS_BYO_001_001": {
+   "order": 12
+  },
+  "WPS_SHD_001_001": {
+   "order": 13
+  },
+  "WPS_KNF_002_005": {
+   "order": 15
+  },
+  "WPS_TWI_001_001": {
+   "order": 16
+  },
+  "WPL_HND_000_000": {
+   "order": 22
+  },
+  "WPL_SMG_000_000": {
+   "order": 23
+  },
+  "WPL_ASR_000_000": {
+   "order": 24
+  },
+  "WPL_SNR_000_000": {
+   "order": 25
+  },
+  "WPL_GTL_000_000": {
+   "order": 26
+  },
+  "WPL_BOW_000_000": {
+   "order": 27
+  },
+  "WPL_LCH_000_000": {
+   "order": 28
+  },
+  "WPL_EXP_000_000": {
+   "order": 29
+  },
+  "WPL_HND_001_001": {
+   "order": 32
+  },
+  "WPL_HND_002_001": {
+   "order": 38
+  },
+  "WPL_SMG_001_001": {
+   "order": 45
+  },
+  "WPL_SMG_002_001": {
+   "order": 51
+  },
+  "WPL_SMG_003_001": {
+   "order": 57
+  },
+  "WPL_ASR_001_001": {
+   "order": 64
+  },
+  "WPL_ASR_002_001": {
+   "order": 70
+  },
+  "WPL_SNR_001_001": {
+   "order": 77
+  },
+  "WPL_SNR_002_001": {
+   "order": 83
+  },
+  "WPL_GTL_001_001": {
+   "order": 90
+  },
+  "WPL_GTL_002_001": {
+   "order": 96
+  },
+  "WPL_BOW_001_001": {
+   "order": 103
+  },
+  "WPL_BOW_002_001": {
+   "order": 109
+  },
+  "WPL_LCH_001_001": {
+   "order": 116
+  },
+  "WPL_LCH_002_001": {
+   "order": 122
+  },
+  "WPL_STG_001_010": {
+   "order": 129
+  },
+  "WPL_STG_001_020": {
+   "order": 130
+  },
+  "WPL_STG_001_030": {
+   "order": 131
+  },
+  "WPL_STG_001_040": {
+   "order": 132
+  },
+  "WPL_STG_001_050": {
+   "order": 133
+  },
+  "WPL_STG_002_010": {
+   "order": 134
+  },
+  "WPL_STG_002_020": {
+   "order": 135
+  },
+  "WPL_STG_002_030": {
+   "order": 136
+  },
+  "WPL_STG_002_040": {
+   "order": 137
+  },
+  "WPL_STG_002_050": {
+   "order": 138
+  }
+ }
+}

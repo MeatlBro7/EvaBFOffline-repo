@@ -1,0 +1,1013 @@
+{
+ "rowStruct": "PRJMasterMenuPvEMissionTableRow",
+ "rows": {
+  "PVE_MISSION_ID_1": {
+   "mission_id": "None",
+   "type": 1,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_01"
+  },
+  "PVE_MISSION_ID_2": {
+   "mission_id": "None",
+   "type": 2,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_02"
+  },
+  "PVE_MISSION_ID_3": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "120",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_03"
+  },
+  "PVE_MISSION_ID_4": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "90",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_04"
+  },
+  "PVE_MISSION_ID_5": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "180",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_05"
+  },
+  "PVE_MISSION_TIME_ID_30": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "30",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_30"
+  },
+  "PVE_MISSION_TIME_ID_60": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "60",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_60"
+  },
+  "PVE_MISSION_TIME_ID_90": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "90",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_90"
+  },
+  "PVE_MISSION_TIME_ID_120": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "120",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_120"
+  },
+  "PVE_MISSION_TIME_ID_150": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "150",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_150"
+  },
+  "PVE_MISSION_TIME_ID_180": {
+   "mission_id": "None",
+   "type": 3,
+   "parameter1": "180",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_TIME_ID_180"
+  },
+  "PVE_MISSION_Pilot_ID_1": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_01"
+  },
+  "PVE_MISSION_Pilot_ID_2": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_REI_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_02"
+  },
+  "PVE_MISSION_Pilot_ID_3": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_MAR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_03"
+  },
+  "PVE_MISSION_Pilot_ID_4": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_04"
+  },
+  "PVE_MISSION_Pilot_ID_5": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_KTN_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_05"
+  },
+  "PVE_MISSION_Pilot_ID_6": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_06"
+  },
+  "PVE_MISSION_Pilot_ID_7": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_07"
+  },
+  "PVE_MISSION_Pilot_ID_8": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_KWR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_08"
+  },
+  "PVE_MISSION_Pilot_ID_9": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_MAR_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_09"
+  },
+  "PVE_MISSION_Pilot_ID_10": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_10"
+  },
+  "PVE_MISSION_Pilot_ID_11": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_11"
+  },
+  "PVE_MISSION_Pilot_ID_12": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_12"
+  },
+  "PVE_MISSION_Pilot_ID_13": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_13"
+  },
+  "PVE_MISSION_Pilot_ID_14": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_14"
+  },
+  "PVE_MISSION_Pilot_ID_15": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_MAR_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_15"
+  },
+  "PVE_MISSION_Pilot_ID_16": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_16"
+  },
+  "PVE_MISSION_Pilot_ID_17": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_17"
+  },
+  "PVE_MISSION_Pilot_ID_18": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_18"
+  },
+  "PVE_MISSION_Pilot_ID_19": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_MAR_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Pilot_TEXT_ID_19"
+  },
+  "PVE_MISSION_Eva_ID_1": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_01"
+  },
+  "PVE_MISSION_Eva_ID_2": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_02"
+  },
+  "PVE_MISSION_Eva_ID_3": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_000_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_03"
+  },
+  "PVE_MISSION_Eva_ID_4": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_000_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_04"
+  },
+  "PVE_MISSION_Eva_ID_5": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_05"
+  },
+  "PVE_MISSION_Eva_ID_6": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_008_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_06"
+  },
+  "PVE_MISSION_Eva_ID_7": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_008_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_07"
+  },
+  "PVE_MISSION_Eva_ID_8": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_08"
+  },
+  "PVE_MISSION_Eva_ID_9": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_013_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_09"
+  },
+  "PVE_MISSION_Eva_ID_10": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_006_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_10"
+  },
+  "PVE_MISSION_Eva_ID_11": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_009_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_11"
+  },
+  "PVE_MISSION_Eva_ID_12": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_003_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_12"
+  },
+  "PVE_MISSION_Eva_ID_13": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_000_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_13"
+  },
+  "PVE_MISSION_Eva_ID_14": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_14"
+  },
+  "PVE_MISSION_Eva_ID_15": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_009_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_15"
+  },
+  "PVE_MISSION_Eva_ID_16": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_013_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_16"
+  },
+  "PVE_MISSION_Eva_ID_17": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_17"
+  },
+  "PVE_MISSION_Eva_ID_18": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_18"
+  },
+  "PVE_MISSION_Eva_ID_19": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_19"
+  },
+  "PVE_MISSION_Eva_ID_20": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_008_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_20"
+  },
+  "PVE_MISSION_Eva_ID_21": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_006_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_21"
+  },
+  "PVE_MISSION_Eva_ID_22": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_013_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_22"
+  },
+  "PVE_MISSION_Eva_ID_23": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Eva_TEXT_ID_23"
+  },
+  "PVE_MISSION_Support_ID_1": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_01"
+  },
+  "PVE_MISSION_Support_ID_2": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MAR_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_02"
+  },
+  "PVE_MISSION_Support_ID_3": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KWR_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_03"
+  },
+  "PVE_MISSION_Support_ID_4": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_04"
+  },
+  "PVE_MISSION_Support_ID_5": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KNS_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_05"
+  },
+  "PVE_MISSION_Support_ID_6": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_ASK_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_06"
+  },
+  "PVE_MISSION_Support_ID_7": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_REI_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_07"
+  },
+  "PVE_MISSION_Support_ID_8": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_TOJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_08"
+  },
+  "PVE_MISSION_Support_ID_9": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MST_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_09"
+  },
+  "PVE_MISSION_Support_ID_10": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_FYT_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_10"
+  },
+  "PVE_MISSION_Support_ID_11": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MYA_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_11"
+  },
+  "PVE_MISSION_Support_ID_12": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HKR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_12"
+  },
+  "PVE_MISSION_Support_ID_13": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MAR_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_13"
+  },
+  "PVE_MISSION_Support_ID_14": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KTN_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_14"
+  },
+  "PVE_MISSION_Support_ID_15": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MST_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_15"
+  },
+  "PVE_MISSION_Support_ID_16": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_GND_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_16"
+  },
+  "PVE_MISSION_Support_ID_17": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HTM_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_17"
+  },
+  "PVE_MISSION_Support_ID_18": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_RTK_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_18"
+  },
+  "PVE_MISSION_Support_ID_19": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MYA_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_19"
+  },
+  "PVE_MISSION_Support_ID_20": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MST_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_20"
+  },
+  "PVE_MISSION_Support_ID_21": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SKR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_21"
+  },
+  "PVE_MISSION_Support_ID_22": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KTN_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_22"
+  },
+  "PVE_MISSION_Support_ID_23": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HTM_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_23"
+  },
+  "PVE_MISSION_Support_ID_24": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KWR_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_24"
+  },
+  "PVE_MISSION_Support_ID_25": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_GND_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_25"
+  },
+  "PVE_MISSION_Support_ID_26": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_FYT_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_26"
+  },
+  "PVE_MISSION_Support_ID_27": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_27"
+  },
+  "PVE_MISSION_Support_ID_28": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HTM_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_28"
+  },
+  "PVE_MISSION_Support_ID_29": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KTN_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_29"
+  },
+  "PVE_MISSION_Support_ID_30": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_PPN_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_30"
+  },
+  "PVE_MISSION_Support_ID_31": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_ASK_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_31"
+  },
+  "PVE_MISSION_Support_ID_32": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SMR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_32"
+  },
+  "PVE_MISSION_Support_ID_33": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MDR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_33"
+  },
+  "PVE_MISSION_Support_ID_34": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_RTK_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_34"
+  },
+  "PVE_MISSION_Support_ID_35": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KOJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_35"
+  },
+  "PVE_MISSION_Support_ID_36": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KAJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_36"
+  },
+  "PVE_MISSION_Support_ID_37": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_ASK_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_37"
+  },
+  "PVE_MISSION_Support_ID_38": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HTM_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_38"
+  },
+  "PVE_MISSION_Support_ID_39": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_HTM_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_39"
+  },
+  "PVE_MISSION_Support_ID_40": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_REI_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_40"
+  },
+  "PVE_MISSION_Support_ID_41": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KTN_006",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_41"
+  },
+  "PVE_MISSION_Support_ID_42": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_42"
+  },
+  "PVE_MISSION_Support_ID_43": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_010",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_43"
+  },
+  "PVE_MISSION_Support_ID_44": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_ASK_010",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Support_TEXT_ID_44"
+  },
+  "PVE_MISSION_WPS_ID_1": {
+   "mission_id": "None",
+   "type": 7,
+   "parameter1": "WPS_LAN_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_WPS_TEXT_ID_01"
+  },
+  "PVE_MISSION_Limited_ID_1001": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_001\\,CHR_SNJ_003\\,CHR_SNJ_008\\,CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Limited_ID_1001"
+  },
+  "PVE_MISSION_Limited_ID_1002": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_REI_001\\,CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Limited_ID_1002"
+  },
+  "PVE_MISSION_Limited_ID_2001": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_001\\,EVA_001_002\\,EVA_001_003\\,EVA_001_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Limited_ID_2001"
+  },
+  "PVE_MISSION_Limited_ID_2002": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_000_001\\,EVA_000_003\\,EVA_000_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_Limited_ID_2002"
+  },
+  "PVE_MISSION_ID_6": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_SNJ_001\\,CHR_SHJ_003\\,CHR_SNJ_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_06"
+  },
+  "PVE_MISSION_ID_7": {
+   "mission_id": "None",
+   "type": 4,
+   "parameter1": "CHR_ASK_002\\,CHR_ASK_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_07"
+  },
+  "PVE_MISSION_ID_8": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_000_001\\,EVA_000_003\\,EVA_000_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_08"
+  },
+  "PVE_MISSION_ID_9": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_001_001\\,EVA_001_002\\,EVA_001_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_09"
+  },
+  "PVE_MISSION_ID_10": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_002_001\\,EVA_002_003\\,EVA_002_004\\,EVA_002_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_10"
+  },
+  "PVE_MISSION_ID_11": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_003_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_11"
+  },
+  "PVE_MISSION_ID_12": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_006_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_12"
+  },
+  "PVE_MISSION_ID_13": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_008_001\\,EVA_008_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_13"
+  },
+  "PVE_MISSION_ID_14": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_009_001\\,EVA_009_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_14"
+  },
+  "PVE_MISSION_ID_15": {
+   "mission_id": "None",
+   "type": 5,
+   "parameter1": "EVA_013_001\\,EVA_013_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_15"
+  },
+  "PVE_MISSION_ID_16": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_SNJ_002\\,CHR_SNJ_007\\,CHR_SNJ_006\\,CHR_SNJ_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_16"
+  },
+  "PVE_MISSION_ID_17": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_REI_001\\,CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_17"
+  },
+  "PVE_MISSION_ID_18": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_MAR_001\\,CHR_MAR_005\\,CHR_MAR_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_18"
+  },
+  "PVE_MISSION_ID_19": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KWR_001\\,CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_19"
+  },
+  "PVE_MISSION_ID_20": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_KTN_001.CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_20"
+  },
+  "PVE_MISSION_ID_21": {
+   "mission_id": "None",
+   "type": 6,
+   "parameter1": "CHR_ASK_002\\,CHR_ASK_007\\,CHR_ASK_008\\,CHR_ASK_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_21"
+  },
+  "PVE_MISSION_ID_22": {
+   "mission_id": "None",
+   "type": 7,
+   "parameter1": "WPS_KNF_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_22"
+  },
+  "PVE_MISSION_ID_23": {
+   "mission_id": "None",
+   "type": 8,
+   "parameter1": "Green",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_23"
+  },
+  "PVE_MISSION_ID_24": {
+   "mission_id": "None",
+   "type": 9,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_24"
+  },
+  "PVE_MISSION_ID_25": {
+   "mission_id": "None",
+   "type": 10,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_25"
+  },
+  "PVE_MISSION_ID_26": {
+   "mission_id": "None",
+   "type": 11,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_26"
+  },
+  "PVE_MISSION_ID_27": {
+   "mission_id": "None",
+   "type": 12,
+   "parameter1": "CHR_SNJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_27"
+  },
+  "PVE_MISSION_ID_28": {
+   "mission_id": "None",
+   "type": 13,
+   "parameter1": "EVA_000_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_28"
+  },
+  "PVE_MISSION_ID_29": {
+   "mission_id": "None",
+   "type": 14,
+   "parameter1": "None",
+   "parameter2": "None",
+   "parameter3": "None",
+   "text_id": "PVE_MISSION_TEXT_ID_29"
+  }
+ }
+}

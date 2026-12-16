@@ -1,0 +1,21 @@
+{
+ "rowStruct": "PRJMasterMenuParamDramaPilotTableRow",
+ "rows": {
+  "CHR_SNJ_001": {
+   "pilot_id": "CHR_SNJ_001",
+   "asset_id": "CharaIcon_CHR_SNJ_001"
+  },
+  "CHR_REI_001": {
+   "pilot_id": "CHR_REI_001",
+   "asset_id": "CharaIcon_CHR_REI_001"
+  },
+  "CHR_REI_003": {
+   "pilot_id": "CHR_REI_003",
+   "asset_id": "CharaIcon_CHR_REI_001"
+  },
+  "CHR_MAR_001": {
+   "pilot_id": "CHR_MAR_001",
+   "asset_id": "CharaIcon_CHR_MAR_001"
+  }
+ }
+}

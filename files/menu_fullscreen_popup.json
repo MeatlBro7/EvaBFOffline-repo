@@ -1,0 +1,2035 @@
+{
+ "rowStruct": "PRJMasterMenuFullscreenPopupTableRow",
+ "rows": {
+  "0": {
+   "id": "POPUP_PLS_001",
+   "startDatetime": "2021-07-30 00:00:00",
+   "endDatetime": "2021-08-04 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "1": {
+   "id": "POPUP_CNT_047",
+   "startDatetime": "2021-08-13 00:00:00",
+   "endDatetime": "2021-08-26 14:00:00",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "2": {
+   "id": "POPUP_LGB_090",
+   "startDatetime": "2021-07-30 00:00:00",
+   "endDatetime": "2021-08-12 23:59:59",
+   "priority": 9,
+   "jumpLevel": ""
+  },
+  "3": {
+   "id": "POPUP_IMH_001",
+   "startDatetime": "2021-07-30 00:00:00",
+   "endDatetime": "2021-08-05 23:59:00",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "4": {
+   "id": "POPUP_IMH_002",
+   "startDatetime": "2021-08-06 00:00:00",
+   "endDatetime": "2021-08-12 23:59:00",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "5": {
+   "id": "POPUP_SEN_004",
+   "startDatetime": "2021-08-13 00:00:00",
+   "endDatetime": "2021-08-19 23:59:00",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "6": {
+   "id": "POPUP_SEE_004",
+   "startDatetime": "2021-08-20 00:00:00",
+   "endDatetime": "2021-08-26 23:59:00",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "7": {
+   "id": "POPUP_GSS_005",
+   "startDatetime": "2021-08-20 00:00:00",
+   "endDatetime": "2021-08-23 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "8": {
+   "id": "POPUP_MCS_090",
+   "startDatetime": "2021-07-30 00:00:00",
+   "endDatetime": "2021-08-26 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_EventShop"
+  },
+  "9": {
+   "id": "POPUP_BP_090",
+   "startDatetime": "2021-07-30 00:00:00",
+   "endDatetime": "2021-09-30 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "10": {
+   "id": "POPUP_CNT_048",
+   "startDatetime": "2021-08-26 19:00:00",
+   "endDatetime": "2021-09-30 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "11": {
+   "id": "POPUP_CNT_049",
+   "startDatetime": "2021-08-26 19:00:00",
+   "endDatetime": "2021-09-30 14:00:00",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "12": {
+   "id": "POPUP_CNT_050",
+   "startDatetime": "2021-08-26 19:00:00",
+   "endDatetime": "2021-09-02 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "13": {
+   "id": "POPUP_CNT_051",
+   "startDatetime": "2021-09-03 00:00:00",
+   "endDatetime": "2021-09-16 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "14": {
+   "id": "POPUP_CNT_052",
+   "startDatetime": "2021-09-03 00:00:00",
+   "endDatetime": "2021-09-30 14:00:00",
+   "priority": 5,
+   "jumpLevel": "MAP_Shop"
+  },
+  "15": {
+   "id": "POPUP_LGB_095",
+   "startDatetime": "2021-09-03 00:00:00",
+   "endDatetime": "2021-09-16 23:59:59",
+   "priority": 11,
+   "jumpLevel": ""
+  },
+  "16": {
+   "id": "POPUP_WLN_006",
+   "startDatetime": "2021-08-27 00:00:00",
+   "endDatetime": "2021-09-02 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "17": {
+   "id": "POPUP_WLH_006",
+   "startDatetime": "2021-09-03 00:00:00",
+   "endDatetime": "2021-09-09 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "18": {
+   "id": "POPUP_KBE_001",
+   "startDatetime": "2021-09-03 00:00:00",
+   "endDatetime": "2021-09-09 14:00:00",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "19": {
+   "id": "POPUP_KBE_002",
+   "startDatetime": "2021-09-09 16:30:00",
+   "endDatetime": "2021-09-16 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "20": {
+   "id": "POPUP_SEN_005",
+   "startDatetime": "2021-09-17 00:00:00",
+   "endDatetime": "2021-09-23 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "21": {
+   "id": "POPUP_SEE_005",
+   "startDatetime": "2021-09-24 00:00:00",
+   "endDatetime": "2021-09-29 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "22": {
+   "id": "POPUP_GSS_006",
+   "startDatetime": "2021-09-24 00:00:00",
+   "endDatetime": "2021-09-27 23:59:59",
+   "priority": 9,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "23": {
+   "id": "POPUP_MCS_095",
+   "startDatetime": "2021-08-26 19:00:00",
+   "endDatetime": "2021-09-30 14:00:00",
+   "priority": 10,
+   "jumpLevel": "MAP_EventShop"
+  },
+  "24": {
+   "id": "POPUP_CNT_053",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-10-14 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "25": {
+   "id": "POPUP_CNT_054",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-10-21 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "26": {
+   "id": "POPUP_DOW3_100",
+   "startDatetime": "2021-10-01 00:00:00",
+   "endDatetime": "2021-10-07 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "27": {
+   "id": "POPUP_MCS_100",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-10-28 14:00:00",
+   "priority": 6,
+   "jumpLevel": "MAP_EventShop"
+  },
+  "28": {
+   "id": "POPUP_BP_100",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-11-25 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "29": {
+   "id": "POPUP_LGB_096",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-10-14 23:59:59",
+   "priority": 7,
+   "jumpLevel": ""
+  },
+  "30": {
+   "id": "POPUP_MR6_001",
+   "startDatetime": "2021-10-01 00:00:00",
+   "endDatetime": "2021-10-07 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "31": {
+   "id": "POPUP_BKA_001",
+   "startDatetime": "2021-10-08 00:00:00",
+   "endDatetime": "2021-10-14 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "32": {
+   "id": "POPUP_BKB_001",
+   "startDatetime": "2021-10-15 00:00:00",
+   "endDatetime": "2021-10-21 23:59:00",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "33": {
+   "id": "POPUP_SEN_006",
+   "startDatetime": "2021-10-15 00:00:00",
+   "endDatetime": "2021-10-21 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "34": {
+   "id": "POPUP_SEE_006",
+   "startDatetime": "2021-10-22 00:00:00",
+   "endDatetime": "2021-10-28 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "35": {
+   "id": "POPUP_SCD_100",
+   "startDatetime": "2021-09-30 15:00:00",
+   "endDatetime": "2021-10-07 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "36": {
+   "id": "POPUP_CNT_055",
+   "startDatetime": "2021-10-14 15:00:00",
+   "endDatetime": "2021-10-28 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "37": {
+   "id": "POPUP_CNT_056",
+   "startDatetime": "2021-10-21 15:00:00",
+   "endDatetime": "2021-10-28 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "38": {
+   "id": "POPUP_LGB_097",
+   "startDatetime": "2021-10-14 15:00:00",
+   "endDatetime": "2021-10-28 23:59:00",
+   "priority": 9,
+   "jumpLevel": ""
+  },
+  "39": {
+   "id": "POPUP_EPE_001",
+   "startDatetime": "2021-10-22 00:00:00",
+   "endDatetime": "2021-11-04 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "40": {
+   "id": "POPUP_CNT_058",
+   "startDatetime": "2021-10-28 15:00:00",
+   "endDatetime": "2021-11-11 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "41": {
+   "id": "POPUP_CNT_057",
+   "startDatetime": "2021-10-28 15:00:00",
+   "endDatetime": "2021-11-11 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "42": {
+   "id": "POPUP_LGB_098",
+   "startDatetime": "2021-11-18 15:00:00",
+   "endDatetime": "2021-11-24 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "43": {
+   "id": "POPUP_LGB_099",
+   "startDatetime": "2021-10-28 15:00:00",
+   "endDatetime": "2021-11-11 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "44": {
+   "id": "POPUP_WLN_007",
+   "startDatetime": "2021-10-29 00:00:00",
+   "endDatetime": "2021-11-04 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "45": {
+   "id": "POPUP_WLH_007",
+   "startDatetime": "2021-11-05 00:00:00",
+   "endDatetime": "2021-11-11 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "46": {
+   "id": "POPUP_SEN_007",
+   "startDatetime": "2021-11-12 00:00:00",
+   "endDatetime": "2021-11-18 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "47": {
+   "id": "POPUP_SEE_007",
+   "startDatetime": "2021-11-19 00:00:00",
+   "endDatetime": "2021-11-24 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "48": {
+   "id": "POPUP_CNT_059",
+   "startDatetime": "2021-11-11 15:00:00",
+   "endDatetime": "2021-11-25 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "49": {
+   "id": "POPUP_CNT_060",
+   "startDatetime": "2021-11-11 15:00:00",
+   "endDatetime": "2021-11-25 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "50": {
+   "id": "POPUP_CNT_061",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2021-12-02 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "51": {
+   "id": "POPUP_CNT_062",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2021-12-09 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "52": {
+   "id": "POPUP_CNT_063",
+   "startDatetime": "2021-12-02 15:00:00",
+   "endDatetime": "2021-12-16 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "53": {
+   "id": "POPUP_CNT_064",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2021-12-09 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "54": {
+   "id": "POPUP_LGB_100",
+   "startDatetime": "2021-11-26 00:00:00",
+   "endDatetime": "2021-12-09 23:59:59",
+   "priority": 7,
+   "jumpLevel": ""
+  },
+  "55": {
+   "id": "POPUP_LGB_101",
+   "startDatetime": "2021-12-03 00:00:00",
+   "endDatetime": "2021-12-16 23:59:59",
+   "priority": 8,
+   "jumpLevel": ""
+  },
+  "56": {
+   "id": "POPUP_KIBO_001",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2021-12-02 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "57": {
+   "id": "POPUP_SNKEVA_001",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2021-12-09 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "58": {
+   "id": "POPUP_ASKB_001",
+   "startDatetime": "2021-12-03 00:00:00",
+   "endDatetime": "2021-12-09 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "59": {
+   "id": "POPUP_ASKB_002",
+   "startDatetime": "2021-12-10 00:00:00",
+   "endDatetime": "2021-12-16 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "60": {
+   "id": "POPUP_BP_110",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2022-01-27 14:00:00",
+   "priority": 10,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "61": {
+   "id": "POPUP_PVAE_001",
+   "startDatetime": "2021-11-25 15:00:00",
+   "endDatetime": "2022-01-27 14:00:00",
+   "priority": 9,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "62": {
+   "id": "POPUP_CNT_067",
+   "startDatetime": "2021-12-09 15:00:00",
+   "endDatetime": "2021-12-23 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "63": {
+   "id": "POPUP_CNT_068",
+   "startDatetime": "2021-12-09 15:00:00",
+   "endDatetime": "2021-12-16 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "64": {
+   "id": "POPUP_CNT_069",
+   "startDatetime": "2021-12-16 15:00:00",
+   "endDatetime": "2021-12-23 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "65": {
+   "id": "POPUP_LGB_102",
+   "startDatetime": "2021-12-17 00:00:00",
+   "endDatetime": "2021-12-26 23:59:00",
+   "priority": 8,
+   "jumpLevel": ""
+  },
+  "66": {
+   "id": "POPUP_SEN_ERR",
+   "startDatetime": "2021-12-17 00:00:00",
+   "endDatetime": "2021-12-23 23:59:00",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "67": {
+   "id": "POPUP_SEE_ERR",
+   "startDatetime": "2021-12-24 00:00:00",
+   "endDatetime": "2021-12-31 23:59:00",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "68": {
+   "id": "POPUP_CNT_070",
+   "startDatetime": "2021-12-23 15:00:00",
+   "endDatetime": "2022-01-06 14:00:00",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "69": {
+   "id": "POPUP_CNT_071",
+   "startDatetime": "2021-12-30 00:00:00",
+   "endDatetime": "2022-01-06 14:00:00",
+   "priority": 5,
+   "jumpLevel": "MAP_Shop"
+  },
+  "70": {
+   "id": "POPUP_CNT_072",
+   "startDatetime": "2022-01-06 15:00:00",
+   "endDatetime": "2022-01-13 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "71": {
+   "id": "POPUP_CNT_073",
+   "startDatetime": "2022-01-06 15:00:00",
+   "endDatetime": "2022-01-27 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "72": {
+   "id": "POPUP_CNT_074",
+   "startDatetime": "2022-01-13 15:00:00",
+   "endDatetime": "2022-01-20 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "73": {
+   "id": "POPUP_CNT_075",
+   "startDatetime": "2022-01-20 15:00:00",
+   "endDatetime": "2022-01-27 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "74": {
+   "id": "POPUP_FST_001",
+   "startDatetime": "2022-01-01 00:00:00",
+   "endDatetime": "2022-01-03 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "75": {
+   "id": "POPUP_CNT_076",
+   "startDatetime": "2022-01-01 00:00:00",
+   "endDatetime": "2022-01-05 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "76": {
+   "id": "POPUP_CNT_077",
+   "startDatetime": "2021-12-23 15:00:00",
+   "endDatetime": "2021-12-29 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "77": {
+   "id": "POPUP_CNT_078",
+   "startDatetime": "2021-12-30 00:00:00",
+   "endDatetime": "2022-01-06 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "78": {
+   "id": "POPUP_CNT_079",
+   "startDatetime": "2022-01-06 15:00:00",
+   "endDatetime": "2022-01-13 14:00:00",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "79": {
+   "id": "POPUP_CNT_080",
+   "startDatetime": "2022-01-13 15:00:00",
+   "endDatetime": "2022-01-20 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "80": {
+   "id": "POPUP_CNT_081",
+   "startDatetime": "2022-01-20 15:00:00",
+   "endDatetime": "2022-01-27 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "81": {
+   "id": "POPUP_LGB_103",
+   "startDatetime": "2021-12-24 00:00:00",
+   "endDatetime": "2022-01-06 23:59:59",
+   "priority": 8,
+   "jumpLevel": ""
+  },
+  "82": {
+   "id": "POPUP_LGB_104",
+   "startDatetime": "2022-01-14 00:00:00",
+   "endDatetime": "2022-01-26 23:59:59",
+   "priority": 9,
+   "jumpLevel": ""
+  },
+  "83": {
+   "id": "POPUP_SNKP_001",
+   "startDatetime": "2021-12-23 15:00:00",
+   "endDatetime": "2022-01-06 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "84": {
+   "id": "POPUP_WLH_RBT",
+   "startDatetime": "2022-01-01 00:00:00",
+   "endDatetime": "2022-01-13 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "85": {
+   "id": "POPUP_100SEN",
+   "startDatetime": "2022-01-14 00:00:00",
+   "endDatetime": "2022-01-26 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "86": {
+   "id": "POPUP_GSS_007",
+   "startDatetime": "2022-01-21 00:00:00",
+   "endDatetime": "2022-01-24 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "87": {
+   "id": "POPUP_CNT_082",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-02-10 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "88": {
+   "id": "POPUP_CNT_083",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-02-10 14:00:00",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "89": {
+   "id": "POPUP_CNT_084",
+   "startDatetime": "2022-02-10 15:00:00",
+   "endDatetime": "2022-02-17 14:00:00",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "90": {
+   "id": "POPUP_CNT_085",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-02-03 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "91": {
+   "id": "POPUP_CNT_086",
+   "startDatetime": "2022-02-03 15:00:00",
+   "endDatetime": "2022-02-17 14:00:00",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "92": {
+   "id": "POPUP_LGB_105",
+   "startDatetime": "2022-02-04 00:00:00",
+   "endDatetime": "2022-02-17 23:59:59",
+   "priority": 6,
+   "jumpLevel": ""
+  },
+  "93": {
+   "id": "POPUP_LGB_106",
+   "startDatetime": "2022-01-28 00:00:00",
+   "endDatetime": "2022-02-10 23:59:59",
+   "priority": 6,
+   "jumpLevel": ""
+  },
+  "94": {
+   "id": "POPUP_VAL_001",
+   "startDatetime": "2022-02-04 00:00:00",
+   "endDatetime": "2022-02-10 14:00:00",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "95": {
+   "id": "POPUP_VAL_002",
+   "startDatetime": "2022-02-10 15:00:00",
+   "endDatetime": "2022-02-16 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "96": {
+   "id": "POPUP_1S_001",
+   "startDatetime": "2022-01-28 00:00:00",
+   "endDatetime": "2022-02-03 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "97": {
+   "id": "POPUP_GSS_008",
+   "startDatetime": "2022-02-18 00:00:00",
+   "endDatetime": "2022-02-21 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "98": {
+   "id": "POPUP_BP_120",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-02-24 14:00:00",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "99": {
+   "id": "POPUP_PVAE_120",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-03-24 14:00:00",
+   "priority": 9,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "100": {
+   "id": "POPUP_LGB_107",
+   "startDatetime": "2022-02-18 00:00:00",
+   "endDatetime": "2022-03-03 23:59:59",
+   "priority": 7,
+   "jumpLevel": ""
+  },
+  "101": {
+   "id": "POPUP_GSN_001",
+   "startDatetime": "2022-02-11 00:00:00",
+   "endDatetime": "2022-02-17 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "102": {
+   "id": "POPUP_GSN_002",
+   "startDatetime": "2022-02-18 00:00:00",
+   "endDatetime": "2022-02-23 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "103": {
+   "id": "POPUP_CNT_087",
+   "startDatetime": "2022-02-17 15:00:00",
+   "endDatetime": "2022-02-24 14:00:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "104": {
+   "id": "POPUP_SCD_120",
+   "startDatetime": "2022-01-27 15:00:00",
+   "endDatetime": "2022-02-02 23:59:00",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "105": {
+   "id": "POPUP_CNT_088",
+   "startDatetime": "2022-02-24 15:00:00",
+   "endDatetime": "2022-02-26 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "106": {
+   "id": "POPUP_CNT_089",
+   "startDatetime": "2022-03-10 15:00:00",
+   "endDatetime": "2022-03-12 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "107": {
+   "id": "POPUP_CNT_090",
+   "startDatetime": "2022-03-17 15:00:00",
+   "endDatetime": "2022-03-19 23:59:00",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "108": {
+   "id": "POPUP_CNT_091",
+   "startDatetime": "2022-02-24 15:00:00",
+   "endDatetime": "2022-02-26 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "109": {
+   "id": "POPUP_CNT_092",
+   "startDatetime": "2022-03-03 15:00:00",
+   "endDatetime": "2022-03-05 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "110": {
+   "id": "POPUP_SNKS_001",
+   "startDatetime": "2022-02-24 15:00:00",
+   "endDatetime": "2022-02-26 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "111": {
+   "id": "POPUP_WLH_RBT2",
+   "startDatetime": "2022-02-25 00:00:00",
+   "endDatetime": "2022-02-27 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "112": {
+   "id": "POUP_WHI_2022",
+   "startDatetime": "2022-03-11 00:00:00",
+   "endDatetime": "2022-03-13 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "113": {
+   "id": "POPUP_MA_125",
+   "startDatetime": "2022-03-11 00:00:00",
+   "endDatetime": "2022-03-13 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "114": {
+   "id": "POPUP_MA_125B",
+   "startDatetime": "2022-03-18 00:00:00",
+   "endDatetime": "2022-03-20 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "115": {
+   "id": "POPUP_GSS_009",
+   "startDatetime": "2022-03-18 00:00:00",
+   "endDatetime": "2022-03-20 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "116": {
+   "id": "POPUP_BP_125",
+   "startDatetime": "2022-02-24 15:00:00",
+   "endDatetime": "2022-02-26 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "117": {
+   "id": "POPUP_SCD_125",
+   "startDatetime": "2022-02-24 15:00:00",
+   "endDatetime": "2022-03-02 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "118": {
+   "id": "POPUP_CNT_1301",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "119": {
+   "id": "POPUP_CNT_1302",
+   "startDatetime": "2022-03-31 15:00:00",
+   "endDatetime": "2022-04-03 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "120": {
+   "id": "POPUP_CNT_1303",
+   "startDatetime": "2022-04-07 15:00:00",
+   "endDatetime": "2022-04-10 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "121": {
+   "id": "POPUP_CNT_1304",
+   "startDatetime": "2022-04-14 15:00:00",
+   "endDatetime": "2022-04-17 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "122": {
+   "id": "POPUP_CNT_1305",
+   "startDatetime": "2022-04-21 15:00:00",
+   "endDatetime": "2022-04-24 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "123": {
+   "id": "POPUP_CNT_1306",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "124": {
+   "id": "POPUP_CNT_1307",
+   "startDatetime": "2022-03-31 15:00:00",
+   "endDatetime": "2022-04-03 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "125": {
+   "id": "POPUP_CNT_1308",
+   "startDatetime": "2022-04-07 15:00:00",
+   "endDatetime": "2022-04-10 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "126": {
+   "id": "POPUP_SET_1301",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "127": {
+   "id": "POPUP_SET_1302",
+   "startDatetime": "2022-03-31 15:00:00",
+   "endDatetime": "2022-04-03 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "128": {
+   "id": "POPUP_EVT_1301",
+   "startDatetime": "2022-03-25 00:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "129": {
+   "id": "POPUP_EVT_1302",
+   "startDatetime": "2022-04-01 00:00:00",
+   "endDatetime": "2022-04-03 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "130": {
+   "id": "POPUP_EVT_1303",
+   "startDatetime": "2022-04-01 00:00:00",
+   "endDatetime": "2022-04-03 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "131": {
+   "id": "POPUP_EVT_1304",
+   "startDatetime": "2022-04-15 00:00:00",
+   "endDatetime": "2022-04-17 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "132": {
+   "id": "POPUP_EVT_1305",
+   "startDatetime": "2022-04-21 15:00:00",
+   "endDatetime": "2022-04-24 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "133": {
+   "id": "POPUP_EVT_1306",
+   "startDatetime": "2022-04-22 00:00:00",
+   "endDatetime": "2022-04-24 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "134": {
+   "id": "POPUP_EVT_1307",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "135": {
+   "id": "POPUP_EVT_1308",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "136": {
+   "id": "POPUP_BP_130",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "137": {
+   "id": "POPUP_ANG_130",
+   "startDatetime": "2022-03-24 15:00:00",
+   "endDatetime": "2022-03-27 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "138": {
+   "id": "POPUP_SCD_130",
+   "startDatetime": "2022-03-31 15:00:00",
+   "endDatetime": "2022-04-07 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "139": {
+   "id": "POPUP_CNT_1309",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "140": {
+   "id": "POPUP_CNT_1310",
+   "startDatetime": "2022-05-12 15:00:00",
+   "endDatetime": "2022-05-15 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "141": {
+   "id": "POPUP_CNT_1311",
+   "startDatetime": "2022-05-19 15:00:00",
+   "endDatetime": "2022-05-22 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "142": {
+   "id": "POPUP_CNT_1312",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "143": {
+   "id": "POPUP_CNT_1313",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "144": {
+   "id": "POPUP_CNT_1314",
+   "startDatetime": "2022-05-12 15:00:00",
+   "endDatetime": "2022-05-15 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "145": {
+   "id": "POPUP_SET_1303",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "146": {
+   "id": "POPUP_EVT_1309",
+   "startDatetime": "2022-04-29 00:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "147": {
+   "id": "POPUP_EVT_1310",
+   "startDatetime": "2022-05-06 00:00:00",
+   "endDatetime": "2022-05-08 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "148": {
+   "id": "POPUP_EVT_1311",
+   "startDatetime": "2022-05-13 00:00:00",
+   "endDatetime": "2022-05-15 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "149": {
+   "id": "POPUP_EVT_1312",
+   "startDatetime": "2022-05-12 15:00:00",
+   "endDatetime": "2022-05-15 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "150": {
+   "id": "POPUP_EVT_1313",
+   "startDatetime": "2022-05-20 00:00:00",
+   "endDatetime": "2022-05-22 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "151": {
+   "id": "POPUP_BP_135",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-01 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "152": {
+   "id": "POPUP_SCD_135",
+   "startDatetime": "2022-04-28 15:00:00",
+   "endDatetime": "2022-05-05 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "153": {
+   "id": "POPUP_CNT_1401",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "154": {
+   "id": "POPUP_CNT_1402",
+   "startDatetime": "2022-06-09 15:00:00",
+   "endDatetime": "2022-06-12 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "155": {
+   "id": "POPUP_CNT_1403",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "156": {
+   "id": "POPUP_CNT_1404",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "157": {
+   "id": "POPUP_CNT_1405",
+   "startDatetime": "2022-06-09 15:00:00",
+   "endDatetime": "2022-06-12 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "158": {
+   "id": "POPUP_CNT_1406",
+   "startDatetime": "2022-06-02 15:00:00",
+   "endDatetime": "2022-06-05 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "159": {
+   "id": "POPUP_CNT_1407",
+   "startDatetime": "2022-06-09 15:00:00",
+   "endDatetime": "2022-06-12 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "160": {
+   "id": "POPUP_BP_140",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "161": {
+   "id": "POPUP_EVT_1401",
+   "startDatetime": "2022-05-27 00:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "162": {
+   "id": "POPUP_EVT_1401B",
+   "startDatetime": "2022-06-03 00:00:00",
+   "endDatetime": "2022-06-05 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "163": {
+   "id": "POPUP_EVT_1402",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "164": {
+   "id": "POPUP_EVT_1403",
+   "startDatetime": "2022-06-10 00:00:00",
+   "endDatetime": "2022-06-12 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "165": {
+   "id": "POPUP_EVT_1404",
+   "startDatetime": "2022-06-17 00:00:00",
+   "endDatetime": "2022-06-19 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "166": {
+   "id": "POPUP_ANG_140",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-05-29 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "167": {
+   "id": "POPUP_SCD_140",
+   "startDatetime": "2022-05-26 15:00:00",
+   "endDatetime": "2022-06-02 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "168": {
+   "id": "POPUP_CNT_1408",
+   "startDatetime": "2022-06-23 15:00:00",
+   "endDatetime": "2022-06-26 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "169": {
+   "id": "POPUP_CNT_1409",
+   "startDatetime": "2022-06-30 15:00:00",
+   "endDatetime": "2022-07-03 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "170": {
+   "id": "POPUP_CNT_1410",
+   "startDatetime": "2022-07-07 15:00:00",
+   "endDatetime": "2022-07-10 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "171": {
+   "id": "POPUP_CNT_1411",
+   "startDatetime": "2022-07-14 15:00:00",
+   "endDatetime": "2022-07-17 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "172": {
+   "id": "POPUP_CNT_1412",
+   "startDatetime": "2022-06-23 15:00:00",
+   "endDatetime": "2022-06-26 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "173": {
+   "id": "POPUP_CNT_1413",
+   "startDatetime": "2022-06-30 15:00:00",
+   "endDatetime": "2022-07-03 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "174": {
+   "id": "POPUP_CNT_1414",
+   "startDatetime": "2022-07-14 15:00:00",
+   "endDatetime": "2022-07-17 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "175": {
+   "id": "POPUP_BP_145",
+   "startDatetime": "2022-06-23 15:00:00",
+   "endDatetime": "2022-06-26 23:59:00",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "176": {
+   "id": "POPUP_EVT_1405",
+   "startDatetime": "2022-06-23 15:00:00",
+   "endDatetime": "2022-06-26 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "177": {
+   "id": "POPUP_EVT_1405B",
+   "startDatetime": "2022-06-30 15:00:00",
+   "endDatetime": "2022-07-03 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "178": {
+   "id": "POPUP_EVT_1406",
+   "startDatetime": "2022-06-30 15:00:00",
+   "endDatetime": "2022-07-03 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "179": {
+   "id": "POPUP_EVT_1407",
+   "startDatetime": "2022-07-08 00:00:00",
+   "endDatetime": "2022-07-10 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "180": {
+   "id": "POPUP_EVT_1408",
+   "startDatetime": "2022-07-14 00:00:00",
+   "endDatetime": "2022-07-16 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "181": {
+   "id": "POPUP_EVT_1408B",
+   "startDatetime": "2022-07-21 00:00:00",
+   "endDatetime": "2022-07-24 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "182": {
+   "id": "POPUP_EVT_1409",
+   "startDatetime": "2022-07-22 00:00:00",
+   "endDatetime": "2022-07-24 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "183": {
+   "id": "POPUP_SCD_145",
+   "startDatetime": "2022-06-23 15:00:00",
+   "endDatetime": "2022-06-30 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "184": {
+   "id": "POPUP_CNT_1501",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "185": {
+   "id": "POPUP_CNT_1502",
+   "startDatetime": "2022-08-04 00:00:00",
+   "endDatetime": "2022-08-06 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "186": {
+   "id": "POPUP_CNT_1503",
+   "startDatetime": "2022-08-18 15:00:00",
+   "endDatetime": "2022-08-21 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "187": {
+   "id": "POPUP_CNT_1504",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "188": {
+   "id": "POPUP_CNT_1505",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "189": {
+   "id": "POPUP_CNT_1506",
+   "startDatetime": "2022-08-11 00:00:00",
+   "endDatetime": "2022-08-13 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "190": {
+   "id": "POPUP_SET_1501",
+   "startDatetime": "2022-08-11 00:00:00",
+   "endDatetime": "2022-08-13 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "191": {
+   "id": "POPUP_EVT_1501",
+   "startDatetime": "2022-07-29 00:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "192": {
+   "id": "POPUP_EVT_1502",
+   "startDatetime": "2022-08-12 00:00:00",
+   "endDatetime": "2022-08-14 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "193": {
+   "id": "POPUP_EVT_1503",
+   "startDatetime": "2022-08-04 00:00:00",
+   "endDatetime": "2022-08-06 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "194": {
+   "id": "POPUP_EVT_1504",
+   "startDatetime": "2022-08-19 00:00:00",
+   "endDatetime": "2022-08-21 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "195": {
+   "id": "POPUP_EVT_1505",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "196": {
+   "id": "POPUP_BP_150",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "197": {
+   "id": "POPUP_ANG_150",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-07-31 23:59:59",
+   "priority": 9,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "198": {
+   "id": "POPUP_SCD_150",
+   "startDatetime": "2022-07-28 15:00:00",
+   "endDatetime": "2022-08-04 23:59:59",
+   "priority": 10,
+   "jumpLevel": ""
+  },
+  "199": {
+   "id": "POPUP_CNT_1507",
+   "startDatetime": "2022-08-25 15:00:00",
+   "endDatetime": "2022-08-28 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "200": {
+   "id": "POPUP_CNT_1508",
+   "startDatetime": "2022-09-01 00:00:00",
+   "endDatetime": "2022-09-03 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "201": {
+   "id": "POPUP_CNT_1509",
+   "startDatetime": "2022-09-15 00:00:00",
+   "endDatetime": "2022-09-17 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "202": {
+   "id": "POPUP_CNT_1510",
+   "startDatetime": "2022-08-25 15:00:00",
+   "endDatetime": "2022-08-28 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "203": {
+   "id": "POPUP_CNT_1511",
+   "startDatetime": "2022-09-01 00:00:00",
+   "endDatetime": "2022-09-03 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "204": {
+   "id": "POPUP_CNT_1512",
+   "startDatetime": "2022-09-15 00:00:00",
+   "endDatetime": "2022-09-17 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "205": {
+   "id": "POPUP_EVT_1506",
+   "startDatetime": "2022-08-26 00:00:00",
+   "endDatetime": "2022-08-28 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "206": {
+   "id": "POPUP_EVT_1507",
+   "startDatetime": "2022-09-01 00:00:00",
+   "endDatetime": "2022-09-03 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "207": {
+   "id": "POPUP_EVT_1508",
+   "startDatetime": "2022-09-16 00:00:00",
+   "endDatetime": "2022-09-18 23:59:00",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "208": {
+   "id": "POPUP_EVT_1508B",
+   "startDatetime": "2022-09-23 00:00:00",
+   "endDatetime": "2022-09-25 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "209": {
+   "id": "POPUP_EVT_1509",
+   "startDatetime": "2022-09-23 00:00:00",
+   "endDatetime": "2022-09-25 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "210": {
+   "id": "POPUP_BP_155",
+   "startDatetime": "2022-08-25 15:00:00",
+   "endDatetime": "2022-08-28 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "211": {
+   "id": "POPUP_SCD_155",
+   "startDatetime": "2022-08-25 15:00:00",
+   "endDatetime": "2022-09-01 23:59:59",
+   "priority": 7,
+   "jumpLevel": ""
+  },
+  "212": {
+   "id": "POPUP_CNT_1601",
+   "startDatetime": "2022-09-29 15:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "213": {
+   "id": "POPUP_CNT_1602",
+   "startDatetime": "2022-10-13 00:00:00",
+   "endDatetime": "2022-10-15 23:05:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "214": {
+   "id": "POPUP_CNT_1603",
+   "startDatetime": "2022-09-29 15:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "215": {
+   "id": "POPUP_CNT_1604",
+   "startDatetime": "2022-10-13 00:00:00",
+   "endDatetime": "2022-10-15 23:05:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "216": {
+   "id": "POPUP_EVT_1601",
+   "startDatetime": "2022-09-30 00:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "217": {
+   "id": "POPUP_EVT_1601B",
+   "startDatetime": "2022-10-14 00:00:00",
+   "endDatetime": "2022-10-16 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "218": {
+   "id": "POPUP_EVT_1602",
+   "startDatetime": "2022-09-29 15:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "219": {
+   "id": "POPUP_BP_160",
+   "startDatetime": "2022-09-29 15:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "220": {
+   "id": "POPUP_ANG_160",
+   "startDatetime": "2022-09-29 15:00:00",
+   "endDatetime": "2022-10-02 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "221": {
+   "id": "POPUP_CNT_1605",
+   "startDatetime": "2022-10-27 15:00:00",
+   "endDatetime": "2022-10-30 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "222": {
+   "id": "POPUP_CNT_1606",
+   "startDatetime": "2022-11-10 00:00:00",
+   "endDatetime": "2022-11-12 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "223": {
+   "id": "POPUP_CNT_1607",
+   "startDatetime": "2022-10-27 15:00:00",
+   "endDatetime": "2022-10-30 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "224": {
+   "id": "POPUP_CNT_1608",
+   "startDatetime": "2022-11-10 00:00:00",
+   "endDatetime": "2022-11-12 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "225": {
+   "id": "POPUP_EVT_1603",
+   "startDatetime": "2022-10-28 00:00:00",
+   "endDatetime": "2022-10-30 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "226": {
+   "id": "POPUP_EVT_1604",
+   "startDatetime": "2022-11-10 00:00:00",
+   "endDatetime": "2022-11-12 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "227": {
+   "id": "POPUP_EVT_1604B",
+   "startDatetime": "2022-11-18 00:00:00",
+   "endDatetime": "2022-11-20 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "228": {
+   "id": "POPUP_BP_165",
+   "startDatetime": "2022-10-27 15:00:00",
+   "endDatetime": "2022-10-30 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "229": {
+   "id": "POPUP_CNT_1701",
+   "startDatetime": "2022-11-24 15:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "230": {
+   "id": "POPUP_CNT_1702",
+   "startDatetime": "2022-12-01 00:00:00",
+   "endDatetime": "2022-12-04 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "231": {
+   "id": "POPUP_CNT_1703",
+   "startDatetime": "2022-11-24 15:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "232": {
+   "id": "POPUP_CNT_1704",
+   "startDatetime": "2022-12-08 00:00:00",
+   "endDatetime": "2022-12-11 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "233": {
+   "id": "POPUP_EVT_1701",
+   "startDatetime": "2022-11-25 00:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "234": {
+   "id": "POPUP_EVT_1701B",
+   "startDatetime": "2022-12-08 00:00:00",
+   "endDatetime": "2022-12-11 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "235": {
+   "id": "POPUP_EVT_1702",
+   "startDatetime": "2022-11-24 15:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "236": {
+   "id": "POPUP_BP_170",
+   "startDatetime": "2022-11-24 15:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "237": {
+   "id": "POPUP_ANG_170",
+   "startDatetime": "2022-11-24 15:00:00",
+   "endDatetime": "2022-11-27 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "238": {
+   "id": "POPUP_CNT_1705",
+   "startDatetime": "2022-12-22 15:00:00",
+   "endDatetime": "2022-12-25 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "239": {
+   "id": "POPUP_CNT_1706",
+   "startDatetime": "2022-12-22 15:00:00",
+   "endDatetime": "2022-12-25 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "240": {
+   "id": "POPUP_CNT_1707",
+   "startDatetime": "2023-01-12 00:00:00",
+   "endDatetime": "2023-01-14 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "241": {
+   "id": "POPUP_SET_1701",
+   "startDatetime": "2023-01-01 00:00:00",
+   "endDatetime": "2023-01-03 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "242": {
+   "id": "POPUP_CNT_1708",
+   "startDatetime": "2023-01-01 00:00:00",
+   "endDatetime": "2023-01-03 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "243": {
+   "id": "POPUP_EVT_1703",
+   "startDatetime": "2022-12-23 00:00:00",
+   "endDatetime": "2022-12-25 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "244": {
+   "id": "POPUP_EVT_1704",
+   "startDatetime": "2023-01-05 00:00:00",
+   "endDatetime": "2023-01-07 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "245": {
+   "id": "POPUP_BP_175",
+   "startDatetime": "2022-12-22 15:00:00",
+   "endDatetime": "2022-12-25 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "246": {
+   "id": "POPUP_CNT_1801",
+   "startDatetime": "2023-01-26 15:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "247": {
+   "id": "POPUP_CNT_1802",
+   "startDatetime": "2023-02-09 00:00:00",
+   "endDatetime": "2023-02-11 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "248": {
+   "id": "POPUP_CNT_1803",
+   "startDatetime": "2023-01-26 15:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "249": {
+   "id": "POPUP_CNT_1804",
+   "startDatetime": "2023-02-09 00:00:00",
+   "endDatetime": "2023-02-11 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "250": {
+   "id": "POPUP_EVT_1801",
+   "startDatetime": "2023-01-27 00:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "251": {
+   "id": "POPUP_EVT_1801B",
+   "startDatetime": "2023-02-09 00:00:00",
+   "endDatetime": "2023-02-11 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "252": {
+   "id": "POPUP_EVT_1802",
+   "startDatetime": "2023-01-26 15:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "253": {
+   "id": "POPUP_BP_180",
+   "startDatetime": "2023-01-26 15:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "254": {
+   "id": "POPUP_ANG_180",
+   "startDatetime": "2023-01-26 15:00:00",
+   "endDatetime": "2023-01-29 23:59:59",
+   "priority": 9,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "255": {
+   "id": "POPUP_CNT_1805",
+   "startDatetime": "2023-02-23 15:00:00",
+   "endDatetime": "2023-02-26 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "256": {
+   "id": "POPUP_CNT_1806",
+   "startDatetime": "2023-03-16 00:00:00",
+   "endDatetime": "2023-03-18 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "257": {
+   "id": "POPUP_CNT_1807",
+   "startDatetime": "2023-02-23 15:00:00",
+   "endDatetime": "2023-02-26 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "258": {
+   "id": "POPUP_CNT_1808",
+   "startDatetime": "2023-03-16 00:00:00",
+   "endDatetime": "2023-03-18 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "259": {
+   "id": "POPUP_EVT_1803",
+   "startDatetime": "2023-02-24 00:00:00",
+   "endDatetime": "2023-02-26 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "260": {
+   "id": "POPUP_EVT_1804",
+   "startDatetime": "2023-03-09 00:00:00",
+   "endDatetime": "2023-03-11 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "261": {
+   "id": "POPUP_BP_185",
+   "startDatetime": "2023-02-23 15:00:00",
+   "endDatetime": "2023-02-26 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "262": {
+   "id": "POPUP_CNT_1901",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "263": {
+   "id": "POPUP_CNT_1902",
+   "startDatetime": "2023-04-13 00:00:00",
+   "endDatetime": "2023-04-15 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "264": {
+   "id": "POPUP_CNT_1903",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_Shop"
+  },
+  "265": {
+   "id": "POPUP_CNT_1904",
+   "startDatetime": "2023-04-13 00:00:00",
+   "endDatetime": "2023-04-15 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_Shop"
+  },
+  "266": {
+   "id": "POPUP_CNT_1905",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "267": {
+   "id": "POPUP_CNT_1906",
+   "startDatetime": "2023-04-06 00:00:00",
+   "endDatetime": "2023-04-08 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "268": {
+   "id": "POPUP_CNT_1907",
+   "startDatetime": "2023-04-13 00:00:00",
+   "endDatetime": "2023-04-15 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "269": {
+   "id": "POPUP_SET_1901",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "270": {
+   "id": "POPUP_SET_1902",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "271": {
+   "id": "POPUP_EVT_1901",
+   "startDatetime": "2023-03-31 00:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "272": {
+   "id": "POPUP_EVT_1902",
+   "startDatetime": "2023-04-13 00:00:00",
+   "endDatetime": "2023-04-15 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "273": {
+   "id": "POPUP_EVT_1903",
+   "startDatetime": "2023-03-31 00:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "274": {
+   "id": "POPUP_EVT_1904",
+   "startDatetime": "2023-04-06 00:00:00",
+   "endDatetime": "2023-04-08 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "275": {
+   "id": "POPUP_EVT_1905",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "276": {
+   "id": "POPUP_BP_190",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 9,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "277": {
+   "id": "POPUP_ANG_190",
+   "startDatetime": "2023-03-30 15:00:00",
+   "endDatetime": "2023-04-02 23:59:59",
+   "priority": 10,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "278": {
+   "id": "POPUP_CNT_1908",
+   "startDatetime": "2023-04-27 15:00:00",
+   "endDatetime": "2023-04-30 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "279": {
+   "id": "POPUP_CNT_1909",
+   "startDatetime": "2023-05-11 00:00:00",
+   "endDatetime": "2023-05-13 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "280": {
+   "id": "POPUP_CNT_1910",
+   "startDatetime": "2023-04-27 15:00:00",
+   "endDatetime": "2023-04-30 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_Shop"
+  },
+  "281": {
+   "id": "POPUP_CNT_1911",
+   "startDatetime": "2023-05-11 00:00:00",
+   "endDatetime": "2023-05-13 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_Shop"
+  },
+  "282": {
+   "id": "POPUP_CNT_1912",
+   "startDatetime": "2023-04-27 15:00:00",
+   "endDatetime": "2023-04-30 23:59:59",
+   "priority": 5,
+   "jumpLevel": "MAP_Shop"
+  },
+  "283": {
+   "id": "POPUP_EVT_1906",
+   "startDatetime": "2023-04-28 00:00:00",
+   "endDatetime": "2023-04-30 23:59:59",
+   "priority": 6,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "284": {
+   "id": "POPUP_EVT_1907",
+   "startDatetime": "2023-05-04 00:00:00",
+   "endDatetime": "2023-05-06 23:59:59",
+   "priority": 7,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "285": {
+   "id": "POPUP_BP_195",
+   "startDatetime": "2023-04-27 15:00:00",
+   "endDatetime": "2023-04-30 23:59:59",
+   "priority": 8,
+   "jumpLevel": "MAP_BattlePassConfirm"
+  },
+  "286": {
+   "id": "POPUP_CNT_2001",
+   "startDatetime": "2023-05-25 15:00:00",
+   "endDatetime": "2023-05-27 23:59:59",
+   "priority": 1,
+   "jumpLevel": "MAP_Shop"
+  },
+  "287": {
+   "id": "POPUP_CNT_2002",
+   "startDatetime": "2023-05-25 15:00:00",
+   "endDatetime": "2023-05-27 23:59:59",
+   "priority": 2,
+   "jumpLevel": "MAP_Shop"
+  },
+  "288": {
+   "id": "POPUP_EVT_2001",
+   "startDatetime": "2023-05-25 15:00:00",
+   "endDatetime": "2023-05-27 23:59:59",
+   "priority": 3,
+   "jumpLevel": "MAP_BattleSelect"
+  },
+  "289": {
+   "id": "POPUP_ANG_200",
+   "startDatetime": "2023-05-25 15:00:00",
+   "endDatetime": "2023-05-27 23:59:59",
+   "priority": 4,
+   "jumpLevel": "MAP_BattleSelect"
+  }
+ }
+}

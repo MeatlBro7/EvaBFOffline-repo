@@ -1,0 +1,359 @@
+{
+ "rowStruct": "PRJMasterMenuDramaCharacterTableRow",
+ "rows": {
+  "DCH_SNJ_001": {
+   "thumbnail": "MEA_CHR_SNJ_002_U01_NORMAL",
+   "name": "DCH_CHR_SNJ_001_NAME_01",
+   "chara_id": "DCH_SNJ_001",
+   "notification_icon": "MEA_CHR_SNJ_002_U01_notice"
+  },
+  "DCH_REI_001": {
+   "thumbnail": "MEA_CHR_REI_002_U01_NORMAL",
+   "name": "DCH_CHR_REI_001_NAME_01",
+   "chara_id": "DCH_REI_001",
+   "notification_icon": "MEA_CHR_REI_002_U01_notice"
+  },
+  "DCH_ASK_001": {
+   "thumbnail": "MEA_CHR_ASK_001_U01_NORMAL",
+   "name": "DCH_CHR_ASK_001_NAME_01",
+   "chara_id": "DCH_ASK_001",
+   "notification_icon": "MEA_CHR_ASK_001_U01_notice"
+  },
+  "DCH_MAR_001": {
+   "thumbnail": "MEA_CHR_MAR_002_U01_NORMAL",
+   "name": "DCH_CHR_MAR_001_NAME_01",
+   "chara_id": "DCH_MAR_001",
+   "notification_icon": "MEA_CHR_MAR_002_U01_notice"
+  },
+  "DCH_KTN_001": {
+   "thumbnail": "MEA_CHR_KTN_002_U01_NORMAL",
+   "name": "DCH_CHR_KTN_001_NAME_01",
+   "chara_id": "DCH_KTN_001",
+   "notification_icon": "MEA_CHR_KTN_002_U01_notice"
+  },
+  "DCH_MST_001": {
+   "thumbnail": "MEA_CHR_MST_001_U01_NORMAL",
+   "name": "DCH_CHR_MST_001_NAME_01",
+   "chara_id": "DCH_MST_001",
+   "notification_icon": "MEA_CHR_MST_001_U01_notice"
+  },
+  "DCH_KAJ_001": {
+   "thumbnail": "MEA_CHR_KAJ_001_U01_NORMAL",
+   "name": "DCH_CHR_KAJ_001_NAME_01",
+   "chara_id": "DCH_KAJ_001",
+   "notification_icon": "MEA_CHR_KAJ_001_U01_notice"
+  },
+  "DCH_RTK_001": {
+   "thumbnail": "MEA_CHR_RTK_001_U01_NORMAL",
+   "name": "DCH_CHR_RTK_001_NAME_01",
+   "chara_id": "DCH_RTK_001",
+   "notification_icon": "MEA_CHR_RTK_001_U01_notice"
+  },
+  "DCH_GND_001": {
+   "thumbnail": "MEA_CHR_GND_001_U01_NORMAL",
+   "name": "DCH_CHR_GND_001_NAME_01",
+   "chara_id": "DCH_GND_001",
+   "notification_icon": "MEA_CHR_GND_001_U01_notice"
+  },
+  "DCH_FYT_001": {
+   "thumbnail": "MEA_CHR_FYT_001_U01_NORMAL",
+   "name": "DCH_CHR_FYT_001_NAME_01",
+   "chara_id": "DCH_FYT_001",
+   "notification_icon": "MEA_CHR_FYT_001_U01_notice"
+  },
+  "DCH_YUI_001": {
+   "thumbnail": "MEA_CHR_YUI_001_U01_NORMAL",
+   "name": "DCH_CHR_YUI_001_NAME_01",
+   "chara_id": "DCH_YUI_001",
+   "notification_icon": "MEA_CHR_YUI_001_U01_notice"
+  },
+  "DCH_MYA_001": {
+   "thumbnail": "MEA_CHR_MYA_001_U01_NORMAL",
+   "name": "DCH_CHR_MYA_001_NAME_01",
+   "chara_id": "DCH_MYA_001",
+   "notification_icon": "MEA_CHR_MYA_001_U01_notice"
+  },
+  "DCH_AOB_001": {
+   "thumbnail": "MEA_CHR_AOB_001_U01_NORMAL",
+   "name": "DCH_CHR_AOB_001_NAME_01",
+   "chara_id": "DCH_AOB_001",
+   "notification_icon": "MEA_CHR_AOB_001_U01_notice"
+  },
+  "DCH_MKT_001": {
+   "thumbnail": "MEA_CHR_MKT_001_U01_NORMAL",
+   "name": "DCH_CHR_MKT_001_NAME_01",
+   "chara_id": "DCH_MKT_001",
+   "notification_icon": "MEA_CHR_MKT_001_U01_notice"
+  },
+  "DCH_TOJ_001": {
+   "thumbnail": "MEA_CHR_TOJ_001_U01_NORMAL",
+   "name": "DCH_CHR_TOJ_001_NAME_01",
+   "chara_id": "DCH_TOJ_001",
+   "notification_icon": "MEA_CHR_TOJ_001_U01_notice"
+  },
+  "DCH_KNS_001": {
+   "thumbnail": "MEA_CHR_KNS_001_U01_NORMAL",
+   "name": "DCH_CHR_KNS_001_NAME_01",
+   "chara_id": "DCH_KNS_001",
+   "notification_icon": "MEA_CHR_KNS_001_U01_notice"
+  },
+  "DCH_HKR_001": {
+   "thumbnail": "MEA_CHR_HKR_001_U01_NORMAL",
+   "name": "DCH_CHR_HKR_001_NAME_01",
+   "chara_id": "DCH_HKR_001",
+   "notification_icon": "MEA_CHR_HKR_001_U01_notice"
+  },
+  "DCH_HTM_001": {
+   "thumbnail": "MEA_CHR_HTM_001_U01_NORMAL",
+   "name": "DCH_CHR_HTM_001_NAME_01",
+   "chara_id": "DCH_HTM_001",
+   "notification_icon": "MEA_CHR_HTM_001_U01_notice"
+  },
+  "DCH_PPN_001": {
+   "thumbnail": "MEA_CHR_PPN_001_C01_NORMAL",
+   "name": "DCH_CHR_PPN_001_NAME_01",
+   "chara_id": "DCH_PPN_001",
+   "notification_icon": "MEA_CHR_PPN_001_C01_notice"
+  },
+  "DCH_KWR_001": {
+   "thumbnail": "MEA_CHR_KWR_002_U01_NORMAL",
+   "name": "DCH_CHR_KWR_001_NAME_01",
+   "chara_id": "DCH_KWR_001",
+   "notification_icon": "MEA_CHR_KWR_002_U01_notice"
+  },
+  "DCH_SNJ_002": {
+   "thumbnail": "MEA_CHR_SNJ_002_U01_NORMAL",
+   "name": "DCH_CHR_SNJ_002_NAME_01",
+   "chara_id": "DCH_SNJ_002",
+   "notification_icon": "MEA_CHR_SNJ_002_U01_notice"
+  },
+  "DCH_REI_002": {
+   "thumbnail": "MEA_CHR_REI_005_P02_NORMAL",
+   "name": "DCH_CHR_REI_005_NAME_01",
+   "chara_id": "DCH_REI_002",
+   "notification_icon": "MEA_CHR_REI_005_P02_NOTICE"
+  },
+  "DCH_ASK_002": {
+   "thumbnail": "MEA_CHR_ASK_006_P02_NORMAL",
+   "name": "DCH_CHR_ASK_002_NAME_01",
+   "chara_id": "DCH_ASK_002",
+   "notification_icon": "MEA_CHR_ASK_006_P02_NOTICE"
+  },
+  "DCH_MAR_002": {
+   "thumbnail": "MEA_CHR_MAR_005_P02_NORMAL",
+   "name": "DCH_CHR_MAR_002_NAME_01",
+   "chara_id": "DCH_MAR_002",
+   "notification_icon": "MEA_CHR_MAR_005_P02_NOTICE"
+  },
+  "DCH_KWR_002": {
+   "thumbnail": "MEA_CHR_KWR_002_U01_NORMAL",
+   "name": "DCH_CHR_KWR_002_NAME_01",
+   "chara_id": "DCH_KWR_002",
+   "notification_icon": "MEA_CHR_KWR_002_U01_notice"
+  },
+  "DCH_KTN_002": {
+   "thumbnail": "MEA_CHR_KTN_003_C01_NORMAL",
+   "name": "DCH_CHR_KTN_002_NAME_01",
+   "chara_id": "DCH_KTN_002",
+   "notification_icon": "MEA_CHR_KTN_003_C01_NOTICE"
+  },
+  "DCH_GND_002": {
+   "thumbnail": "MEA_CHR_GND_002_U02_NORMAL",
+   "name": "DCH_CHR_GND_002_NAME_01",
+   "chara_id": "DCH_GND_002",
+   "notification_icon": "MEA_CHR_GND_002_U02_NOTICE"
+  },
+  "DCH_FYT_002": {
+   "thumbnail": "MEA_CHR_FYT_002_U02_NORMAL",
+   "name": "DCH_CHR_FYT_002_NAME_01",
+   "chara_id": "DCH_FYT_002",
+   "notification_icon": "MEA_CHR_FYT_002_U02_NOTICE"
+  },
+  "DCH_MST_002": {
+   "thumbnail": "MEA_CHR_MST_002_U04_NORMAL",
+   "name": "DCH_CHR_MST_002_NAME_01",
+   "chara_id": "DCH_MST_002",
+   "notification_icon": "MEA_CHR_MST_002_U04_NOTICE"
+  },
+  "DCH_RTK_002": {
+   "thumbnail": "MEA_CHR_RTK_003_U03_NORMAL",
+   "name": "DCH_CHR_RTK_002_NAME_01",
+   "chara_id": "DCH_RTK_002",
+   "notification_icon": "MEA_CHR_RTK_003_U03_NOTICE"
+  },
+  "DCH_MYA_002": {
+   "thumbnail": "MEA_CHR_MYA_002_U02_NORMAL",
+   "name": "DCH_CHR_MYA_002_NAME_01",
+   "chara_id": "DCH_MYA_002",
+   "notification_icon": "MEA_CHR_MYA_002_U02_NOTICE"
+  },
+  "DCH_AOB_002": {
+   "thumbnail": "MEA_CHR_AOB_002_U02_NORMAL",
+   "name": "DCH_CHR_AOB_002_NAME_01",
+   "chara_id": "DCH_AOB_002",
+   "notification_icon": "MEA_CHR_AOB_002_U02_NOTICE"
+  },
+  "DCH_MKT_002": {
+   "thumbnail": "MEA_CHR_MKT_002_U02_NORMAL",
+   "name": "DCH_CHR_MKT_002_NAME_01",
+   "chara_id": "DCH_MKT_002",
+   "notification_icon": "MEA_CHR_MKT_002_U02_NOTICE"
+  },
+  "DCH_HTM_002": {
+   "thumbnail": "MEA_CHR_HTM_001_U01_NORMAL",
+   "name": "DCH_CHR_HTM_002_NAME_01",
+   "chara_id": "DCH_HTM_002",
+   "notification_icon": "MEA_CHR_HTM_001_U01_notice"
+  },
+  "DCH_SKR_002": {
+   "thumbnail": "MEA_CHR_SKR_001_U01_NORMAL",
+   "name": "DCH_CHR_SKR_001_NAME_01",
+   "chara_id": "DCH_SKR_002",
+   "notification_icon": "MEA_CHR_SKR_001_U01_NOTICE"
+  },
+  "DCH_MDR_002": {
+   "thumbnail": "MEA_CHR_MDR_001_U01_NORMAL",
+   "name": "DCH_CHR_MDR_001_NAME_01",
+   "chara_id": "DCH_MDR_002",
+   "notification_icon": "MEA_CHR_MDR_001_U01_NOTICE"
+  },
+  "DCH_SMR_002": {
+   "thumbnail": "MEA_CHR_SMR_001_U01_NORMAL",
+   "name": "DCH_CHR_SMR_001_NAME_01",
+   "chara_id": "DCH_SMR_002",
+   "notification_icon": "MEA_CHR_SMR_001_U01_NOTICE"
+  },
+  "DCH_KOJ_002": {
+   "thumbnail": "MEA_CHR_KOJ_001_U01_NORMAL",
+   "name": "DCH_CHR_KOJ_001_NAME_01",
+   "chara_id": "DCH_KOJ_002",
+   "notification_icon": "MEA_CHR_KOJ_001_U01_NOTICE"
+  },
+  "DCH_HDK_002": {
+   "thumbnail": "MEA_CHR_HDK_001_U01_NORMAL",
+   "name": "DCH_CHR_HDK_001_NAME_01",
+   "chara_id": "DCH_HDK_002",
+   "notification_icon": "MEA_CHR_HDK_001_U01_NOTICE"
+  },
+  "DCH_SNJ_003": {
+   "thumbnail": "MEA_CHR_SNJ_002_U01_NORMAL",
+   "name": "DCH_CHR_SNJ_003_NAME_01",
+   "chara_id": "DCH_SNJ_003",
+   "notification_icon": "MEA_CHR_SNJ_002_U01_notice"
+  },
+  "DCH_REI_003": {
+   "thumbnail": "MEA_CHR_REI_005_P02_NORMAL",
+   "name": "DCH_CHR_REI_003_NAME_01",
+   "chara_id": "DCH_REI_003",
+   "notification_icon": "MEA_CHR_REI_005_P02_NOTICE"
+  },
+  "DCH_ASK_003": {
+   "thumbnail": "MEA_CHR_ASK_006_P02_NORMAL",
+   "name": "DCH_CHR_ASK_003_NAME_01",
+   "chara_id": "DCH_ASK_003",
+   "notification_icon": "MEA_CHR_ASK_006_P02_NOTICE"
+  },
+  "DCH_MAR_003": {
+   "thumbnail": "MEA_CHR_MAR_005_P02_NORMAL",
+   "name": "DCH_CHR_MAR_003_NAME_01",
+   "chara_id": "DCH_MAR_003",
+   "notification_icon": "MEA_CHR_MAR_005_P02_NOTICE"
+  },
+  "DCH_KWR_003": {
+   "thumbnail": "MEA_CHR_KWR_002_U01_NORMAL",
+   "name": "DCH_CHR_KWR_003_NAME_01",
+   "chara_id": "DCH_KWR_003",
+   "notification_icon": "MEA_CHR_KWR_002_U01_notice"
+  },
+  "DCH_KTN_003": {
+   "thumbnail": "MEA_CHR_KTN_003_C01_NORMAL",
+   "name": "DCH_CHR_KTN_003_NAME_01",
+   "chara_id": "DCH_KTN_003",
+   "notification_icon": "MEA_CHR_KTN_003_C01_NOTICE"
+  },
+  "DCH_GND_003": {
+   "thumbnail": "MEA_CHR_GND_002_U02_NORMAL",
+   "name": "DCH_CHR_GND_003_NAME_01",
+   "chara_id": "DCH_GND_003",
+   "notification_icon": "MEA_CHR_GND_002_U02_NOTICE"
+  },
+  "DCH_FYT_003": {
+   "thumbnail": "MEA_CHR_FYT_002_U02_NORMAL",
+   "name": "DCH_CHR_FYT_003_NAME_01",
+   "chara_id": "DCH_FYT_003",
+   "notification_icon": "MEA_CHR_FYT_002_U02_NOTICE"
+  },
+  "DCH_MST_003": {
+   "thumbnail": "MEA_CHR_MST_002_U04_NORMAL",
+   "name": "DCH_CHR_MST_003_NAME_01",
+   "chara_id": "DCH_MST_003",
+   "notification_icon": "MEA_CHR_MST_002_U04_NOTICE"
+  },
+  "DCH_RTK_003": {
+   "thumbnail": "MEA_CHR_RTK_003_U03_NORMAL",
+   "name": "DCH_CHR_RTK_003_NAME_01",
+   "chara_id": "DCH_RTK_003",
+   "notification_icon": "MEA_CHR_RTK_003_U03_NOTICE"
+  },
+  "DCH_MYA_003": {
+   "thumbnail": "MEA_CHR_MYA_002_U02_NORMAL",
+   "name": "DCH_CHR_MYA_003_NAME_01",
+   "chara_id": "DCH_MYA_003",
+   "notification_icon": "MEA_CHR_MYA_002_U02_NOTICE"
+  },
+  "DCH_AOB_003": {
+   "thumbnail": "MEA_CHR_AOB_002_U02_NORMAL",
+   "name": "DCH_CHR_AOB_003_NAME_01",
+   "chara_id": "DCH_AOB_003",
+   "notification_icon": "MEA_CHR_AOB_002_U02_NOTICE"
+  },
+  "DCH_MKT_003": {
+   "thumbnail": "MEA_CHR_MKT_002_U02_NORMAL",
+   "name": "DCH_CHR_MKT_003_NAME_01",
+   "chara_id": "DCH_MKT_003",
+   "notification_icon": "MEA_CHR_MKT_002_U02_NOTICE"
+  },
+  "DCH_HTM_003": {
+   "thumbnail": "MEA_CHR_HTM_001_U01_NORMAL",
+   "name": "DCH_CHR_HTM_003_NAME_01",
+   "chara_id": "DCH_HTM_003",
+   "notification_icon": "MEA_CHR_HTM_001_U01_notice"
+  },
+  "DCH_SKR_003": {
+   "thumbnail": "MEA_CHR_SKR_001_U01_NORMAL",
+   "name": "DCH_CHR_SKR_003_NAME_01",
+   "chara_id": "DCH_SKR_003",
+   "notification_icon": "MEA_CHR_SKR_001_U01_NOTICE"
+  },
+  "DCH_MDR_003": {
+   "thumbnail": "MEA_CHR_MDR_001_U01_NORMAL",
+   "name": "DCH_CHR_MDR_003_NAME_01",
+   "chara_id": "DCH_MDR_003",
+   "notification_icon": "MEA_CHR_MDR_001_U01_NOTICE"
+  },
+  "DCH_SMR_003": {
+   "thumbnail": "MEA_CHR_SMR_001_U01_NORMAL",
+   "name": "DCH_CHR_SMR_003_NAME_01",
+   "chara_id": "DCH_SMR_003",
+   "notification_icon": "MEA_CHR_SMR_001_U01_NOTICE"
+  },
+  "DCH_KOJ_003": {
+   "thumbnail": "MEA_CHR_KOJ_001_U01_NORMAL",
+   "name": "DCH_CHR_KOJ_003_NAME_01",
+   "chara_id": "DCH_KOJ_003",
+   "notification_icon": "MEA_CHR_KOJ_001_U01_NOTICE"
+  },
+  "DCH_HDK_003": {
+   "thumbnail": "MEA_CHR_HDK_001_U01_NORMAL",
+   "name": "DCH_CHR_HDK_003_NAME_01",
+   "chara_id": "DCH_HDK_003",
+   "notification_icon": "MEA_CHR_HDK_001_U01_NOTICE"
+  },
+  "DCH_PPN_003": {
+   "thumbnail": "MEA_CHR_PPN_001_C01_NORMAL",
+   "name": "DCH_CHR_PPN_003_NAME_01",
+   "chara_id": "DCH_PPN_003",
+   "notification_icon": "MEA_CHR_PPN_001_C01_notice"
+  }
+ }
+}

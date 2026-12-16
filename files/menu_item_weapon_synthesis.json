@@ -1,0 +1,35 @@
+{
+ "rowStruct": "PRJMasterMenuItemWeaponSynthesisTableRow",
+ "rows": {
+  "2": {
+   "require_material_weapon_rarity": 1,
+   "require_material_weapon_quantity": 4,
+   "require_item_id": "ITM_PIT_CIN_001",
+   "require_item_quantity": 150
+  },
+  "3": {
+   "require_material_weapon_rarity": 2,
+   "require_material_weapon_quantity": 4,
+   "require_item_id": "ITM_PIT_CIN_001",
+   "require_item_quantity": 400
+  },
+  "4": {
+   "require_material_weapon_rarity": 3,
+   "require_material_weapon_quantity": 3,
+   "require_item_id": "ITM_PIT_CIN_001",
+   "require_item_quantity": 1000
+  },
+  "5": {
+   "require_material_weapon_rarity": 4,
+   "require_material_weapon_quantity": 3,
+   "require_item_id": "ITM_PIT_CIN_001",
+   "require_item_quantity": 2000
+  },
+  "6": {
+   "require_material_weapon_rarity": 5,
+   "require_material_weapon_quantity": 2,
+   "require_item_id": "ITM_PIT_CIN_001",
+   "require_item_quantity": 4000
+  }
+ }
+}

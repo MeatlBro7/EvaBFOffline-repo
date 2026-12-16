@@ -1,0 +1,150 @@
+{
+ "rowStruct": "PRJMasterBattlePassTableRow",
+ "rows": {
+  "IBP_001": {
+   "close_at": "2020-05-28 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_1",
+   "battle_pass_reward_elite_group_id": "BPE_1"
+  },
+  "IBP_002": {
+   "close_at": "2020-07-30 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_2",
+   "battle_pass_reward_elite_group_id": "BPE_2"
+  },
+  "IBP_003": {
+   "close_at": "2020-09-24 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_3",
+   "battle_pass_reward_elite_group_id": "BPE_3"
+  },
+  "IBP_004": {
+   "close_at": "2020-11-26 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_4",
+   "battle_pass_reward_elite_group_id": "BPE_4"
+  },
+  "IBP_005": {
+   "close_at": "2021-01-28 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_5",
+   "battle_pass_reward_elite_group_id": "BPE_5"
+  },
+  "IBP_006": {
+   "close_at": "2021-03-25 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_6",
+   "battle_pass_reward_elite_group_id": "BPE_6"
+  },
+  "IBP_007": {
+   "close_at": "2021-05-27 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_7",
+   "battle_pass_reward_elite_group_id": "BPE_7"
+  },
+  "IBP_008": {
+   "close_at": "2021-07-29 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_8",
+   "battle_pass_reward_elite_group_id": "BPE_8"
+  },
+  "IBP_009": {
+   "close_at": "2021-09-30 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_9",
+   "battle_pass_reward_elite_group_id": "BPE_9"
+  },
+  "IBP_010": {
+   "close_at": "2021-11-25 14:00:00",
+   "battle_pass_reward_free_group_id": "BPF_10",
+   "battle_pass_reward_elite_group_id": "BPE_10"
+  },
+  "IBP_011": {
+   "close_at": "2022-01-27 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_11",
+   "battle_pass_reward_elite_group_id": "BPE_11"
+  },
+  "IBP_012A": {
+   "close_at": "2022-02-24 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_12A",
+   "battle_pass_reward_elite_group_id": "BPE_12A"
+  },
+  "IBP_012B": {
+   "close_at": "2022-03-24 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_12B",
+   "battle_pass_reward_elite_group_id": "BPE_12B"
+  },
+  "IBP_013A": {
+   "close_at": "2022-04-28 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_13A",
+   "battle_pass_reward_elite_group_id": "BPE_13A"
+  },
+  "IBP_013B": {
+   "close_at": "2022-05-26 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_13B",
+   "battle_pass_reward_elite_group_id": "BPE_13B"
+  },
+  "IBP_014A": {
+   "close_at": "2022-06-23 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_14A",
+   "battle_pass_reward_elite_group_id": "BPE_14A"
+  },
+  "IBP_014B": {
+   "close_at": "2022-07-28 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_14B",
+   "battle_pass_reward_elite_group_id": "BPE_14B"
+  },
+  "IBP_015A": {
+   "close_at": "2022-08-25 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_15A",
+   "battle_pass_reward_elite_group_id": "BPE_15A"
+  },
+  "IBP_015B": {
+   "close_at": "2022-09-29 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_15B",
+   "battle_pass_reward_elite_group_id": "BPE_15B"
+  },
+  "IBP_016A": {
+   "close_at": "2022-10-27 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_16A",
+   "battle_pass_reward_elite_group_id": "BPE_16A"
+  },
+  "IBP_016B": {
+   "close_at": "2022-11-24 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_16B",
+   "battle_pass_reward_elite_group_id": "BPE_16B"
+  },
+  "IBP_017A": {
+   "close_at": "2022-12-22 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_17A",
+   "battle_pass_reward_elite_group_id": "BPE_17A"
+  },
+  "IBP_017B": {
+   "close_at": "2023-01-26 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_17B",
+   "battle_pass_reward_elite_group_id": "BPE_17B"
+  },
+  "IBP_018A": {
+   "close_at": "2023-02-23 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_18A",
+   "battle_pass_reward_elite_group_id": "BPE_18A"
+  },
+  "IBP_018B": {
+   "close_at": "2023-03-30 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_18B",
+   "battle_pass_reward_elite_group_id": "BPE_18B"
+  },
+  "IBP_019A": {
+   "close_at": "2023-04-27 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_19A",
+   "battle_pass_reward_elite_group_id": "BPE_19A"
+  },
+  "IBP_019B": {
+   "close_at": "2023-05-25 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_19B",
+   "battle_pass_reward_elite_group_id": "BPE_19B"
+  },
+  "IBP_020A": {
+   "close_at": "2023-06-29 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_20A",
+   "battle_pass_reward_elite_group_id": "BPE_20A"
+  },
+  "IBP_020B": {
+   "close_at": "2200-12-31 15:00:00",
+   "battle_pass_reward_free_group_id": "BPF_20B",
+   "battle_pass_reward_elite_group_id": "BPE_20B"
+  }
+ }
+}

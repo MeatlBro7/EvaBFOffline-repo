@@ -1,0 +1,2125 @@
+{
+ "rowStruct": "PRJMasterMenuPvpTableRow",
+ "rows": {
+  "PVP_RANKING_ID_1": {
+   "open_at": "2019-07-11 04:00:00",
+   "close_at": "2019-09-26 04:00:00",
+   "prev_id": "None",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_2": {
+   "open_at": "2019-09-26 04:00:00",
+   "close_at": "2019-10-03 04:00:00",
+   "prev_id": "PVP_RANKING_ID_1",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_3": {
+   "open_at": "2019-10-03 04:00:00",
+   "close_at": "2019-10-10 04:00:00",
+   "prev_id": "PVP_RANKING_ID_2",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_4": {
+   "open_at": "2019-10-10 04:00:00",
+   "close_at": "2019-10-17 04:00:00",
+   "prev_id": "PVP_RANKING_ID_3",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_5": {
+   "open_at": "2019-10-17 04:00:00",
+   "close_at": "2019-10-21 04:00:00",
+   "prev_id": "PVP_RANKING_ID_4",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_6": {
+   "open_at": "2019-10-21 04:00:00",
+   "close_at": "2019-10-23 04:00:00",
+   "prev_id": "PVP_RANKING_ID_5",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_7": {
+   "open_at": "2019-10-23 04:00:00",
+   "close_at": "2019-10-25 04:00:00",
+   "prev_id": "PVP_RANKING_ID_6",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_8": {
+   "open_at": "2019-10-25 04:00:00",
+   "close_at": "2019-10-27 04:00:00",
+   "prev_id": "PVP_RANKING_ID_7",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_9": {
+   "open_at": "2019-10-27 04:00:00",
+   "close_at": "2019-10-29 04:00:00",
+   "prev_id": "PVP_RANKING_ID_8",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_10": {
+   "open_at": "2019-10-29 04:00:00",
+   "close_at": "2019-10-31 04:00:00",
+   "prev_id": "PVP_RANKING_ID_9",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_11": {
+   "open_at": "2019-10-31 04:00:00",
+   "close_at": "2019-11-02 04:00:00",
+   "prev_id": "PVP_RANKING_ID_10",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_12": {
+   "open_at": "2019-11-02 04:00:00",
+   "close_at": "2019-11-04 04:00:00",
+   "prev_id": "PVP_RANKING_ID_11",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_13": {
+   "open_at": "2019-11-04 04:00:00",
+   "close_at": "2019-11-06 04:00:00",
+   "prev_id": "PVP_RANKING_ID_12",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_14": {
+   "open_at": "2019-11-06 04:00:00",
+   "close_at": "2019-11-08 04:00:00",
+   "prev_id": "PVP_RANKING_ID_13",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_15": {
+   "open_at": "2019-11-08 04:00:00",
+   "close_at": "2019-11-10 04:00:00",
+   "prev_id": "PVP_RANKING_ID_14",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_16": {
+   "open_at": "2019-11-10 04:00:00",
+   "close_at": "2019-11-12 04:00:00",
+   "prev_id": "PVP_RANKING_ID_15",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_17": {
+   "open_at": "2019-11-12 04:00:00",
+   "close_at": "2019-11-14 04:00:00",
+   "prev_id": "PVP_RANKING_ID_16",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_18": {
+   "open_at": "2019-11-14 04:00:00",
+   "close_at": "2019-11-16 04:00:00",
+   "prev_id": "PVP_RANKING_ID_17",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_19": {
+   "open_at": "2019-11-16 04:00:00",
+   "close_at": "2019-11-18 04:00:00",
+   "prev_id": "PVP_RANKING_ID_18",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_20": {
+   "open_at": "2019-11-18 04:00:00",
+   "close_at": "2019-11-20 04:00:00",
+   "prev_id": "PVP_RANKING_ID_19",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_21": {
+   "open_at": "2019-11-20 04:00:00",
+   "close_at": "2019-11-22 04:00:00",
+   "prev_id": "PVP_RANKING_ID_20",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_22": {
+   "open_at": "2019-11-22 04:00:00",
+   "close_at": "2019-11-24 04:00:00",
+   "prev_id": "PVP_RANKING_ID_21",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_23": {
+   "open_at": "2019-11-24 04:00:00",
+   "close_at": "2019-11-26 04:00:00",
+   "prev_id": "PVP_RANKING_ID_22",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_24": {
+   "open_at": "2019-11-26 04:00:00",
+   "close_at": "2019-11-28 04:00:00",
+   "prev_id": "PVP_RANKING_ID_23",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_25": {
+   "open_at": "2019-11-28 04:00:00",
+   "close_at": "2019-11-30 04:00:00",
+   "prev_id": "PVP_RANKING_ID_24",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_26": {
+   "open_at": "2019-11-30 04:00:00",
+   "close_at": "2019-12-02 04:00:00",
+   "prev_id": "PVP_RANKING_ID_25",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_27": {
+   "open_at": "2019-12-02 04:00:00",
+   "close_at": "2019-12-04 04:00:00",
+   "prev_id": "PVP_RANKING_ID_26",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_28": {
+   "open_at": "2019-12-04 04:00:00",
+   "close_at": "2019-12-06 04:00:00",
+   "prev_id": "PVP_RANKING_ID_27",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_29": {
+   "open_at": "2019-12-06 04:00:00",
+   "close_at": "2019-12-08 04:00:00",
+   "prev_id": "PVP_RANKING_ID_28",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_30": {
+   "open_at": "2019-12-08 04:00:00",
+   "close_at": "2019-12-10 04:00:00",
+   "prev_id": "PVP_RANKING_ID_29",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_31": {
+   "open_at": "2019-12-10 04:00:00",
+   "close_at": "2019-12-12 04:00:00",
+   "prev_id": "PVP_RANKING_ID_30",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_32": {
+   "open_at": "2019-12-12 04:00:00",
+   "close_at": "2019-12-14 04:00:00",
+   "prev_id": "PVP_RANKING_ID_31",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_33": {
+   "open_at": "2019-12-14 04:00:00",
+   "close_at": "2019-12-16 04:00:00",
+   "prev_id": "PVP_RANKING_ID_32",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_34": {
+   "open_at": "2019-12-16 04:00:00",
+   "close_at": "2019-12-18 04:00:00",
+   "prev_id": "PVP_RANKING_ID_33",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_35": {
+   "open_at": "2019-12-18 04:00:00",
+   "close_at": "2019-12-20 04:00:00",
+   "prev_id": "PVP_RANKING_ID_34",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_36": {
+   "open_at": "2019-12-20 04:00:00",
+   "close_at": "2019-12-22 04:00:00",
+   "prev_id": "PVP_RANKING_ID_35",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_37": {
+   "open_at": "2019-12-22 04:00:00",
+   "close_at": "2019-12-24 04:00:00",
+   "prev_id": "PVP_RANKING_ID_36",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_38": {
+   "open_at": "2019-12-24 04:00:00",
+   "close_at": "2019-12-26 04:00:00",
+   "prev_id": "PVP_RANKING_ID_37",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_39": {
+   "open_at": "2019-12-26 04:00:00",
+   "close_at": "2019-12-28 04:00:00",
+   "prev_id": "PVP_RANKING_ID_38",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_40": {
+   "open_at": "2019-12-28 04:00:00",
+   "close_at": "2019-12-30 04:00:00",
+   "prev_id": "PVP_RANKING_ID_39",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_41": {
+   "open_at": "2019-12-30 04:00:00",
+   "close_at": "2020-01-01 04:00:00",
+   "prev_id": "PVP_RANKING_ID_40",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_42": {
+   "open_at": "2020-01-01 04:00:00",
+   "close_at": "2020-01-03 04:00:00",
+   "prev_id": "PVP_RANKING_ID_41",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_43": {
+   "open_at": "2020-01-03 04:00:00",
+   "close_at": "2020-01-05 04:00:00",
+   "prev_id": "PVP_RANKING_ID_42",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_44": {
+   "open_at": "2020-01-05 03:59:59",
+   "close_at": "2020-01-07 03:59:59",
+   "prev_id": "PVP_RANKING_ID_43",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_45": {
+   "open_at": "2020-01-07 03:59:59",
+   "close_at": "2020-01-09 04:00:00",
+   "prev_id": "PVP_RANKING_ID_44",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_46": {
+   "open_at": "2020-01-09 03:59:59",
+   "close_at": "2020-01-16 04:00:00",
+   "prev_id": "PVP_RANKING_ID_45",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_47": {
+   "open_at": "2020-01-16 04:00:00",
+   "close_at": "2020-01-23 04:00:00",
+   "prev_id": "PVP_RANKING_ID_46",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_48": {
+   "open_at": "2020-01-23 03:59:59",
+   "close_at": "2020-01-30 03:59:59",
+   "prev_id": "PVP_RANKING_ID_47",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_49": {
+   "open_at": "2020-01-30 03:59:59",
+   "close_at": "2020-02-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_48",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_50": {
+   "open_at": "2020-02-03 00:00:00",
+   "close_at": "2020-02-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_49",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_51": {
+   "open_at": "2020-02-10 00:00:00",
+   "close_at": "2020-02-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_50",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_52": {
+   "open_at": "2020-02-17 00:00:00",
+   "close_at": "2020-02-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_51",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_53": {
+   "open_at": "2020-02-24 00:00:00",
+   "close_at": "2020-03-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_52",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_54": {
+   "open_at": "2020-03-02 00:00:00",
+   "close_at": "2020-03-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_53",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_55": {
+   "open_at": "2020-03-09 00:00:00",
+   "close_at": "2020-03-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_54",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_56": {
+   "open_at": "2020-03-16 00:00:00",
+   "close_at": "2020-03-16 14:00:00",
+   "prev_id": "PVP_RANKING_ID_55",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_57": {
+   "open_at": "2020-03-16 14:00:00",
+   "close_at": "2020-03-16 14:30:00",
+   "prev_id": "PVP_RANKING_ID_56",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_58": {
+   "open_at": "2020-03-16 14:30:00",
+   "close_at": "2020-03-16 14:59:59",
+   "prev_id": "PVP_RANKING_ID_57",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_59": {
+   "open_at": "2020-03-16 14:59:59",
+   "close_at": "2020-03-16 15:29:59",
+   "prev_id": "PVP_RANKING_ID_58",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_60": {
+   "open_at": "2020-03-16 15:29:59",
+   "close_at": "2020-03-16 15:59:59",
+   "prev_id": "PVP_RANKING_ID_59",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_61": {
+   "open_at": "2020-03-16 15:59:59",
+   "close_at": "2020-03-16 16:29:59",
+   "prev_id": "PVP_RANKING_ID_60",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_62": {
+   "open_at": "2020-03-16 16:29:59",
+   "close_at": "2020-03-16 16:59:59",
+   "prev_id": "PVP_RANKING_ID_61",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_63": {
+   "open_at": "2020-03-16 16:59:59",
+   "close_at": "2020-03-16 17:29:59",
+   "prev_id": "PVP_RANKING_ID_62",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_64": {
+   "open_at": "2020-03-16 17:29:59",
+   "close_at": "2020-03-16 17:59:59",
+   "prev_id": "PVP_RANKING_ID_63",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_65": {
+   "open_at": "2020-03-16 17:59:59",
+   "close_at": "2020-03-26 15:00:00",
+   "prev_id": "PVP_RANKING_ID_64",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_66": {
+   "open_at": "2020-03-26 15:00:00",
+   "close_at": "2020-04-02 15:00:00",
+   "prev_id": "PVP_RANKING_ID_65",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_67": {
+   "open_at": "2020-04-02 15:00:00",
+   "close_at": "2020-04-06 00:00:00",
+   "prev_id": "None",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_68": {
+   "open_at": "2020-04-06 00:00:00",
+   "close_at": "2020-04-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_67",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_69": {
+   "open_at": "2020-04-13 00:00:00",
+   "close_at": "2020-04-16 15:00:00",
+   "prev_id": "PVP_RANKING_ID_68",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_70": {
+   "open_at": "2020-04-16 15:00:00",
+   "close_at": "2020-04-20 00:00:00",
+   "prev_id": "None",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_71": {
+   "open_at": "2020-04-20 00:00:00",
+   "close_at": "2020-04-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_70",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_72": {
+   "open_at": "2020-04-27 00:00:00",
+   "close_at": "2020-05-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_71",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_73": {
+   "open_at": "2020-05-04 00:00:00",
+   "close_at": "2020-05-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_72",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_74": {
+   "open_at": "2020-05-11 00:00:00",
+   "close_at": "2020-05-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_73",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_75": {
+   "open_at": "2020-05-18 00:00:00",
+   "close_at": "2020-05-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_74",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_76": {
+   "open_at": "2020-05-25 00:00:00",
+   "close_at": "2020-06-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_75",
+   "pvp_ranking_reward_group": "PVP_RNK_S1",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_77": {
+   "open_at": "2020-06-01 00:00:00",
+   "close_at": "2020-06-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_76",
+   "pvp_ranking_reward_group": "PVP_RNK_S2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_78": {
+   "open_at": "2020-06-08 00:00:00",
+   "close_at": "2020-06-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_77",
+   "pvp_ranking_reward_group": "PVP_RNK_S2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_79": {
+   "open_at": "2020-06-15 00:00:00",
+   "close_at": "2020-06-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_78",
+   "pvp_ranking_reward_group": "PVP_RNK_S2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_80": {
+   "open_at": "2020-06-22 00:00:00",
+   "close_at": "2020-06-29 00:00:00",
+   "prev_id": "PVP_RANKING_ID_79",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_81": {
+   "open_at": "2020-06-29 00:00:00",
+   "close_at": "2020-07-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_80",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_82": {
+   "open_at": "2020-07-06 00:00:00",
+   "close_at": "2020-07-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_81",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_83": {
+   "open_at": "2020-07-13 00:00:00",
+   "close_at": "2020-07-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_82",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_84": {
+   "open_at": "2020-07-20 00:00:00",
+   "close_at": "2020-07-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_83",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_85": {
+   "open_at": "2020-07-27 00:00:00",
+   "close_at": "2020-08-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_84",
+   "pvp_ranking_reward_group": "PVP_RNK_S2_2",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_86": {
+   "open_at": "2020-08-03 00:00:00",
+   "close_at": "2020-08-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_85",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_87": {
+   "open_at": "2020-08-10 00:00:00",
+   "close_at": "2020-08-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_86",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_88": {
+   "open_at": "2020-08-17 00:00:00",
+   "close_at": "2020-08-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_87",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_89": {
+   "open_at": "2020-08-24 00:00:00",
+   "close_at": "2020-08-31 00:00:00",
+   "prev_id": "PVP_RANKING_ID_88",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_90": {
+   "open_at": "2020-08-31 00:00:00",
+   "close_at": "2020-09-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_89",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_91": {
+   "open_at": "2020-09-07 00:00:00",
+   "close_at": "2020-09-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_90",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_92": {
+   "open_at": "2020-09-14 00:00:00",
+   "close_at": "2020-09-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_91",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_93": {
+   "open_at": "2020-09-21 00:00:00",
+   "close_at": "2020-09-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_92",
+   "pvp_ranking_reward_group": "PVP_RNK_S3",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_94": {
+   "open_at": "2020-09-28 00:00:00",
+   "close_at": "2020-10-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_93",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_95": {
+   "open_at": "2020-10-05 00:00:00",
+   "close_at": "2020-10-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_94",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_96": {
+   "open_at": "2020-10-12 00:00:00",
+   "close_at": "2020-10-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_95",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_97": {
+   "open_at": "2020-10-19 00:00:00",
+   "close_at": "2020-10-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_96",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_98": {
+   "open_at": "2020-10-26 00:00:00",
+   "close_at": "2020-11-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_97",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_99": {
+   "open_at": "2020-11-02 00:00:00",
+   "close_at": "2020-11-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_98",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_100": {
+   "open_at": "2020-11-09 00:00:00",
+   "close_at": "2020-11-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_99",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_101": {
+   "open_at": "2020-11-16 00:00:00",
+   "close_at": "2020-11-23 00:00:00",
+   "prev_id": "PVP_RANKING_ID_100",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_102": {
+   "open_at": "2020-11-23 00:00:00",
+   "close_at": "2020-11-30 00:00:00",
+   "prev_id": "PVP_RANKING_ID_101",
+   "pvp_ranking_reward_group": "PVP_RNK_S4",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_103": {
+   "open_at": "2020-11-30 00:00:00",
+   "close_at": "2020-12-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_102",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_104": {
+   "open_at": "2020-12-07 00:00:00",
+   "close_at": "2020-12-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_103",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_105": {
+   "open_at": "2020-12-14 00:00:00",
+   "close_at": "2020-12-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_104",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_106": {
+   "open_at": "2020-12-21 00:00:00",
+   "close_at": "2020-12-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_105",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_107": {
+   "open_at": "2020-12-28 00:00:00",
+   "close_at": "2021-01-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_106",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_108": {
+   "open_at": "2021-01-04 00:00:00",
+   "close_at": "2021-01-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_107",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_109": {
+   "open_at": "2021-01-11 00:00:00",
+   "close_at": "2021-01-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_108",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_110": {
+   "open_at": "2021-01-18 00:00:00",
+   "close_at": "2021-01-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_109",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_111": {
+   "open_at": "2021-01-25 00:00:00",
+   "close_at": "2021-02-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_110",
+   "pvp_ranking_reward_group": "PVP_RNK_S5",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_112": {
+   "open_at": "2021-02-01 00:00:00",
+   "close_at": "2021-02-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_111",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_113": {
+   "open_at": "2021-02-08 00:00:00",
+   "close_at": "2021-02-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_112",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_114": {
+   "open_at": "2021-02-15 00:00:00",
+   "close_at": "2021-02-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_113",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_115": {
+   "open_at": "2021-02-22 00:00:00",
+   "close_at": "2021-03-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_114",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_116": {
+   "open_at": "2021-03-01 00:00:00",
+   "close_at": "2021-03-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_115",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_117": {
+   "open_at": "2021-03-08 00:00:00",
+   "close_at": "2021-03-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_116",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_118": {
+   "open_at": "2021-03-15 00:00:00",
+   "close_at": "2021-03-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_117",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_119": {
+   "open_at": "2021-03-22 00:00:00",
+   "close_at": "2021-03-29 00:00:00",
+   "prev_id": "PVP_RANKING_ID_118",
+   "pvp_ranking_reward_group": "PVP_RNK_S6",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_120": {
+   "open_at": "2021-03-29 00:00:00",
+   "close_at": "2021-04-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_119",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_121": {
+   "open_at": "2021-04-05 00:00:00",
+   "close_at": "2021-04-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_120",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_122": {
+   "open_at": "2021-04-12 00:00:00",
+   "close_at": "2021-04-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_121",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_123": {
+   "open_at": "2021-04-19 00:00:00",
+   "close_at": "2021-04-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_122",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_124": {
+   "open_at": "2021-04-26 00:00:00",
+   "close_at": "2021-05-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_123",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_125": {
+   "open_at": "2021-05-03 00:00:00",
+   "close_at": "2021-05-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_124",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_126": {
+   "open_at": "2021-05-10 00:00:00",
+   "close_at": "2021-05-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_125",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_127": {
+   "open_at": "2021-05-17 00:00:00",
+   "close_at": "2021-05-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_126",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_128": {
+   "open_at": "2021-05-24 00:00:00",
+   "close_at": "2021-05-31 00:00:00",
+   "prev_id": "PVP_RANKING_ID_127",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_129": {
+   "open_at": "2021-05-31 00:00:00",
+   "close_at": "2021-06-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_128",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_130": {
+   "open_at": "2021-06-07 00:00:00",
+   "close_at": "2021-06-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_129",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_131": {
+   "open_at": "2021-06-14 00:00:00",
+   "close_at": "2021-06-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_130",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_132": {
+   "open_at": "2021-06-21 00:00:00",
+   "close_at": "2021-06-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_131",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_133": {
+   "open_at": "2021-06-28 00:00:00",
+   "close_at": "2021-07-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_132",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_134": {
+   "open_at": "2021-07-05 00:00:00",
+   "close_at": "2021-07-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_133",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_135": {
+   "open_at": "2021-07-12 00:00:00",
+   "close_at": "2021-07-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_134",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_136": {
+   "open_at": "2021-07-19 00:00:00",
+   "close_at": "2021-07-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_135",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_137": {
+   "open_at": "2021-07-26 00:00:00",
+   "close_at": "2021-08-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_136",
+   "pvp_ranking_reward_group": "PVP_RNK_S8",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_138": {
+   "open_at": "2021-08-02 00:00:00",
+   "close_at": "2021-08-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_137",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_139": {
+   "open_at": "2021-08-09 00:00:00",
+   "close_at": "2021-08-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_138",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_140": {
+   "open_at": "2021-08-16 00:00:00",
+   "close_at": "2021-08-23 00:00:00",
+   "prev_id": "PVP_RANKING_ID_139",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_141": {
+   "open_at": "2021-08-23 00:00:00",
+   "close_at": "2021-08-30 00:00:00",
+   "prev_id": "PVP_RANKING_ID_140",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_142": {
+   "open_at": "2021-08-30 00:00:00",
+   "close_at": "2021-09-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_141",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_143": {
+   "open_at": "2021-09-06 00:00:00",
+   "close_at": "2021-09-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_142",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_144": {
+   "open_at": "2021-09-13 00:00:00",
+   "close_at": "2021-09-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_143",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_145": {
+   "open_at": "2021-09-20 00:00:00",
+   "close_at": "2021-09-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_144",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_146": {
+   "open_at": "2021-09-27 00:00:00",
+   "close_at": "2021-10-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_145",
+   "pvp_ranking_reward_group": "PVP_RNK_S9",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_147": {
+   "open_at": "2021-10-04 00:00:00",
+   "close_at": "2021-10-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_146",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_148": {
+   "open_at": "2021-10-11 00:00:00",
+   "close_at": "2021-10-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_147",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_149": {
+   "open_at": "2021-10-18 00:00:00",
+   "close_at": "2021-10-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_148",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_150": {
+   "open_at": "2021-10-25 00:00:00",
+   "close_at": "2021-11-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_149",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_151": {
+   "open_at": "2021-11-01 00:00:00",
+   "close_at": "2021-11-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_150",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_152": {
+   "open_at": "2021-11-08 00:00:00",
+   "close_at": "2021-11-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_151",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_153": {
+   "open_at": "2021-11-15 00:00:00",
+   "close_at": "2021-11-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_152",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_154": {
+   "open_at": "2021-11-22 00:00:00",
+   "close_at": "2021-11-29 00:00:00",
+   "prev_id": "PVP_RANKING_ID_153",
+   "pvp_ranking_reward_group": "PVP_RNK_S10",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_155": {
+   "open_at": "2021-11-29 00:00:00",
+   "close_at": "2021-12-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_154",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_156": {
+   "open_at": "2021-12-06 00:00:00",
+   "close_at": "2021-12-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_155",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_157": {
+   "open_at": "2021-12-13 00:00:00",
+   "close_at": "2021-12-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_156",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_158": {
+   "open_at": "2021-12-20 00:00:00",
+   "close_at": "2021-12-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_157",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_159": {
+   "open_at": "2021-12-27 00:00:00",
+   "close_at": "2022-01-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_158",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_160": {
+   "open_at": "2022-01-03 00:00:00",
+   "close_at": "2022-01-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_159",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_161": {
+   "open_at": "2022-01-10 00:00:00",
+   "close_at": "2022-01-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_160",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_162": {
+   "open_at": "2022-01-17 00:00:00",
+   "close_at": "2022-01-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_161",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_163": {
+   "open_at": "2022-01-24 00:00:00",
+   "close_at": "2022-01-31 00:00:00",
+   "prev_id": "PVP_RANKING_ID_162",
+   "pvp_ranking_reward_group": "PVP_RNK_S11",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_164": {
+   "open_at": "2022-01-31 00:00:00",
+   "close_at": "2022-02-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_163",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_165": {
+   "open_at": "2022-02-07 00:00:00",
+   "close_at": "2022-02-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_164",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_166": {
+   "open_at": "2022-02-14 00:00:00",
+   "close_at": "2022-02-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_165",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_167": {
+   "open_at": "2022-02-21 00:00:00",
+   "close_at": "2022-02-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_166",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_168": {
+   "open_at": "2022-02-28 00:00:00",
+   "close_at": "2022-03-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_167",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_169": {
+   "open_at": "2022-03-07 00:00:00",
+   "close_at": "2022-03-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_168",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_170": {
+   "open_at": "2022-03-14 00:00:00",
+   "close_at": "2022-03-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_169",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_171": {
+   "open_at": "2022-03-21 00:00:00",
+   "close_at": "2022-03-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_170",
+   "pvp_ranking_reward_group": "PVP_RNK_S12",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_172": {
+   "open_at": "2022-03-28 00:00:00",
+   "close_at": "2022-04-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_171",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_173": {
+   "open_at": "2022-04-04 00:00:00",
+   "close_at": "2022-04-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_172",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_174": {
+   "open_at": "2022-04-11 00:00:00",
+   "close_at": "2022-04-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_173",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_175": {
+   "open_at": "2022-04-18 00:00:00",
+   "close_at": "2022-04-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_174",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_176": {
+   "open_at": "2022-04-25 00:00:00",
+   "close_at": "2022-05-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_175",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_177": {
+   "open_at": "2022-05-02 00:00:00",
+   "close_at": "2022-05-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_176",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_178": {
+   "open_at": "2022-05-09 00:00:00",
+   "close_at": "2022-05-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_177",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_179": {
+   "open_at": "2022-05-16 00:00:00",
+   "close_at": "2022-05-23 00:00:00",
+   "prev_id": "PVP_RANKING_ID_178",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_180": {
+   "open_at": "2022-05-23 00:00:00",
+   "close_at": "2022-05-30 00:00:00",
+   "prev_id": "PVP_RANKING_ID_179",
+   "pvp_ranking_reward_group": "PVP_RNK_S13",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_181": {
+   "open_at": "2022-05-30 00:00:00",
+   "close_at": "2022-06-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_180",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_182": {
+   "open_at": "2022-06-06 00:00:00",
+   "close_at": "2022-06-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_181",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_183": {
+   "open_at": "2022-06-13 00:00:00",
+   "close_at": "2022-06-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_182",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_184": {
+   "open_at": "2022-06-20 00:00:00",
+   "close_at": "2022-06-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_183",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_185": {
+   "open_at": "2022-06-27 00:00:00",
+   "close_at": "2022-07-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_184",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_186": {
+   "open_at": "2022-07-04 00:00:00",
+   "close_at": "2022-07-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_185",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_187": {
+   "open_at": "2022-07-11 00:00:00",
+   "close_at": "2022-07-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_186",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_188": {
+   "open_at": "2022-07-18 00:00:00",
+   "close_at": "2022-07-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_187",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_189": {
+   "open_at": "2022-07-25 00:00:00",
+   "close_at": "2022-08-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_188",
+   "pvp_ranking_reward_group": "PVP_RNK_S14",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_190": {
+   "open_at": "2022-08-01 00:00:00",
+   "close_at": "2022-08-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_189",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_191": {
+   "open_at": "2022-08-08 00:00:00",
+   "close_at": "2022-08-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_190",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_192": {
+   "open_at": "2022-08-15 00:00:00",
+   "close_at": "2022-08-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_191",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_193": {
+   "open_at": "2022-08-22 00:00:00",
+   "close_at": "2022-08-29 00:00:00",
+   "prev_id": "PVP_RANKING_ID_192",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_194": {
+   "open_at": "2022-08-29 00:00:00",
+   "close_at": "2022-09-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_193",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_195": {
+   "open_at": "2022-09-05 00:00:00",
+   "close_at": "2022-09-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_194",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_196": {
+   "open_at": "2022-09-12 00:00:00",
+   "close_at": "2022-09-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_195",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_197": {
+   "open_at": "2022-09-19 00:00:00",
+   "close_at": "2022-09-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_196",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_198": {
+   "open_at": "2022-09-26 00:00:00",
+   "close_at": "2022-10-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_197",
+   "pvp_ranking_reward_group": "PVP_RNK_S15",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_199": {
+   "open_at": "2022-10-03 00:00:00",
+   "close_at": "2022-10-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_198",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_200": {
+   "open_at": "2022-10-10 00:00:00",
+   "close_at": "2022-10-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_199",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_201": {
+   "open_at": "2022-10-17 00:00:00",
+   "close_at": "2022-10-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_200",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_202": {
+   "open_at": "2022-10-24 00:00:00",
+   "close_at": "2022-10-31 00:00:00",
+   "prev_id": "PVP_RANKING_ID_201",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_203": {
+   "open_at": "2022-10-31 00:00:00",
+   "close_at": "2022-11-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_202",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_204": {
+   "open_at": "2022-11-07 00:00:00",
+   "close_at": "2022-11-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_203",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_205": {
+   "open_at": "2022-11-14 00:00:00",
+   "close_at": "2022-11-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_204",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_206": {
+   "open_at": "2022-11-21 00:00:00",
+   "close_at": "2022-11-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_205",
+   "pvp_ranking_reward_group": "PVP_RNK_S16",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_207": {
+   "open_at": "2022-11-28 00:00:00",
+   "close_at": "2022-12-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_206",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_208": {
+   "open_at": "2022-12-05 00:00:00",
+   "close_at": "2022-12-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_207",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_209": {
+   "open_at": "2022-12-12 00:00:00",
+   "close_at": "2022-12-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_208",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_210": {
+   "open_at": "2022-12-19 00:00:00",
+   "close_at": "2022-12-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_209",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_211": {
+   "open_at": "2022-12-26 00:00:00",
+   "close_at": "2023-01-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_210",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_212": {
+   "open_at": "2023-01-02 00:00:00",
+   "close_at": "2023-01-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_211",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_213": {
+   "open_at": "2023-01-09 00:00:00",
+   "close_at": "2023-01-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_212",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_214": {
+   "open_at": "2023-01-16 00:00:00",
+   "close_at": "2023-01-23 00:00:00",
+   "prev_id": "PVP_RANKING_ID_213",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_215": {
+   "open_at": "2023-01-23 00:00:00",
+   "close_at": "2023-01-30 00:00:00",
+   "prev_id": "PVP_RANKING_ID_214",
+   "pvp_ranking_reward_group": "PVP_RNK_S17",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_216": {
+   "open_at": "2023-01-30 00:00:00",
+   "close_at": "2023-02-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_215",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_217": {
+   "open_at": "2023-02-06 00:00:00",
+   "close_at": "2023-02-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_216",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_218": {
+   "open_at": "2023-02-13 00:00:00",
+   "close_at": "2023-02-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_217",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_219": {
+   "open_at": "2023-02-20 00:00:00",
+   "close_at": "2023-02-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_218",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_220": {
+   "open_at": "2023-02-27 00:00:00",
+   "close_at": "2023-03-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_219",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_221": {
+   "open_at": "2023-03-06 00:00:00",
+   "close_at": "2023-03-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_220",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_222": {
+   "open_at": "2023-03-13 00:00:00",
+   "close_at": "2023-03-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_221",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_223": {
+   "open_at": "2023-03-20 00:00:00",
+   "close_at": "2023-03-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_222",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_224": {
+   "open_at": "2023-03-27 00:00:00",
+   "close_at": "2023-04-03 00:00:00",
+   "prev_id": "PVP_RANKING_ID_223",
+   "pvp_ranking_reward_group": "PVP_RNK_S18",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_225": {
+   "open_at": "2023-04-03 00:00:00",
+   "close_at": "2023-04-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_224",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_226": {
+   "open_at": "2023-04-10 00:00:00",
+   "close_at": "2023-04-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_225",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_227": {
+   "open_at": "2023-04-17 00:00:00",
+   "close_at": "2023-04-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_226",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_228": {
+   "open_at": "2023-04-24 00:00:00",
+   "close_at": "2023-05-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_227",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_001"
+  },
+  "PVP_RANKING_ID_229": {
+   "open_at": "2023-05-01 00:00:00",
+   "close_at": "2023-05-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_228",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_230": {
+   "open_at": "2023-05-08 00:00:00",
+   "close_at": "2023-05-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_229",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_231": {
+   "open_at": "2023-05-15 00:00:00",
+   "close_at": "2023-05-22 00:00:00",
+   "prev_id": "PVP_RANKING_ID_230",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_232": {
+   "open_at": "2023-05-22 00:00:00",
+   "close_at": "2023-05-29 00:00:00",
+   "prev_id": "PVP_RANKING_ID_231",
+   "pvp_ranking_reward_group": "PVP_RNK_S19",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_233": {
+   "open_at": "2023-05-29 00:00:00",
+   "close_at": "2023-06-05 00:00:00",
+   "prev_id": "PVP_RANKING_ID_232",
+   "pvp_ranking_reward_group": "PVP_RNK_S20",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_234": {
+   "open_at": "2023-06-05 00:00:00",
+   "close_at": "2023-06-12 00:00:00",
+   "prev_id": "PVP_RANKING_ID_233",
+   "pvp_ranking_reward_group": "PVP_RNK_S20",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_235": {
+   "open_at": "2023-06-12 00:00:00",
+   "close_at": "2023-06-19 00:00:00",
+   "prev_id": "PVP_RANKING_ID_234",
+   "pvp_ranking_reward_group": "PVP_RNK_S20",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_236": {
+   "open_at": "2023-06-19 00:00:00",
+   "close_at": "2023-06-26 00:00:00",
+   "prev_id": "PVP_RANKING_ID_235",
+   "pvp_ranking_reward_group": "PVP_RNK_S20",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_237": {
+   "open_at": "2023-06-26 00:00:00",
+   "close_at": "2023-06-29 14:00:00",
+   "prev_id": "PVP_RANKING_ID_236",
+   "pvp_ranking_reward_group": "PVP_RNK_S20",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_GCON_UP_002"
+  },
+  "PVP_RANKING_ID_238": {
+   "open_at": "2023-07-03 00:00:00",
+   "close_at": "2023-07-10 00:00:00",
+   "prev_id": "PVP_RANKING_ID_237",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_239": {
+   "open_at": "2023-07-10 00:00:00",
+   "close_at": "2023-07-17 00:00:00",
+   "prev_id": "PVP_RANKING_ID_238",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_240": {
+   "open_at": "2023-07-17 00:00:00",
+   "close_at": "2023-07-24 00:00:00",
+   "prev_id": "PVP_RANKING_ID_239",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_241": {
+   "open_at": "2023-07-24 00:00:00",
+   "close_at": "2023-07-31 00:00:00",
+   "prev_id": "PVP_RANKING_ID_240",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_242": {
+   "open_at": "2023-07-31 00:00:00",
+   "close_at": "2023-08-07 00:00:00",
+   "prev_id": "PVP_RANKING_ID_241",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_243": {
+   "open_at": "2023-08-07 00:00:00",
+   "close_at": "2023-08-14 00:00:00",
+   "prev_id": "PVP_RANKING_ID_242",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_244": {
+   "open_at": "2023-08-14 00:00:00",
+   "close_at": "2023-08-21 00:00:00",
+   "prev_id": "PVP_RANKING_ID_243",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_245": {
+   "open_at": "2023-08-21 00:00:00",
+   "close_at": "2023-08-28 00:00:00",
+   "prev_id": "PVP_RANKING_ID_244",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_246": {
+   "open_at": "2023-08-28 00:00:00",
+   "close_at": "2023-09-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_245",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_247": {
+   "open_at": "2023-09-04 00:00:00",
+   "close_at": "2023-09-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_246",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_248": {
+   "open_at": "2023-09-11 00:00:00",
+   "close_at": "2023-09-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_247",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_249": {
+   "open_at": "2023-09-18 00:00:00",
+   "close_at": "2023-09-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_248",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_250": {
+   "open_at": "2023-09-25 00:00:00",
+   "close_at": "2023-10-02 00:00:00",
+   "prev_id": "PVP_RANKING_ID_249",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_251": {
+   "open_at": "2023-10-02 00:00:00",
+   "close_at": "2023-10-09 00:00:00",
+   "prev_id": "PVP_RANKING_ID_250",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_252": {
+   "open_at": "2023-10-09 00:00:00",
+   "close_at": "2023-10-16 00:00:00",
+   "prev_id": "PVP_RANKING_ID_251",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_253": {
+   "open_at": "2023-10-16 00:00:00",
+   "close_at": "2023-10-23 00:00:00",
+   "prev_id": "PVP_RANKING_ID_252",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_254": {
+   "open_at": "2023-10-23 00:00:00",
+   "close_at": "2023-10-30 00:00:00",
+   "prev_id": "PVP_RANKING_ID_253",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_255": {
+   "open_at": "2023-10-30 00:00:00",
+   "close_at": "2023-11-06 00:00:00",
+   "prev_id": "PVP_RANKING_ID_254",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_256": {
+   "open_at": "2023-11-06 00:00:00",
+   "close_at": "2023-11-13 00:00:00",
+   "prev_id": "PVP_RANKING_ID_255",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_257": {
+   "open_at": "2023-11-13 00:00:00",
+   "close_at": "2023-11-20 00:00:00",
+   "prev_id": "PVP_RANKING_ID_256",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_258": {
+   "open_at": "2023-11-20 00:00:00",
+   "close_at": "2023-11-27 00:00:00",
+   "prev_id": "PVP_RANKING_ID_257",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_259": {
+   "open_at": "2023-11-27 00:00:00",
+   "close_at": "2023-12-04 00:00:00",
+   "prev_id": "PVP_RANKING_ID_258",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_260": {
+   "open_at": "2023-12-04 00:00:00",
+   "close_at": "2023-12-11 00:00:00",
+   "prev_id": "PVP_RANKING_ID_259",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_261": {
+   "open_at": "2023-12-11 00:00:00",
+   "close_at": "2023-12-18 00:00:00",
+   "prev_id": "PVP_RANKING_ID_260",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_262": {
+   "open_at": "2023-12-18 00:00:00",
+   "close_at": "2023-12-25 00:00:00",
+   "prev_id": "PVP_RANKING_ID_261",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_263": {
+   "open_at": "2023-12-25 00:00:00",
+   "close_at": "2024-01-01 00:00:00",
+   "prev_id": "PVP_RANKING_ID_262",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_264": {
+   "open_at": "2024-01-01 00:00:00",
+   "close_at": "2024-01-08 00:00:00",
+   "prev_id": "PVP_RANKING_ID_263",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  },
+  "PVP_RANKING_ID_265": {
+   "open_at": "2024-01-08 00:00:00",
+   "close_at": "2024-01-15 00:00:00",
+   "prev_id": "PVP_RANKING_ID_264",
+   "pvp_ranking_reward_group": "PVP_RNK_S7",
+   "effective_attribute": 4,
+   "banner_id": "T_UI_PVP_B00"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "rowStruct": "PRJMasterEnhancementEvaTableRow",
+ "rows": {
+  "EHC_EVA_01": {
+   "required_level": 1,
+   "item_reinforce_material_id": "ITM_RFM_01",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_1_0002",
+   "level_text_id": "UI_TEXT_18_1_0007"
+  },
+  "EHC_EVA_02": {
+   "required_level": 1,
+   "item_reinforce_material_id": "ITM_RFM_02",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_1_0003",
+   "level_text_id": "UI_TEXT_18_1_0008"
+  },
+  "EHC_EVA_03": {
+   "required_level": 1,
+   "item_reinforce_material_id": "ITM_RFM_03",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_1_0004",
+   "level_text_id": "UI_TEXT_18_1_0009"
+  },
+  "EHC_EVA_04": {
+   "required_level": 1,
+   "item_reinforce_material_id": "ITM_RFM_04",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_1_0005",
+   "level_text_id": "UI_TEXT_18_1_0010"
+  }
+ }
+}

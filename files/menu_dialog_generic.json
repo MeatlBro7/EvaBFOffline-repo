@@ -1,0 +1,579 @@
+{
+ "rowStruct": "PRJMasterDialogGenericTableRow",
+ "rows": {
+  "GEN_1_1_1": {
+   "title": "T_DLG_T_GEN_1_1_1",
+   "body": "T_DLG_B_GEN_1_1_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_1_1_2": {
+   "title": "T_DLG_T_GEN_1_1_2",
+   "body": "T_DLG_B_GEN_1_1_2",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_1_1_3": {
+   "title": "T_DLG_T_GEN_1_1_3",
+   "body": "T_DLG_B_GEN_1_1_3",
+   "left_button": "None",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1-2-1": {
+   "title": "T_DLG_T_GEN_1_2_1",
+   "body": "T_DLG_B_GEN_1_2_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1_3_1": {
+   "title": "T_DLG_T_GEN_1_3_1",
+   "body": "T_DLG_B_GEN_1_3_1",
+   "left_button": "T_DLG_BTN_STORE",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1_8_1": {
+   "title": "T_DLG_T_GEN_1_8_1",
+   "body": "T_DLG_B_GEN_1_8_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1_8_2": {
+   "title": "T_DLG_T_GEN_1_8_1",
+   "body": "T_DLG_B_GEN_1_8_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1_9_1": {
+   "title": "UI_TEXT_1_9_0001",
+   "body": "UI_TEXT_1_9_0002",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_1_10_1": {
+   "title": "T_DLG_T_GEN_1_10_1",
+   "body": "T_DLG_B_GEN_1_10_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_1_13_1": {
+   "title": "T_DLG_T_GEN_1_13_1",
+   "body": "T_DLG_B_GEN_1_13_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_2_1_1": {
+   "title": "T_DLG_T_GEN_2_1_1",
+   "body": "T_DLG_B_GEN_2_1_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_2_3_1": {
+   "title": "T_DLG_T_GEN_2_3_1",
+   "body": "T_DLG_B_GEN_2_3_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_2_3_3",
+   "can_cancel": 1
+  },
+  "GEN_2_3_2": {
+   "title": "T_DLG_T_GEN_2_3_2",
+   "body": "T_DLG_B_GEN_2_3_2",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_2_3_3",
+   "can_cancel": 1
+  },
+  "GEN_2_3_3": {
+   "title": "T_DLG_T_GEN_2_3_3",
+   "body": "T_DLG_B_GEN_2_3_3",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_2_3_3",
+   "can_cancel": 1
+  },
+  "GEN_2_4_1": {
+   "title": "T_DLG_T_GEN_2_4_1",
+   "body": "T_DLG_B_GEN_2_4_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_2_4_2": {
+   "title": "T_DLG_T_GEN_2_4_2",
+   "body": "T_DLG_B_GEN_2_4_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_3_25_1": {
+   "title": "T_DLG_T_GEN_3_25_1",
+   "body": "T_DLG_B_GEN_3_25_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_4_25_1": {
+   "title": "T_DLG_T_GEN_4_25_1",
+   "body": "T_DLG_B_GEN_4_25_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_SHOP",
+   "can_cancel": 1
+  },
+  "GEN_5_1_1": {
+   "title": "T_DLG_T_GEN_5_1_1",
+   "body": "T_DLG_B_GEN_5_1_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 0
+  },
+  "GEN_5_33_1": {
+   "title": "T_DLG_T_GEN_5_33_1",
+   "body": "T_DLG_B_GEN_5_33_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_5_36_1": {
+   "title": "T_DLG_T_GEN_5_36_1",
+   "body": "T_DLG_B_GEN_5_36_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_6_5_1": {
+   "title": "T_DLG_T_GEN_6_5_1",
+   "body": "T_DLG_B_GEN_6_5_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_9_7_1": {
+   "title": "T_DLG_T_GEN_9_7_1",
+   "body": "T_DLG_B_GEN_9_7_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_9_7_2": {
+   "title": "T_DLG_T_GEN_9_7_2",
+   "body": "T_DLG_B_GEN_9_7_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_9_9_1": {
+   "title": "T_DLG_T_GEN_9_9_1",
+   "body": "T_DLG_B_GEN_9_9_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_9_12_1": {
+   "title": "T_DLG_T_GEN_9_12_1",
+   "body": "T_DLG_B_GEN_9_12_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_2_1": {
+   "title": "T_DLG_T_GEN_10_2_1",
+   "body": "T_DLG_B_GEN_10_2_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_PURCHASE",
+   "can_cancel": 1
+  },
+  "GEN_10_10_1": {
+   "title": "T_DLG_T_GEN_10_10_1",
+   "body": "T_DLG_B_GEN_10_10_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_PURCHASE",
+   "can_cancel": 1
+  },
+  "GEN_10_10_2": {
+   "title": "T_DLG_T_GEN_10_10_2",
+   "body": "T_DLG_B_GEN_10_10_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_15_1": {
+   "title": "T_DLG_T_GEN_10_15_1",
+   "body": "T_DLG_B_GEN_10_15_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_16_1": {
+   "title": "T_DLG_T_GEN_10_16_1",
+   "body": "T_DLG_B_GEN_10_16_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_17_1": {
+   "title": "T_DLG_T_GEN_10_17_1",
+   "body": "T_DLG_B_GEN_10_17_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_18_1": {
+   "title": "T_DLG_T_GEN_10_18_1",
+   "body": "T_DLG_B_GEN_10_18_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_18_2": {
+   "title": "T_DLG_T_GEN_10_18_2",
+   "body": "T_DLG_B_GEN_10_18_2",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_10_18_3": {
+   "title": "T_DLG_T_GEN_10_18_3",
+   "body": "T_DLG_B_GEN_10_18_3",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_10_19_1": {
+   "title": "T_DLG_T_GEN_10_19_1",
+   "body": "T_DLG_B_GEN_10_19_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_12_2_1": {
+   "title": "T_DLG_T_GEN_12_2_1",
+   "body": "T_DLG_B_GEN_12_2_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_14_1_1": {
+   "title": "T_DLG_T_GEN_14_1_1",
+   "body": "T_DLG_B_GEN_14_1_1",
+   "left_button": "T_DLG_BTN_CONTACT",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_14_17_1": {
+   "title": "T_DLG_T_GEN_14_17_1",
+   "body": "T_DLG_B_GEN_14_17_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_14_18_1": {
+   "title": "T_DLG_T_GEN_14_18_1",
+   "body": "T_DLG_B_GEN_14_18_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_14_19_1": {
+   "title": "T_DLG_T_GEN_14_19_1",
+   "body": "T_DLG_B_GEN_14_19_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_9_1": {
+   "title": "T_DLG_T_GEN_15_9_1",
+   "body": "T_DLG_B_GEN_15_9_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_DELETE",
+   "can_cancel": 1
+  },
+  "GEN_15_11_1": {
+   "title": "T_DLG_T_GEN_15_11_1",
+   "body": "T_DLG_B_GEN_15_11_1",
+   "left_button": "T_DLG_BTN_RETURN",
+   "right_button": "T_DLG_BTN_CANCELLAITION",
+   "can_cancel": 1
+  },
+  "GEN_15_13_1": {
+   "title": "T_DLG_T_GEN_15_13_1",
+   "body": "T_DLG_B_GEN_15_13_1",
+   "left_button": "T_DLG_BTN_DENIAL",
+   "right_button": "T_DLG_BTN_APPROVAL",
+   "can_cancel": 1
+  },
+  "GEN_15_14_1": {
+   "title": "T_DLG_T_GEN_15_14_1",
+   "body": "T_DLG_B_GEN_15_14_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_17_1": {
+   "title": "T_DLG_T_GEN_15_17_1",
+   "body": "T_DLG_B_GEN_15_17_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_18_1": {
+   "title": "T_DLG_T_GEN_15_18_1",
+   "body": "T_DLG_B_GEN_15_18_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_19_1": {
+   "title": "T_DLG_T_GEN_15_17_1",
+   "body": "T_DLG_B_GEN_15_19_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_53_1": {
+   "title": "T_DLG_T_GEN_15_53_1",
+   "body": "T_DLG_B_GEN_15_53_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_15_54_1": {
+   "title": "T_DLG_T_GEN_15_54_1",
+   "body": "T_DLG_B_GEN_15_54_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_16_3_1": {
+   "title": "T_DLG_T_GEN_16_3_1",
+   "body": "T_DLG_B_GEN_16_3_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_16_3_2": {
+   "title": "T_DLG_T_GEN_16_3_1",
+   "body": "T_DLG_B_GEN_16_3_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_16_5_1": {
+   "title": "T_DLG_T_GEN_16_5_1",
+   "body": "T_DLG_B_GEN_16_5_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_16_5_2": {
+   "title": "T_DLG_T_GEN_16_5_1",
+   "body": "T_DLG_B_GEN_16_5_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_18_15_1": {
+   "title": "T_DLG_T_GEN_18_15_1",
+   "body": "T_DLG_B_GEN_18_15_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_18_15_2": {
+   "title": "T_DLG_T_GEN_18_15_2",
+   "body": "T_DLG_B_GEN_18_15_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_18_15_3": {
+   "title": "T_DLG_T_GEN_18_15_2",
+   "body": "T_DLG_B_GEN_18_15_3",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_18_10_1": {
+   "title": "T_DLG_T_GEN_18_10_1",
+   "body": "T_DLG_B_GEN_18_10_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_19_5_1": {
+   "title": "T_DLG_T_GEN_19_5_1",
+   "body": "T_DLG_B_GEN_19_5_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_19_8_1": {
+   "title": "T_DLG_T_GEN_19_8_1",
+   "body": "T_DLG_B_GEN_19_8_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_20_1_1": {
+   "title": "T_DLG_T_GEN_20_1_1",
+   "body": "T_DLG_B_GEN_20_1_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_20_1_2": {
+   "title": "T_DLG_T_GEN_20_1_2",
+   "body": "T_DLG_B_GEN_20_1_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_21_4_1": {
+   "title": "UI_TEXT_21_4_0001",
+   "body": "UI_TEXT_21_4_0002",
+   "left_button": "UI_TEXT_21_1_0006",
+   "right_button": "UI_TEXT_21_1_0005",
+   "can_cancel": 0
+  },
+  "GEN_21_6_1": {
+   "title": "T_DLG_T_GEN_21_6_1",
+   "body": "T_DLG_B_GEN_21_6_1",
+   "left_button": "T_DLG_BTN_RETURN",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_22_20_1": {
+   "title": "T_DLG_T_GEN_22_20_1",
+   "body": "T_DLG_B_GEN_22_20_1",
+   "left_button": "T_DLG_BTN_DENIAL",
+   "right_button": "T_DLG_BTN_APPROVAL",
+   "can_cancel": 1
+  },
+  "GEN_26_3_1": {
+   "title": "T_DLG_T_GEN_26_3_1",
+   "body": "T_DLG_B_GEN_26_3_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_26_4_1": {
+   "title": "T_DLG_T_GEN_26_4_1",
+   "body": "T_DLG_B_GEN_26_4_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_27_5_1": {
+   "title": "T_DLG_T_GEN_27_5_1",
+   "body": "T_DLG_B_GEN_27_5_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_28_1_1": {
+   "title": "T_DLG_T_GEN_28_1_1",
+   "body": "T_DLG_B_GEN_28_1_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_28_5_1": {
+   "title": "T_DLG_T_GEN_28_5_1",
+   "body": "T_DLG_B_GEN_28_5_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_30_5_1": {
+   "title": "T_DLG_T_GEN_30_5_1",
+   "body": "T_DLG_B_GEN_30_5_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_30_6_1": {
+   "title": "T_DLG_T_GEN_30_6_1",
+   "body": "T_DLG_B_GEN_30_6_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_30_7_1": {
+   "title": "T_DLG_T_GEN_30_7_1",
+   "body": "T_DLG_B_GEN_30_7_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_2_1": {
+   "title": "T_DLG_T_GEN_60_2_1",
+   "body": "T_DLG_B_GEN_60_2_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_2_2": {
+   "title": "T_DLG_T_GEN_60_2_2",
+   "body": "T_DLG_B_GEN_60_2_2",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_3_1": {
+   "title": "T_DLG_T_GEN_60_3_1",
+   "body": "T_DLG_B_GEN_60_3_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_4_1": {
+   "title": "T_DLG_T_GEN_60_4_1",
+   "body": "T_DLG_B_GEN_60_4_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_5_1": {
+   "title": "T_DLG_T_GEN_60_5_1",
+   "body": "T_DLG_B_GEN_60_5_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_6_1": {
+   "title": "T_DLG_T_GEN_60_6_1",
+   "body": "T_DLG_B_GEN_60_6_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_60_7_1": {
+   "title": "T_DLG_T_GEN_60_7_1",
+   "body": "T_DLG_B_GEN_60_7_1",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  },
+  "GEN_70_1_1": {
+   "title": "T_DLG_T_GEN_70_1_1",
+   "body": "T_DLG_B_GEN_70_1_1",
+   "left_button": "T_DLG_BTN_CANCEL",
+   "right_button": "T_DLG_BTN_OK",
+   "can_cancel": 1
+  },
+  "GEN_70_1_2": {
+   "title": "T_DLG_T_GEN_70_1_2",
+   "body": "T_DLG_B_GEN_70_1_2",
+   "left_button": "T_DLG_BTN_OK",
+   "right_button": "None",
+   "can_cancel": 1
+  }
+ }
+}

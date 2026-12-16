@@ -1,0 +1,17 @@
+{
+ "rowStruct": "PRJMasterContainerBattleRewardGradeTableRow",
+ "rows": {
+  "Tutorial": {
+   "release_time": 15
+  },
+  "Bronze": {
+   "release_time": 1
+  },
+  "Silver": {
+   "release_time": 1
+  },
+  "Gold": {
+   "release_time": 1
+  }
+ }
+}

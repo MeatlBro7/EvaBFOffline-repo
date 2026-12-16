@@ -1,0 +1,1165 @@
+{
+ "rowStruct": "PRJMasterMenuFullscreenPopupAssetTableRow",
+ "rows": {
+  "POPUP_PLS_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_056A"
+  },
+  "POPUP_CNT_047": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_049B"
+  },
+  "POPUP_LGB_090": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_053"
+  },
+  "POPUP_IMH_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_052A"
+  },
+  "POPUP_IMH_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_052B"
+  },
+  "POPUP_SEN_004": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_054A"
+  },
+  "POPUP_SEE_004": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_054B"
+  },
+  "POPUP_GSS_005": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_012"
+  },
+  "POPUP_MCS_090": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_054"
+  },
+  "POPUP_BP_090": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_055"
+  },
+  "POPUP_CNT_048": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_011A"
+  },
+  "POPUP_CNT_049": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_041"
+  },
+  "POPUP_CNT_050": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_059"
+  },
+  "POPUP_CNT_051": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_062B"
+  },
+  "POPUP_CNT_052": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_063B"
+  },
+  "POPUP_LGB_095": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_064"
+  },
+  "POPUP_WLN_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_060A"
+  },
+  "POPUP_WLH_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_060B"
+  },
+  "POPUP_KBE_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_065A"
+  },
+  "POPUP_KBE_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_065B"
+  },
+  "POPUP_SEN_005": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_066A"
+  },
+  "POPUP_SEE_005": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_066B"
+  },
+  "POPUP_GSS_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_012"
+  },
+  "POPUP_MCS_095": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_061"
+  },
+  "POPUP_CNT_053": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_067"
+  },
+  "POPUP_CNT_054": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_068"
+  },
+  "POPUP_DOW3_100": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_069"
+  },
+  "POPUP_MCS_100": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_070"
+  },
+  "POPUP_BP_100": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_071"
+  },
+  "POPUP_LGB_096": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_072"
+  },
+  "POPUP_MR6_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_073"
+  },
+  "POPUP_BKA_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_074A"
+  },
+  "POPUP_BKB_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_074B"
+  },
+  "POPUP_SEN_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_075A"
+  },
+  "POPUP_SEE_006": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_075B"
+  },
+  "POPUP_SCD_100": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S100"
+  },
+  "POPUP_CNT_055": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_077"
+  },
+  "POPUP_CNT_056": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_078"
+  },
+  "POPUP_LGB_097": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_076"
+  },
+  "POPUP_EPE_001": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_079"
+  },
+  "POPUP_CNT_058": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_079B"
+  },
+  "POPUP_CNT_057": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_080"
+  },
+  "POPUP_LGB_098": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_082"
+  },
+  "POPUP_LGB_099": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_083"
+  },
+  "POPUP_WLN_007": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_084A"
+  },
+  "POPUP_WLH_007": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_084B"
+  },
+  "POPUP_SEN_007": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_085A"
+  },
+  "POPUP_SEE_007": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_085B"
+  },
+  "POPUP_CNT_059": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_086"
+  },
+  "POPUP_CNT_060": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_087"
+  },
+  "POPUP_CNT_061": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_096"
+  },
+  "POPUP_CNT_062": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_095"
+  },
+  "POPUP_CNT_063": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_090"
+  },
+  "POPUP_CNT_064": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_097"
+  },
+  "POPUP_LGB_100": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_098"
+  },
+  "POPUP_LGB_101": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_089"
+  },
+  "POPUP_KIBO_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_093"
+  },
+  "POPUP_SNKEVA_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_094"
+  },
+  "POPUP_ASKB_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_88A"
+  },
+  "POPUP_ASKB_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_88B"
+  },
+  "POPUP_BP_110": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_099"
+  },
+  "POPUP_PVAE_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_091"
+  },
+  "POPUP_CNT_067": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_104"
+  },
+  "POPUP_CNT_068": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_102"
+  },
+  "POPUP_CNT_069": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_103"
+  },
+  "POPUP_LGB_102": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_092"
+  },
+  "POPUP_SEN_ERR": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_105A"
+  },
+  "POPUP_SEE_ERR": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_105B"
+  },
+  "POPUP_CNT_070": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_106A"
+  },
+  "POPUP_CNT_071": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_115"
+  },
+  "POPUP_CNT_072": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_116"
+  },
+  "POPUP_CNT_073": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_117"
+  },
+  "POPUP_CNT_074": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_120B"
+  },
+  "POPUP_CNT_075": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_123B"
+  },
+  "POPUP_FST_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_113"
+  },
+  "POPUP_CNT_076": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_112"
+  },
+  "POPUP_CNT_077": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_107"
+  },
+  "POPUP_CNT_078": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_108B"
+  },
+  "POPUP_CNT_079": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_109"
+  },
+  "POPUP_CNT_080": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_121B"
+  },
+  "POPUP_CNT_081": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_124B"
+  },
+  "POPUP_LGB_103": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_114"
+  },
+  "POPUP_LGB_104": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_118"
+  },
+  "POPUP_SNKP_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_111"
+  },
+  "POPUP_WLH_RBT": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_110"
+  },
+  "POPUP_100SEN": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_119"
+  },
+  "POPUP_GSS_007": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_CNT_082": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_128"
+  },
+  "POPUP_CNT_083": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_126"
+  },
+  "POPUP_CNT_084": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_127"
+  },
+  "POPUP_CNT_085": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_108B"
+  },
+  "POPUP_CNT_086": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_129B"
+  },
+  "POPUP_CNT_087": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_130C"
+  },
+  "POPUP_LGB_105": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_125"
+  },
+  "POPUP_VAL_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_134A"
+  },
+  "POPUP_VAL_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_134B"
+  },
+  "POPUP_LGB_106": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_118B"
+  },
+  "POPUP_LGB_107": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_076C"
+  },
+  "POPUP_1S_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_GSN_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_135A"
+  },
+  "POPUP_GSN_002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_135B"
+  },
+  "POPUP_GSS_008": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_BP_120": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_131"
+  },
+  "POPUP_PVAE_120": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_133"
+  },
+  "POPUP_SCD_120": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S120"
+  },
+  "POPUP_CNT_088": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_138B"
+  },
+  "POPUP_CNT_089": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_139B"
+  },
+  "POPUP_CNT_090": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_130C_R01"
+  },
+  "POPUP_CNT_091": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_108B"
+  },
+  "POPUP_CNT_092": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_140"
+  },
+  "POPUP_SNKS_001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_136"
+  },
+  "POPUP_WLH_RBT2": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_137"
+  },
+  "POUP_WHI_2022": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_143"
+  },
+  "POPUP_MA_125": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_142A"
+  },
+  "POPUP_MA_125B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_142B"
+  },
+  "POPUP_GSS_009": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_BP_125": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_131B"
+  },
+  "POPUP_SCD_125": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S125"
+  },
+  "POPUP_CNT_1301": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_147B"
+  },
+  "POPUP_CNT_1302": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_157B"
+  },
+  "POPUP_CNT_1303": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_161"
+  },
+  "POPUP_CNT_1304": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_162"
+  },
+  "POPUP_CNT_1305": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_164"
+  },
+  "POPUP_CNT_1306": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_148"
+  },
+  "POPUP_CNT_1307": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_108B"
+  },
+  "POPUP_CNT_1308": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_159"
+  },
+  "POPUP_SET_1301": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_149B"
+  },
+  "POPUP_SET_1302": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_150"
+  },
+  "POPUP_EVT_1301": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_146A"
+  },
+  "POPUP_EVT_1302": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_146B"
+  },
+  "POPUP_EVT_1303": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_156"
+  },
+  "POPUP_EVT_1304": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_163A"
+  },
+  "POPUP_EVT_1305": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_163B"
+  },
+  "POPUP_EVT_1306": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_EVT_1307": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_EVT_1308": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_144"
+  },
+  "POPUP_BP_130": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_154"
+  },
+  "POPUP_ANG_130": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_158"
+  },
+  "POPUP_SCD_130": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S130"
+  },
+  "POPUP_CNT_1309": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_171B"
+  },
+  "POPUP_CNT_1310": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_175B"
+  },
+  "POPUP_CNT_1311": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_130B"
+  },
+  "POPUP_CNT_1312": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_108B"
+  },
+  "POPUP_CNT_1313": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_173"
+  },
+  "POPUP_CNT_1314": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_174"
+  },
+  "POPUP_SET_1303": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_172"
+  },
+  "POPUP_EVT_1309": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1310": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_168A"
+  },
+  "POPUP_EVT_1311": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_168B"
+  },
+  "POPUP_EVT_1312": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_169"
+  },
+  "POPUP_EVT_1313": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_BP_135": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_170"
+  },
+  "POPUP_SCD_135": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S135"
+  },
+  "POPUP_CNT_1401": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_176B"
+  },
+  "POPUP_CNT_1402": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_177B"
+  },
+  "POPUP_CNT_1403": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_178B"
+  },
+  "POPUP_CNT_1404": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_179"
+  },
+  "POPUP_CNT_1405": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_174"
+  },
+  "POPUP_CNT_1406": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_180B"
+  },
+  "POPUP_CNT_1407": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_181B"
+  },
+  "POPUP_BP_140": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_182"
+  },
+  "POPUP_EVT_1401": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_185A"
+  },
+  "POPUP_EVT_1401B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_185B"
+  },
+  "POPUP_EVT_1402": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_186"
+  },
+  "POPUP_EVT_1403": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_187"
+  },
+  "POPUP_EVT_1404": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_ANG_140": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_091"
+  },
+  "POPUP_SCD_140": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S140B"
+  },
+  "POPUP_CNT_1408": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_195B"
+  },
+  "POPUP_CNT_1409": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_196B"
+  },
+  "POPUP_CNT_1410": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_183B"
+  },
+  "POPUP_CNT_1411": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_188B"
+  },
+  "POPUP_CNT_1412": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_199B"
+  },
+  "POPUP_CNT_1413": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_200"
+  },
+  "POPUP_CNT_1414": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_201B"
+  },
+  "POPUP_BP_145": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_188"
+  },
+  "POPUP_EVT_1405": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_192A"
+  },
+  "POPUP_EVT_1405B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_192B"
+  },
+  "POPUP_EVT_1406": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_193B"
+  },
+  "POPUP_EVT_1407": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1408": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_194A"
+  },
+  "POPUP_EVT_1408B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_194B"
+  },
+  "POPUP_EVT_1409": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_SCD_145": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S145"
+  },
+  "POPUP_CNT_1501": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_202B"
+  },
+  "POPUP_CNT_1502": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_203B"
+  },
+  "POPUP_CNT_1503": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_204B"
+  },
+  "POPUP_CNT_1504": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_205B"
+  },
+  "POPUP_CNT_1505": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_206_B"
+  },
+  "POPUP_CNT_1506": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_207B"
+  },
+  "POPUP_SET_1501": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_209B"
+  },
+  "POPUP_EVT_1501": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213A"
+  },
+  "POPUP_EVT_1502": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213B"
+  },
+  "POPUP_EVT_1503": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213"
+  },
+  "POPUP_EVT_1504": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_EVT_1505": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_BP_150": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_210"
+  },
+  "POPUP_ANG_150": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_133"
+  },
+  "POPUP_SCD_150": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S150"
+  },
+  "POPUP_CNT_1507": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_215B"
+  },
+  "POPUP_CNT_1508": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_216B"
+  },
+  "POPUP_CNT_1509": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_217B"
+  },
+  "POPUP_CNT_1510": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_218B"
+  },
+  "POPUP_CNT_1511": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_219"
+  },
+  "POPUP_CNT_1512": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_220B"
+  },
+  "POPUP_EVT_1506": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1507": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_225A"
+  },
+  "POPUP_EVT_1508": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_226A"
+  },
+  "POPUP_EVT_1508B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_226B"
+  },
+  "POPUP_EVT_1509": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_122"
+  },
+  "POPUP_BP_155": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_221"
+  },
+  "POPUP_SCD_155": {
+   "chunkIdx": 1,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_S155"
+  },
+  "POPUP_CNT_1601": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_230B"
+  },
+  "POPUP_CNT_1602": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_232"
+  },
+  "POPUP_CNT_1603": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_228"
+  },
+  "POPUP_CNT_1604": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_231B"
+  },
+  "POPUP_EVT_1601": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213A"
+  },
+  "POPUP_EVT_1601B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213B"
+  },
+  "POPUP_EVT_1602": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_BP_160": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_229"
+  },
+  "POPUP_ANG_160": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_158"
+  },
+  "POPUP_CNT_1605": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_235B"
+  },
+  "POPUP_CNT_1606": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_236B"
+  },
+  "POPUP_CNT_1607": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_237"
+  },
+  "POPUP_CNT_1608": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_238B"
+  },
+  "POPUP_EVT_1603": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1604": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_240A"
+  },
+  "POPUP_EVT_1604B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_240B"
+  },
+  "POPUP_BP_165": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_239"
+  },
+  "POPUP_CNT_1701": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_241B"
+  },
+  "POPUP_CNT_1702": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_242A"
+  },
+  "POPUP_CNT_1703": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_243"
+  },
+  "POPUP_CNT_1704": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_244B"
+  },
+  "POPUP_EVT_1701": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213A"
+  },
+  "POPUP_EVT_1701B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213B"
+  },
+  "POPUP_EVT_1702": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_BP_170": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_245"
+  },
+  "POPUP_ANG_170": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_091"
+  },
+  "POPUP_CNT_1705": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_251B"
+  },
+  "POPUP_CNT_1706": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_248"
+  },
+  "POPUP_CNT_1707": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_249B"
+  },
+  "POPUP_SET_1701": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_253A"
+  },
+  "POPUP_CNT_1708": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_254"
+  },
+  "POPUP_EVT_1703": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1704": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_252A"
+  },
+  "POPUP_BP_175": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_250"
+  },
+  "POPUP_CNT_1801": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_256B"
+  },
+  "POPUP_CNT_1802": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_255A"
+  },
+  "POPUP_CNT_1803": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_257"
+  },
+  "POPUP_CNT_1804": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_249B"
+  },
+  "POPUP_EVT_1801": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213A"
+  },
+  "POPUP_EVT_1801B": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213B"
+  },
+  "POPUP_EVT_1802": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_BP_180": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_258"
+  },
+  "POPUP_ANG_180": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_133"
+  },
+  "POPUP_CNT_1805": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_260B"
+  },
+  "POPUP_CNT_1806": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_259"
+  },
+  "POPUP_CNT_1807": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_261"
+  },
+  "POPUP_CNT_1808": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_244B"
+  },
+  "POPUP_EVT_1803": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1804": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_263A"
+  },
+  "POPUP_BP_185": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_262"
+  },
+  "POPUP_CNT_1901": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_267B"
+  },
+  "POPUP_CNT_1902": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_266"
+  },
+  "POPUP_CNT_1903": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_268"
+  },
+  "POPUP_CNT_1904": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_249B"
+  },
+  "POPUP_CNT_1905": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_254"
+  },
+  "POPUP_CNT_1906": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_254"
+  },
+  "POPUP_CNT_1907": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_254"
+  },
+  "POPUP_SET_1901": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_272A"
+  },
+  "POPUP_SET_1902": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_271A"
+  },
+  "POPUP_EVT_1901": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213A"
+  },
+  "POPUP_EVT_1902": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_213B"
+  },
+  "POPUP_EVT_1903": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_142A"
+  },
+  "POPUP_EVT_1904": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_142B"
+  },
+  "POPUP_EVT_1905": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_153"
+  },
+  "POPUP_BP_190": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_269"
+  },
+  "POPUP_ANG_190": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_158"
+  },
+  "POPUP_CNT_1908": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_276B"
+  },
+  "POPUP_CNT_1909": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_275B"
+  },
+  "POPUP_CNT_1910": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_277"
+  },
+  "POPUP_CNT_1911": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_238B"
+  },
+  "POPUP_CNT_1912": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_254"
+  },
+  "POPUP_EVT_1906": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_132"
+  },
+  "POPUP_EVT_1907": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_279A"
+  },
+  "POPUP_BP_195": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_278"
+  },
+  "POPUP_CNT_2001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_282A"
+  },
+  "POPUP_CNT_2002": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_284A"
+  },
+  "POPUP_EVT_2001": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_287A"
+  },
+  "POPUP_ANG_200": {
+   "chunkIdx": 0,
+   "icon": "/Game/Assets2D/DLC/FullscreenPopup/Texture/T_UI_POP_091"
+  }
+ }
+}

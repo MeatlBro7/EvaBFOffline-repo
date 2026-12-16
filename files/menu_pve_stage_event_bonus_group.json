@@ -1,0 +1,313 @@
+{
+ "rowStruct": "PRJMasterMenuPveStageEventBonusGroupTableRow",
+ "rows": {
+  "0": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_001",
+   "event_bonus_id": "PVE_BONUS_TST01_001"
+  },
+  "1": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_002",
+   "event_bonus_id": "PVE_BONUS_TST01_005"
+  },
+  "2": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_003",
+   "event_bonus_id": "PVE_BONUS_TST01_006"
+  },
+  "3": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_004",
+   "event_bonus_id": "PVE_BONUS_TST01_007"
+  },
+  "4": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_004",
+   "event_bonus_id": "PVE_BONUS_TST01_008"
+  },
+  "5": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_006",
+   "event_bonus_id": "PVE_BONUS_TST01_003"
+  },
+  "6": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_007",
+   "event_bonus_id": "PVE_BONUS_TST01_004"
+  },
+  "7": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_008",
+   "event_bonus_id": "PVE_BONUS_TST01_001"
+  },
+  "8": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_008",
+   "event_bonus_id": "PVE_BONUS_TST01_005"
+  },
+  "9": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_008",
+   "event_bonus_id": "PVE_BONUS_TST01_006"
+  },
+  "10": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_008",
+   "event_bonus_id": "PVE_BONUS_TST01_007"
+  },
+  "11": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_008",
+   "event_bonus_id": "PVE_BONUS_TST01_008"
+  },
+  "12": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_001"
+  },
+  "13": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_002"
+  },
+  "14": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_005"
+  },
+  "15": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_009"
+  },
+  "16": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_006"
+  },
+  "17": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_010"
+  },
+  "18": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_007"
+  },
+  "19": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_011"
+  },
+  "20": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_008"
+  },
+  "21": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_009",
+   "event_bonus_id": "PVE_BONUS_TST01_012"
+  },
+  "22": {
+   "event_bonus_group_id": "PVE_B_GROUP_TST_010",
+   "event_bonus_id": "PVE_BONUS_TST01_013"
+  },
+  "23": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD01_001",
+   "event_bonus_id": "PVE_BONUS_SNJBD01_001"
+  },
+  "24": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD01_001",
+   "event_bonus_id": "PVE_BONUS_SNJBD01_002"
+  },
+  "25": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD01_002",
+   "event_bonus_id": "PVE_BONUS_SNJBD01_003"
+  },
+  "26": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD01_002",
+   "event_bonus_id": "PVE_BONUS_SNJBD01_004"
+  },
+  "27": {
+   "event_bonus_group_id": "PVE_B_GROUP_SUM2021_001",
+   "event_bonus_id": "PVE_BONUS_SUM2021_001"
+  },
+  "28": {
+   "event_bonus_group_id": "PVE_B_GROUP_SUM2021_001",
+   "event_bonus_id": "PVE_BONUS_SUM2021_002"
+  },
+  "29": {
+   "event_bonus_group_id": "PVE_B_GROUP_SUM2021_002",
+   "event_bonus_id": "PVE_BONUS_SUM2021_003"
+  },
+  "30": {
+   "event_bonus_group_id": "PVE_B_GROUP_SUM2021_002",
+   "event_bonus_id": "PVE_BONUS_SUM2021_004"
+  },
+  "31": {
+   "event_bonus_group_id": "PVE_B_GROUP_KWRBD2021_001",
+   "event_bonus_id": "PVE_BONUS_KWRBD2021_001"
+  },
+  "32": {
+   "event_bonus_group_id": "PVE_B_GROUP_KWRBD2021_001",
+   "event_bonus_id": "PVE_BONUS_KWRBD2021_002"
+  },
+  "33": {
+   "event_bonus_group_id": "PVE_B_GROUP_KWRBD2021_002",
+   "event_bonus_id": "PVE_BONUS_KWRBD2021_003"
+  },
+  "34": {
+   "event_bonus_group_id": "PVE_B_GROUP_KWRBD2021_002",
+   "event_bonus_id": "PVE_BONUS_KWRBD2021_004"
+  },
+  "35": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_001",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_001"
+  },
+  "36": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_001",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_002"
+  },
+  "37": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_001",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_003"
+  },
+  "38": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_002",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_004"
+  },
+  "39": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_002",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_005"
+  },
+  "40": {
+   "event_bonus_group_id": "PVE_B_GROUP_AUTUMN2021_002",
+   "event_bonus_id": "PVE_BONUS_AUTUMN2021_006"
+  },
+  "41": {
+   "event_bonus_group_id": "PVE_B_GROUP_ASKBD2021_001",
+   "event_bonus_id": "PVE_BONUS_ASKBD2021_001"
+  },
+  "42": {
+   "event_bonus_group_id": "PVE_B_GROUP_ASKBD2021_001",
+   "event_bonus_id": "PVE_BONUS_ASKBD2021_002"
+  },
+  "43": {
+   "event_bonus_group_id": "PVE_B_GROUP_ASKBD2021_002",
+   "event_bonus_id": "PVE_BONUS_ASKBD2021_003"
+  },
+  "44": {
+   "event_bonus_group_id": "PVE_B_GROUP_ASKBD2021_002",
+   "event_bonus_id": "PVE_BONUS_ASKBD2021_004"
+  },
+  "45": {
+   "event_bonus_group_id": "PVE_B_GROUP_VLT2022_001",
+   "event_bonus_id": "PVE_BONUS_VLT2022_001"
+  },
+  "46": {
+   "event_bonus_group_id": "PVE_B_GROUP_VLT2022_001",
+   "event_bonus_id": "PVE_BONUS_VLT2022_002"
+  },
+  "47": {
+   "event_bonus_group_id": "PVE_B_GROUP_VLT2022_002",
+   "event_bonus_id": "PVE_BONUS_VLT2022_003"
+  },
+  "48": {
+   "event_bonus_group_id": "PVE_B_GROUP_VLT2022_002",
+   "event_bonus_id": "PVE_BONUS_VLT2022_004"
+  },
+  "49": {
+   "event_bonus_group_id": "PVE_B_GROUP_WHD2022_001",
+   "event_bonus_id": "PVE_BONUS_WHD2022_001"
+  },
+  "50": {
+   "event_bonus_group_id": "PVE_B_GROUP_WHD2022_001",
+   "event_bonus_id": "PVE_BONUS_WHD2022_002"
+  },
+  "51": {
+   "event_bonus_group_id": "PVE_B_GROUP_WHD2022_002",
+   "event_bonus_id": "PVE_BONUS_WHD2022_003"
+  },
+  "52": {
+   "event_bonus_group_id": "PVE_B_GROUP_WHD2022_002",
+   "event_bonus_id": "PVE_BONUS_WHD2022_004"
+  },
+  "53": {
+   "event_bonus_group_id": "PVE_B_GROUP_REIBD2022_001",
+   "event_bonus_id": "PVE_BONUS_REIBD2022_001"
+  },
+  "54": {
+   "event_bonus_group_id": "PVE_B_GROUP_REIBD2022_001",
+   "event_bonus_id": "PVE_BONUS_REIBD2022_002"
+  },
+  "55": {
+   "event_bonus_group_id": "PVE_B_GROUP_REIBD2022_002",
+   "event_bonus_id": "PVE_BONUS_REIBD2022_003"
+  },
+  "56": {
+   "event_bonus_group_id": "PVE_B_GROUP_REIBD2022_002",
+   "event_bonus_id": "PVE_BONUS_REIBD2022_004"
+  },
+  "57": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ANVPV2022_001",
+   "event_bonus_id": "PVE_BONUS_2ANVPV2022_001"
+  },
+  "58": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ANVPV2022_001",
+   "event_bonus_id": "PVE_BONUS_2ANVPV2022_002"
+  },
+  "59": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ANVPV2022_002",
+   "event_bonus_id": "PVE_BONUS_2ANVPV2022_003"
+  },
+  "60": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ANVPV2022_002",
+   "event_bonus_id": "PVE_BONUS_2ANVPV2022_004"
+  },
+  "61": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITM_0201_001",
+   "event_bonus_id": "PVE_BONUS_2ITM_0201_001"
+  },
+  "62": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITM_0201_002",
+   "event_bonus_id": "PVE_BONUS_2ITM_0201_002"
+  },
+  "63": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITM_0201_003",
+   "event_bonus_id": "PVE_BONUS_2ITM_0201_003"
+  },
+  "64": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITM_0201_004",
+   "event_bonus_id": "PVE_BONUS_2ITM_0201_004"
+  },
+  "65": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD2022_001",
+   "event_bonus_id": "PVE_BONUS_SNJBD2022_001"
+  },
+  "66": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD2022_001",
+   "event_bonus_id": "PVE_BONUS_SNJBD2022_003"
+  },
+  "67": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD2022_002",
+   "event_bonus_id": "PVE_BONUS_SNJBD2022_002"
+  },
+  "68": {
+   "event_bonus_group_id": "PVE_B_GROUP_SNJBD2022_002",
+   "event_bonus_id": "PVE_BONUS_SNJBD2022_004"
+  },
+  "69": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITEM02_001",
+   "event_bonus_id": "PVE_BONUS_2ITEM02_001"
+  },
+  "70": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITEM02_001",
+   "event_bonus_id": "PVE_BONUS_2ITEM02_002"
+  },
+  "71": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITEM02_002",
+   "event_bonus_id": "PVE_BONUS_2ITEM02_003"
+  },
+  "72": {
+   "event_bonus_group_id": "PVE_B_GROUP_2ITEM02_002",
+   "event_bonus_id": "PVE_BONUS_2ITEM02_004"
+  },
+  "73": {
+   "event_bonus_group_id": "PVE_B_GROUP_KBD2022_001",
+   "event_bonus_id": "PVE_BONUS_KBD2022_001"
+  },
+  "74": {
+   "event_bonus_group_id": "PVE_B_GROUP_KBD2022_001",
+   "event_bonus_id": "PVE_BONUS_KBD2022_002"
+  },
+  "75": {
+   "event_bonus_group_id": "PVE_B_GROUP_KBD2022_002",
+   "event_bonus_id": "PVE_BONUS_KBD2022_003"
+  },
+  "76": {
+   "event_bonus_group_id": "PVE_B_GROUP_KBD2022_002",
+   "event_bonus_id": "PVE_BONUS_KBD2022_004"
+  }
+ }
+}

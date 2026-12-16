@@ -1,0 +1,33 @@
+{
+ "rowStruct": "PRJMasterEnhancementPilotTableRow",
+ "rows": {
+  "EHC_PLT_01": {
+   "required_level": 1,
+   "item_lcl_id": "ITM_LCL_01",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_2_0001",
+   "level_text_id": "UI_TEXT_18_1_0007"
+  },
+  "EHC_PLT_02": {
+   "required_level": 1,
+   "item_lcl_id": "ITM_LCL_02",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_2_0002",
+   "level_text_id": "UI_TEXT_18_1_0008"
+  },
+  "EHC_PLT_03": {
+   "required_level": 1,
+   "item_lcl_id": "ITM_LCL_03",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_2_0003",
+   "level_text_id": "UI_TEXT_18_1_0009"
+  },
+  "EHC_PLT_04": {
+   "required_level": 1,
+   "item_lcl_id": "ITM_LCL_04",
+   "quantity": 1,
+   "name_text_id": "UI_TEXT_18_2_0004",
+   "level_text_id": "UI_TEXT_18_1_0010"
+  }
+ }
+}

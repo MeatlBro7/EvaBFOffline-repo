@@ -1,0 +1,80 @@
+{
+ "rowStruct": "PRJMasterBuildingNervTableRow",
+ "rows": {
+  "0": {
+   "id": "BLD_1_001",
+   "level": 1,
+   "material_owned_max_limit": 2250
+  },
+  "1": {
+   "id": "BLD_1_001",
+   "level": 2,
+   "material_owned_max_limit": 4500
+  },
+  "2": {
+   "id": "BLD_1_001",
+   "level": 3,
+   "material_owned_max_limit": 13500
+  },
+  "3": {
+   "id": "BLD_1_001",
+   "level": 4,
+   "material_owned_max_limit": 27000
+  },
+  "4": {
+   "id": "BLD_1_001",
+   "level": 5,
+   "material_owned_max_limit": 45000
+  },
+  "5": {
+   "id": "BLD_1_001",
+   "level": 6,
+   "material_owned_max_limit": 81000
+  },
+  "6": {
+   "id": "BLD_1_001",
+   "level": 7,
+   "material_owned_max_limit": 126000
+  },
+  "7": {
+   "id": "BLD_1_001",
+   "level": 8,
+   "material_owned_max_limit": 180000
+  },
+  "8": {
+   "id": "BLD_1_001",
+   "level": 9,
+   "material_owned_max_limit": 243000
+  },
+  "9": {
+   "id": "BLD_1_001",
+   "level": 10,
+   "material_owned_max_limit": 315000
+  },
+  "10": {
+   "id": "BLD_1_001",
+   "level": 11,
+   "material_owned_max_limit": 396000
+  },
+  "11": {
+   "id": "BLD_1_001",
+   "level": 12,
+   "material_owned_max_limit": 486000
+  },
+  "12": {
+   "id": "BLD_1_001",
+   "level": 13,
+   "material_owned_max_limit": 585000
+  },
+  "13": {
+   "id": "BLD_1_001",
+   "level": 14,
+   "material_owned_max_limit": 756000
+  },
+  "14": {
+   "id": "BLD_1_001",
+   "level": 15,
+   "material_owned_max_limit": 945000
+  }
+ }
+}

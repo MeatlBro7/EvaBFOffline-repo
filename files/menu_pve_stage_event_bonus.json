@@ -1,0 +1,474 @@
+{
+ "rowStruct": "PRJMasterMenuPveStageEventBonusTableRow",
+ "rows": {
+  "PVE_BONUS_TST01_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_002_B01"
+  },
+  "PVE_BONUS_TST01_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_003_B01"
+  },
+  "PVE_BONUS_TST01_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_004_B01"
+  },
+  "PVE_BONUS_TST01_005": {
+   "condition_type": 2,
+   "parameter1": "EVA_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_005_B01"
+  },
+  "PVE_BONUS_TST01_006": {
+   "condition_type": 3,
+   "parameter1": "CHR_MST_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_006_B01"
+  },
+  "PVE_BONUS_TST01_007": {
+   "condition_type": 4,
+   "parameter1": "WPS_KNF_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_008": {
+   "condition_type": 4,
+   "parameter1": "WPL_HND_001_010",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_009": {
+   "condition_type": 2,
+   "parameter1": "EVA_000_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_010": {
+   "condition_type": 3,
+   "parameter1": "CHR_ASK_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_011": {
+   "condition_type": 4,
+   "parameter1": "WPS_LAN_001_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_012": {
+   "condition_type": 4,
+   "parameter1": "WPL_GLC_001_010",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_001_B01"
+  },
+  "PVE_BONUS_TST01_013": {
+   "condition_type": 2,
+   "parameter1": "EVA_008_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_TST01_009_B01"
+  },
+  "PVE_BONUS_SNJBD01_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD01_001_B01"
+  },
+  "PVE_BONUS_SNJBD01_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD01_002_B01"
+  },
+  "PVE_BONUS_SNJBD01_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD01_003_B01"
+  },
+  "PVE_BONUS_SNJBD01_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD01_004_B01"
+  },
+  "PVE_BONUS_SUM2021_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SUM2021_001_B01"
+  },
+  "PVE_BONUS_SUM2021_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SUM2021_002_B01"
+  },
+  "PVE_BONUS_SUM2021_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SUM2021_003_B01"
+  },
+  "PVE_BONUS_SUM2021_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SUM2021_004_B01"
+  },
+  "PVE_BONUS_KWRBD2021_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KWRBD2021_001_B01"
+  },
+  "PVE_BONUS_KWRBD2021_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KWRBD2021_002_B01"
+  },
+  "PVE_BONUS_KWRBD2021_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KWRBD2021_003_B01"
+  },
+  "PVE_BONUS_KWRBD2021_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KWRBD2021_004_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_001": {
+   "condition_type": 2,
+   "parameter1": "EVA_006_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_001_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_002": {
+   "condition_type": 2,
+   "parameter1": "EVA_008_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_002_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_003": {
+   "condition_type": 2,
+   "parameter1": "EVA_000_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_003_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_004": {
+   "condition_type": 2,
+   "parameter1": "EVA_006_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_004_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_005": {
+   "condition_type": 2,
+   "parameter1": "EVA_008_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_005_B01"
+  },
+  "PVE_BONUS_AUTUMN2021_006": {
+   "condition_type": 2,
+   "parameter1": "EVA_000_004",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_AUTUMN2021_006_B01"
+  },
+  "PVE_BONUS_ASKBD2021_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_ASKBD2021_001_B01"
+  },
+  "PVE_BONUS_ASKBD2021_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_ASKBD2021_002_B01"
+  },
+  "PVE_BONUS_ASKBD2021_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_ASKBD2021_003_B01"
+  },
+  "PVE_BONUS_ASKBD2021_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_ASKBD2021_004_B01"
+  },
+  "PVE_BONUS_VLT2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_VLT2022_001_B01"
+  },
+  "PVE_BONUS_VLT2022_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_VLT2022_002_B01"
+  },
+  "PVE_BONUS_VLT2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_VLT2022_003_B01"
+  },
+  "PVE_BONUS_VLT2022_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_VLT2022_004_B01"
+  },
+  "PVE_BONUS_WHD2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_WHD2022_001_B01"
+  },
+  "PVE_BONUS_WHD2022_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_WHD2022_002_B01"
+  },
+  "PVE_BONUS_WHD2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_ASK_008",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_WHD2022_003_B01"
+  },
+  "PVE_BONUS_WHD2022_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_WHD2022_004_B01"
+  },
+  "PVE_BONUS_REIBD2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_REIBD2022_001_B01"
+  },
+  "PVE_BONUS_REIBD2022_002": {
+   "condition_type": 2,
+   "parameter1": "EVA_009_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_REIBD2022_002_B01"
+  },
+  "PVE_BONUS_REIBD2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_REIBD2022_003_B01"
+  },
+  "PVE_BONUS_REIBD2022_004": {
+   "condition_type": 2,
+   "parameter1": "EVA_009_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_REIBD2022_004_B01"
+  },
+  "PVE_BONUS_2ANVPV2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_012",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ANVPV2022_001_B01"
+  },
+  "PVE_BONUS_2ANVPV2022_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ANVPV2022_002_B01"
+  },
+  "PVE_BONUS_2ANVPV2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_012",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ANVPV2022_003_B01"
+  },
+  "PVE_BONUS_2ANVPV2022_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ANVPV2022_004_B01"
+  },
+  "PVE_BONUS_2ITM_0201_001": {
+   "condition_type": 2,
+   "parameter1": "EVA_002_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITM_0201_001_B01"
+  },
+  "PVE_BONUS_2ITM_0201_002": {
+   "condition_type": 2,
+   "parameter1": "EVA_002_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITM_0201_002_B01"
+  },
+  "PVE_BONUS_2ITM_0201_003": {
+   "condition_type": 2,
+   "parameter1": "EVA_008_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITM_0201_003_B01"
+  },
+  "PVE_BONUS_2ITM_0201_004": {
+   "condition_type": 2,
+   "parameter1": "EVA_008_002",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITM_0201_004_B01"
+  },
+  "PVE_BONUS_SNJBD2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD2022_001_B01"
+  },
+  "PVE_BONUS_SNJBD2022_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_SNJ_011",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD2022_002_B01"
+  },
+  "PVE_BONUS_SNJBD2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD2022_003_B01"
+  },
+  "PVE_BONUS_SNJBD2022_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KTN_005",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_SNJBD2022_004_B01"
+  },
+  "PVE_BONUS_2ITEM02_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITEM02_001_B01"
+  },
+  "PVE_BONUS_2ITEM02_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITEM02_002_B01"
+  },
+  "PVE_BONUS_2ITEM02_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_007",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITEM02_003_B01"
+  },
+  "PVE_BONUS_2ITEM02_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_REI_009",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_2ITEM02_004_B01"
+  },
+  "PVE_BONUS_KBD2022_001": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KBD2022_001_B01"
+  },
+  "PVE_BONUS_KBD2022_002": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KBD2022_002_B01"
+  },
+  "PVE_BONUS_KBD2022_003": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_001",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KBD2022_003_B01"
+  },
+  "PVE_BONUS_KBD2022_004": {
+   "condition_type": 1,
+   "parameter1": "CHR_KWR_003",
+   "parameter2": "None",
+   "parameter3": "None",
+   "reward_id": "REW_PVE_BONUS_KBD2022_004_B01"
+  }
+ }
+}

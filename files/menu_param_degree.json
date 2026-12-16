@@ -1,0 +1,25 @@
+{
+ "rowStruct": "PRJMasterMenuParamDegreeTableRow",
+ "rows": {
+  "UI_DEGREE_VLOW": {
+   "value": 1,
+   "text_id": "UI_TEXT_22_9_0061"
+  },
+  "UI_DEGREE_LOW": {
+   "value": 2,
+   "text_id": "UI_TEXT_22_9_0047"
+  },
+  "UI_DEGREE_MID": {
+   "value": 3,
+   "text_id": "UI_TEXT_22_9_0046"
+  },
+  "UI_DEGREE_HEIGH": {
+   "value": 4,
+   "text_id": "UI_TEXT_22_9_0045"
+  },
+  "UI_DEGREE_VHEIGH": {
+   "value": 5,
+   "text_id": "UI_TEXT_22_9_0060"
+  }
+ }
+}

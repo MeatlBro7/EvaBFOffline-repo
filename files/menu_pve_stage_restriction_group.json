@@ -1,0 +1,93 @@
+{
+ "rowStruct": "PRJMasterMenuPveStageRestrictionGroupTableRow",
+ "rows": {
+  "0": {
+   "id": "TEST_RESTRICTION_GROUP_001",
+   "restriction_id": "TEST_RESTRICTION_RULE_001"
+  },
+  "1": {
+   "id": "TEST_RESTRICTION_GROUP_001",
+   "restriction_id": "TEST_RESTRICTION_RULE_004"
+  },
+  "2": {
+   "id": "TEST_RESTRICTION_GROUP_002",
+   "restriction_id": "TEST_RESTRICTION_RULE_002"
+  },
+  "3": {
+   "id": "TEST_RESTRICTION_GROUP_003",
+   "restriction_id": "TEST_RESTRICTION_RULE_003"
+  },
+  "4": {
+   "id": "TEST_RESTRICTION_GROUP_004",
+   "restriction_id": "TEST_RESTRICTION_RULE_005"
+  },
+  "5": {
+   "id": "TEST_RESTRICTION_GROUP_005",
+   "restriction_id": "TEST_RESTRICTION_RULE_006"
+  },
+  "6": {
+   "id": "TEST_RESTRICTION_GROUP_006",
+   "restriction_id": "TEST_RESTRICTION_RULE_001"
+  },
+  "7": {
+   "id": "TEST_RESTRICTION_GROUP_006",
+   "restriction_id": "TEST_RESTRICTION_RULE_002"
+  },
+  "8": {
+   "id": "TEST_RESTRICTION_GROUP_006",
+   "restriction_id": "TEST_RESTRICTION_RULE_003"
+  },
+  "9": {
+   "id": "TEST_RESTRICTION_GROUP_006",
+   "restriction_id": "TEST_RESTRICTION_RULE_004"
+  },
+  "10": {
+   "id": "TEST_RESTRICTION_GROUP_007",
+   "restriction_id": "TEST_RESTRICTION_RULE_007"
+  },
+  "11": {
+   "id": "PVE_RUE01_RESTRICTION_GROUP_001",
+   "restriction_id": "PVE_RUE01_RESTRICTION_RULE_001"
+  },
+  "12": {
+   "id": "PVE_RUE01_RESTRICTION_GROUP_002",
+   "restriction_id": "PVE_RUE01_RESTRICTION_RULE_002"
+  },
+  "13": {
+   "id": "PVE_RUE01_RESTRICTION_RULE_003",
+   "restriction_id": "PVE_RUE01_RESTRICTION_RULE_003"
+  },
+  "14": {
+   "id": "PVE_RUE01_RESTRICTION_RULE_004",
+   "restriction_id": "PVE_RUE01_RESTRICTION_RULE_004"
+  },
+  "15": {
+   "id": "PVE_RUE01_RESTRICTION_RULE_005",
+   "restriction_id": "PVE_RUE01_RESTRICTION_RULE_005"
+  },
+  "16": {
+   "id": "PVE_PS_RESTRICTION_RULE_001",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_001"
+  },
+  "17": {
+   "id": "PVE_PS_RESTRICTION_RULE_002",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_002"
+  },
+  "18": {
+   "id": "PVE_PS_RESTRICTION_RULE_003",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_003"
+  },
+  "19": {
+   "id": "PVE_PS_RESTRICTION_RULE_004",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_004"
+  },
+  "20": {
+   "id": "PVE_PS_RESTRICTION_RULE_005",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_005"
+  },
+  "21": {
+   "id": "PVE_PS_RESTRICTION_RULE_006",
+   "restriction_id": "PVE_PS_RESTRICTION_RULE_006"
+  }
+ }
+}

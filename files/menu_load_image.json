@@ -1,0 +1,30 @@
+{
+ "rowStruct": "PRJMasterMenuLoadImageTableRow",
+ "rows": {
+  "LDI_000": {
+   "type": 0,
+   "banner_id": "T_UI_PVP_LOBBY001",
+   "image_path": "/Game/Assets2D/MenuCommon/CommonTexture/TextureBG/T_UI_CTB_BG_0000"
+  },
+  "LDI_001": {
+   "type": 0,
+   "banner_id": "T_UI_PVP_LOBBY001",
+   "image_path": "/Game/Assets2D/MenuCommon/CommonTexture/TextureBG/T_UI_CTB_BG_0000"
+  },
+  "LDI_002": {
+   "type": 0,
+   "banner_id": "T_UI_PVP_LOBBY001",
+   "image_path": "/Game/Assets2D/MenuCommon/CommonTexture/TextureBG/T_UI_CTB_BG_0000"
+  },
+  "LDI_003": {
+   "type": 0,
+   "banner_id": "T_UI_PVP_LOBBY001",
+   "image_path": "/Game/Assets2D/MenuCommon/CommonTexture/TextureBG/T_UI_CTB_BG_0000"
+  },
+  "LDI_004": {
+   "type": 0,
+   "banner_id": "T_UI_PVP_LOBBY001",
+   "image_path": "/Game/Assets2D/MenuCommon/CommonTexture/TextureBG/T_UI_CTB_BG_0000"
+  }
+ }
+}

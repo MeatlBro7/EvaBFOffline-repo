@@ -1,0 +1,75 @@
+{
+ "rowStruct": "PRJMasterMenuParamPilotParamCategoryTableRow",
+ "rows": {
+  "UI_PPM_CLS": {
+   "category": 0,
+   "text_id": "UI_TEXT_22_9_0024",
+   "view_type": 0
+  },
+  "UI_PPM_SYC": {
+   "category": 1,
+   "text_id": "UI_TEXT_22_9_0025",
+   "view_type": 2
+  },
+  "UI_PPM_ATHP": {
+   "category": 2,
+   "text_id": "UI_TEXT_22_9_0026",
+   "view_type": 1
+  },
+  "UI_PPM_ATDF": {
+   "category": 3,
+   "text_id": "UI_TEXT_22_9_0027",
+   "view_type": 1
+  },
+  "UI_PPM_MTDF": {
+   "category": 4,
+   "text_id": "UI_TEXT_22_9_0028",
+   "view_type": 1
+  },
+  "UI_PPM_MTST": {
+   "category": 5,
+   "text_id": "UI_TEXT_22_9_0029",
+   "view_type": 1
+  },
+  "UI_PPM_RGAC": {
+   "category": 6,
+   "text_id": "UI_TEXT_22_9_0030",
+   "view_type": 1
+  },
+  "UI_PPM_RGPF": {
+   "category": 7,
+   "text_id": "UI_TEXT_22_9_0031",
+   "view_type": 0
+  },
+  "UI_PPM_STG": {
+   "category": 8,
+   "text_id": "UI_TEXT_22_9_0032",
+   "view_type": 1
+  },
+  "UI_PPM_EXP": {
+   "category": 9,
+   "text_id": "UI_TEXT_22_9_0033",
+   "view_type": 0
+  },
+  "UI_PPM_STM": {
+   "category": 10,
+   "text_id": "UI_TEXT_22_9_0034",
+   "view_type": 1
+  },
+  "UI_PPM_AGL": {
+   "category": 11,
+   "text_id": "UI_TEXT_22_9_0035",
+   "view_type": 0
+  },
+  "UI_PPM_SPATK": {
+   "category": 12,
+   "text_id": "UI_TEXT_22_9_0036",
+   "view_type": 0
+  },
+  "UI_PPM_SPINC": {
+   "category": 13,
+   "text_id": "UI_TEXT_22_9_0049",
+   "view_type": 0
+  }
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "rowStruct": "PRJMasterDialogErrorTableRow",
+ "rows": {
+  "-2": {
+   "title": "T_ERR_T_BTN1_TITLE",
+   "body": "T_ERR_B_BTN1_TITLE",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "BTN1": {
+   "title": "T_ERR_T_BTN1",
+   "body": "T_ERR_B_BTN1",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "BTN1_TITLE": {
+   "title": "T_ERR_T_BTN1_TITLE",
+   "body": "T_ERR_B_BTN1_TITLE",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "BTN1_RETRY": {
+   "title": "T_ERR_T_BTN2_RETRY",
+   "body": "T_ERR_B_BTN2_RETRY",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "BTN2": {
+   "title": "T_ERR_T_BTN2",
+   "body": "T_ERR_B_BTN2",
+   "left_button": "T_ERR_BTN_CANCEL",
+   "right_button": "T_ERR_BTN_OK",
+   "load_title": 0
+  },
+  "BTN2_RETRY": {
+   "title": "T_ERR_T_BTN2_RETRY",
+   "body": "T_ERR_B_BTN2_RETRY",
+   "left_button": "T_ERR_BTN_CANCEL",
+   "right_button": "T_ERR_BTN_OK",
+   "load_title": 0
+  },
+  "TITLE_LOCATER": {
+   "title": "T_ERR_T_TITLE_LOCATER",
+   "body": "T_ERR_B_TITLE_LOCATER",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "TITLE_REGISTER": {
+   "title": "T_ERR_T_TITLE_REGISTER",
+   "body": "T_ERR_B_TITLE_REGISTER",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "TITLE_LOGIN": {
+   "title": "T_ERR_T_TITLE_LOGIN",
+   "body": "T_ERR_B_TITLE_LOGIN",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "TITLE_DLC": {
+   "title": "T_ERR_T_TITLE_DLC",
+   "body": "T_ERR_B_TITLE_DLC",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "10400": {
+   "title": "T_ERR_T_10400",
+   "body": "T_ERR_B_10400",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "10410": {
+   "title": "T_ERR_T_10410",
+   "body": "T_ERR_B_10410",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "10404": {
+   "title": "T_ERR_T_10404",
+   "body": "T_ERR_B_10404",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "10408": {
+   "title": "T_ERR_T_10408",
+   "body": "T_ERR_B_10408",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "10409": {
+   "title": "T_ERR_T_10409",
+   "body": "T_ERR_B_10409",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "30000": {
+   "title": "T_ERR_T_30000",
+   "body": "T_ERR_B_30000",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30001": {
+   "title": "T_ERR_T_30001",
+   "body": "T_ERR_B_30001",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30002": {
+   "title": "T_ERR_T_30002",
+   "body": "T_ERR_B_30002",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30003": {
+   "title": "T_ERR_T_30003",
+   "body": "T_ERR_B_30003",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30004": {
+   "title": "T_ERR_T_30004",
+   "body": "T_ERR_B_30004",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30006": {
+   "title": "T_ERR_T_30006",
+   "body": "T_ERR_B_30006",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30007": {
+   "title": "T_ERR_T_30007",
+   "body": "T_ERR_B_30007",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30008": {
+   "title": "T_ERR_T_30008",
+   "body": "T_ERR_B_30008",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30009": {
+   "title": "T_ERR_T_30009",
+   "body": "T_ERR_B_30009",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30010": {
+   "title": "T_ERR_T_30010",
+   "body": "T_ERR_B_30010",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30011": {
+   "title": "T_ERR_T_30011",
+   "body": "T_ERR_B_30011",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30012": {
+   "title": "T_ERR_T_30012",
+   "body": "T_ERR_B_30012",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "30013": {
+   "title": "T_ERR_T_30013",
+   "body": "T_ERR_B_30013",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "30014": {
+   "title": "T_ERR_T_30014",
+   "body": "T_ERR_B_30014",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40001": {
+   "title": "T_ERR_T_40001",
+   "body": "T_ERR_B_40001",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40002": {
+   "title": "T_ERR_T_40002",
+   "body": "T_ERR_B_40002",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40003": {
+   "title": "T_ERR_T_40003",
+   "body": "T_ERR_B_40003",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40005": {
+   "title": "T_ERR_T_40005",
+   "body": "T_ERR_B_40005",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40006": {
+   "title": "T_ERR_T_40006",
+   "body": "T_ERR_B_40006",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40007": {
+   "title": "T_ERR_T_40007",
+   "body": "T_ERR_B_40007",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40008": {
+   "title": "T_ERR_T_40008",
+   "body": "T_ERR_B_40008",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40009": {
+   "title": "T_ERR_T_40009",
+   "body": "T_ERR_B_40009",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40010": {
+   "title": "T_ERR_T_40010",
+   "body": "T_ERR_B_40010",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40011": {
+   "title": "T_ERR_T_40011",
+   "body": "T_ERR_B_40011",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40012": {
+   "title": "T_ERR_T_40012",
+   "body": "T_ERR_B_40012",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40013": {
+   "title": "T_ERR_T_40013",
+   "body": "T_ERR_B_40013",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40014": {
+   "title": "T_ERR_T_40014",
+   "body": "T_ERR_B_40014",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40017": {
+   "title": "T_ERR_T_40017",
+   "body": "T_ERR_B_40017",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40018": {
+   "title": "T_ERR_T_40018",
+   "body": "T_ERR_B_40018",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40019": {
+   "title": "T_ERR_T_40019",
+   "body": "T_ERR_B_40019",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40020": {
+   "title": "T_ERR_T_40020",
+   "body": "T_ERR_B_40020",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40021": {
+   "title": "T_ERR_T_40021 ",
+   "body": "T_ERR_B_40021 ",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40022": {
+   "title": "T_ERR_T_40022",
+   "body": "T_ERR_B_40022",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40023": {
+   "title": "T_ERR_T_40023",
+   "body": "T_ERR_B_40023",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40024": {
+   "title": "T_ERR_T_40024",
+   "body": "T_ERR_B_40024",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40025": {
+   "title": "T_ERR_T_40025",
+   "body": "T_ERR_B_40025",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "40026": {
+   "title": "T_ERR_T_40026",
+   "body": "T_ERR_B_40026",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "50000": {
+   "title": "T_ERR_T_50000",
+   "body": "T_ERR_B_50000",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 0
+  },
+  "99999": {
+   "title": "T_ERR_T_99999",
+   "body": "T_ERR_B_99999",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  },
+  "30019": {
+   "title": "T_ERR_T_30019",
+   "body": "T_ERR_B_30019",
+   "left_button": "T_ERR_BTN_OK",
+   "right_button": "None",
+   "load_title": 1
+  }
+ }
+}

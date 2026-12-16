@@ -1,0 +1,865 @@
+{
+ "rowStruct": "PRJMasterMenuLoginBonusTableRow",
+ "rows": {
+  "BONUS_LOGIN_BONUS_N1": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_N1",
+   "open_at": "2020-03-18 00:00:00",
+   "close_at": "2037-12-31 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_N1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_NOMAL_V2",
+   "image_chara_id": "T_UI_CHARA_LGB01_V2",
+   "image_title_id": "T_UI_LB_LOGO01_V2",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_BEGINNER_SUPPORT_1": {
+   "name": "TEXT_N_BONUS_BEGINNER_SUPPORT_1",
+   "open_at": "2020-03-18 00:00:00",
+   "close_at": "2020-12-24 14:00:00",
+   "reward_group_id": "BONUS_BEGINNER_SUPPORT_1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BS",
+   "image_chara_id": "T_UI_CHARA_SNJ01",
+   "image_title_id": "T_UI_LB_LOGO03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_BEGINNER_SUPPORT_2": {
+   "name": "TEXT_N_BONUS_BEGINNER_SUPPORT_1",
+   "open_at": "2020-12-12 00:00:00",
+   "close_at": "2037-12-31 23:59:59",
+   "reward_group_id": "BONUS_BEGINNER_SUPPORT_2_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BS",
+   "image_chara_id": "T_UI_CHARA_SNJ01",
+   "image_title_id": "T_UI_LB_LOGO03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_START_DASH_1": {
+   "name": "TEXT_N_BONUS_START_DASH_1",
+   "open_at": "2020-03-18 00:00:00",
+   "close_at": "2020-04-09 23:59:59",
+   "reward_group_id": "BONUS_START_DASH_1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SD",
+   "image_chara_id": "T_UI_CHARA_MAR01",
+   "image_title_id": "T_UI_LB_LOGO02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_START_DASH_2": {
+   "name": "TEXT_N_BONUS_START_DASH_1",
+   "open_at": "2020-04-13 00:00:00",
+   "close_at": "2020-04-23 23:59:59",
+   "reward_group_id": "BONUS_START_DASH_2_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SD",
+   "image_chara_id": "T_UI_CHARA_MAR01",
+   "image_title_id": "T_UI_LB_LOGO02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BD1": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BD1",
+   "open_at": "2020-12-04 00:00:00",
+   "close_at": "2020-12-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BD1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD001",
+   "image_chara_id": "T_UI_CHARA_ASK04",
+   "image_title_id": "T_UI_LB_LOGO_BD001",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BD2": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BD2",
+   "open_at": "2021-03-26 00:00:00",
+   "close_at": "2021-04-08 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BD2_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD002",
+   "image_chara_id": "T_UI_CHARA_REI02",
+   "image_title_id": "T_UI_LB_LOGO_BD002",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BD3": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BD3",
+   "open_at": "2021-05-28 00:00:00",
+   "close_at": "2021-06-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BD3_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD003",
+   "image_chara_id": "T_UI_CHARA_BD03",
+   "image_title_id": "T_UI_LB_LOGO_BD003",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BD4": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BD4",
+   "open_at": "2021-09-03 00:00:00",
+   "close_at": "2021-09-16 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BD4_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD004",
+   "image_chara_id": "T_UI_CHARA_KWR01",
+   "image_title_id": "T_UI_LB_LOGO_BD004",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_ASKBD2021": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_ASKBD2021",
+   "open_at": "2021-12-03 00:00:00",
+   "close_at": "2021-12-16 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_ASKBD2021_GROUP",
+   "image_bg_id": "T_UI_LB_BG_ASKBD2021",
+   "image_chara_id": "T_UI_CHARA_ASKBD2021",
+   "image_title_id": "T_UI_LB_LOGO_ASKBD2021",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_S1": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_S1",
+   "open_at": "2020-08-11 00:00:00",
+   "close_at": "2020-08-17 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_S1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SV",
+   "image_chara_id": "T_UI_CHARA_MST03",
+   "image_title_id": "T_UI_LB_LOGO_SV01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_S2": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_S2",
+   "open_at": "2020-09-18 00:00:00",
+   "close_at": "2020-09-24 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_S2_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SW01",
+   "image_chara_id": "T_UI_CHARA_HTM03",
+   "image_title_id": "T_UI_LB_LOGO_SW01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_S3": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_S3",
+   "open_at": "2020-10-20 00:00:00",
+   "close_at": "2020-10-31 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_S3_GROUP",
+   "image_bg_id": "T_UI_LB_BG_HW01",
+   "image_chara_id": "T_UI_CHARA_ASK06",
+   "image_title_id": "T_UI_LB_LOGO_HW01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_CM01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_CM01",
+   "open_at": "2020-12-18 00:00:00",
+   "close_at": "2020-12-25 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_CM01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CM01",
+   "image_chara_id": "T_UI_CHARA_REI02",
+   "image_title_id": "T_UI_LB_LOGO_CM01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_HNY01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_HNY01",
+   "open_at": "2021-01-01 00:00:00",
+   "close_at": "2021-01-07 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_HNY01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_HNY01",
+   "image_chara_id": "T_UI_CHARA_KTN02",
+   "image_title_id": "T_UI_LB_LOGO_HNY01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_CDL01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_CDL01",
+   "open_at": "2021-01-10 00:00:00",
+   "close_at": "2021-01-23 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_CDL01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CDL01",
+   "image_chara_id": "T_UI_CHARA_CDL01",
+   "image_title_id": "T_UI_LB_LOGO_CDL01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_1STANV": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_1STANV",
+   "open_at": "2021-04-02 00:00:00",
+   "close_at": "2021-04-15 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_1STANV_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CDL01",
+   "image_chara_id": "T_UI_CHARA_CDL01",
+   "image_title_id": "T_UI_LB_LOGO_CDL01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GW01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GW01",
+   "open_at": "2021-04-28 00:00:00",
+   "close_at": "2021-05-12 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GW01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CDL01",
+   "image_chara_id": "T_UI_CHARA_CDL01",
+   "image_title_id": "T_UI_LB_LOGO_CDL01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BMA01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BMA01",
+   "open_at": "2021-05-27 15:00:00",
+   "close_at": "2021-06-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BMA01",
+   "image_chara_id": "T_UI_LB_ASSET_BMA01",
+   "image_title_id": "T_UI_LB_LOGO_BMA01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BMA02": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BMA01",
+   "open_at": "2021-07-09 00:00:00",
+   "close_at": "2021-07-23 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BMA01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BMA01",
+   "image_chara_id": "T_UI_LB_ASSET_BMA01",
+   "image_title_id": "T_UI_LB_LOGO_BMA02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC01",
+   "open_at": "2021-03-24 15:00:00",
+   "close_at": "2021-07-08 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC01",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BC01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_SUM2021": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_S1",
+   "open_at": "2021-07-29 15:00:00",
+   "close_at": "2021-08-12 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_SUM2021_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SV",
+   "image_chara_id": "T_UI_CHARA_MST03",
+   "image_title_id": "T_UI_LB_LOGO_SV02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_1.5ANI": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_1.5ANI",
+   "open_at": "2021-09-30 15:00:00",
+   "close_at": "2021-10-14 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_1.5ANI_GROUP",
+   "image_bg_id": "T_UI_LB_BG_1.5ANI",
+   "image_chara_id": "T_UI_CHARA_1.5ANI",
+   "image_title_id": "T_UI_LB_LOGO_1.5ANI",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI01",
+   "open_at": "2021-10-14 15:00:00",
+   "close_at": "2021-10-28 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_EVA13": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_EVA13",
+   "open_at": "2021-10-28 15:00:00",
+   "close_at": "2021-11-11 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_EVA13_GROUP",
+   "image_bg_id": "T_UI_LB_BG_EVA13",
+   "image_chara_id": "T_UI_CHARA_EVA13",
+   "image_title_id": "T_UI_LB_LOGO_EVA13",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BFC_S10": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BFC_S10",
+   "open_at": "2021-11-18 15:00:00",
+   "close_at": "2021-11-24 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BFC_S10_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BFC_S10",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_BFC_S10",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_EVA001004": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_EVA001004",
+   "open_at": "2021-11-26 00:00:00",
+   "close_at": "2021-12-09 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_EVA001004_GROUP",
+   "image_bg_id": "T_UI_LB_BG_EVA001004",
+   "image_chara_id": "T_UI_CHARA_EVA001004",
+   "image_title_id": "T_UI_LB_LOGO_EVA001004",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_CM02": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_CM02",
+   "open_at": "2021-12-17 00:00:00",
+   "close_at": "2021-12-26 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_CM02_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CM02",
+   "image_chara_id": "T_UI_CHARA_CM02",
+   "image_title_id": "T_UI_LB_LOGO_CM02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI02": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI02",
+   "open_at": "2022-01-07 00:00:00",
+   "close_at": "2022-01-20 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI02_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_1MILLI": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_1MILLI",
+   "open_at": "2022-01-14 00:00:00",
+   "close_at": "2022-01-26 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_1MILLI_GROUP",
+   "image_bg_id": "T_UI_LB_BG_1MILLI",
+   "image_chara_id": "T_UI_CHARA_1MILLI",
+   "image_title_id": "T_UI_LB_LOGO_1MILLI",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_HNY2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_HNY2022",
+   "open_at": "2021-12-23 00:00:00",
+   "close_at": "2022-01-06 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_HNY2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_HNY2022",
+   "image_chara_id": "T_UI_CHARA_HNY2022",
+   "image_title_id": "T_UI_LB_LOGO_HNY2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_1MILLI_2ND": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_1MILLI_2ND",
+   "open_at": "2022-01-28 00:00:00",
+   "close_at": "2022-02-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_1MILLI_2ND_GROUP",
+   "image_bg_id": "T_UI_LB_BG_1MILLI",
+   "image_chara_id": "T_UI_CHARA_1MILLI",
+   "image_title_id": "T_UI_LB_LOGO_1MILLI_2ND",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_VALEN2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_VALEN2022",
+   "open_at": "2022-02-04 00:00:00",
+   "close_at": "2022-02-17 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_VALEN2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_VALEN2022",
+   "image_chara_id": "T_UI_CHARA_VALEN2022",
+   "image_title_id": "T_UI_LB_LOGO_VALEN2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI03": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI03",
+   "open_at": "2022-02-18 00:00:00",
+   "close_at": "2022-03-03 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI03_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI03",
+   "image_chara_id": "T_UI_CHARA_IKUSEI03",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_WHD2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_WHD2022",
+   "open_at": "2022-03-10 15:00:00",
+   "close_at": "2022-03-24 14:00:00",
+   "reward_group_id": "BONUS_LOGIN_BONUS_WHD2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_WHD2022",
+   "image_chara_id": "T_UI_CHARA_WHD2022",
+   "image_title_id": "T_UI_LB_LOGO_WHD2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_2TH_01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_2TH_01",
+   "open_at": "2022-03-04 00:00:00",
+   "close_at": "2022-03-23 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_2TH_01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_2TH_01",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_2TH_01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_REIBD2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_REIBD2022",
+   "open_at": "2022-03-25 00:00:00",
+   "close_at": "2022-04-07 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_REIBD2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_REIBD2022",
+   "image_chara_id": "T_UI_CHARA_REIBD2022",
+   "image_title_id": "T_UI_LB_LOGO_REIBD2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_2ANI_001": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_2ANI_001",
+   "open_at": "2022-03-25 00:00:00",
+   "close_at": "2022-04-07 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_2ANI_001_GROUP",
+   "image_bg_id": "T_UI_LB_BG_2ANI_001",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_2ANI_001",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI04": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI01",
+   "open_at": "2022-04-08 00:00:00",
+   "close_at": "2022-04-21 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI04_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI04",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_2ANI_002": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_2ANI_002",
+   "open_at": "2022-04-22 00:00:00",
+   "close_at": "2022-05-05 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_2ANI_002_GROUP",
+   "image_bg_id": "T_UI_LB_BG_2ANI_001",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_2ANI_001",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI05": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI01",
+   "open_at": "2022-05-12 16:30:00",
+   "close_at": "2022-05-26 14:00:00",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI05_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI05",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GW2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GW2022",
+   "open_at": "2022-04-29 00:00:00",
+   "close_at": "2022-05-12 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GW2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_GW2022",
+   "image_chara_id": "T_UI_CHARA_GW2022",
+   "image_title_id": "T_UI_LB_LOGO_GW2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_SNJBD2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_SNJBD2022",
+   "open_at": "2022-05-27 00:00:00",
+   "close_at": "2022-06-09 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_SNJBD2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD003",
+   "image_chara_id": "T_UI_CHARA_SNJBD2022",
+   "image_title_id": "T_UI_LB_LOGO_SNJBD2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC02": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC02",
+   "open_at": "2022-06-10 00:00:00",
+   "close_at": "2022-06-22 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC02_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC01",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BC02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI07": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI01",
+   "open_at": "2022-06-23 15:00:00",
+   "close_at": "2022-07-07 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI07_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI07",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_TANA2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_TANA2022",
+   "open_at": "2022-07-01 00:00:00",
+   "close_at": "2022-07-21 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_TANA2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_TANA2022",
+   "image_chara_id": "T_UI_CHARA_TANA2022",
+   "image_title_id": "T_UI_LB_LOGO_TANA2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_SUM2022A": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_SUM2022A",
+   "open_at": "2022-07-14 00:00:00",
+   "close_at": "2022-07-27 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_SUM2022A_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SV",
+   "image_chara_id": "T_UI_CHARA_MST03",
+   "image_title_id": "T_UI_LB_LOGO_SUM2022A",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC03": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC03",
+   "open_at": "2022-07-28 15:00:00",
+   "close_at": "2022-08-18 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC03_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BC03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_SUM2022B": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_SUM2022B",
+   "open_at": "2022-08-04 00:00:00",
+   "close_at": "2022-08-24 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_SUM2022B_GROUP",
+   "image_bg_id": "T_UI_LB_BG_SV",
+   "image_chara_id": "T_UI_CHARA_MST03",
+   "image_title_id": "T_UI_LB_LOGO_SUM2022B",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI08": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI08",
+   "open_at": "2022-08-26 00:00:00",
+   "close_at": "2022-09-08 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI08_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI08",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_KBD2022": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_KBD2022",
+   "open_at": "2022-09-01 00:00:00",
+   "close_at": "2022-09-22 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_KBD2022_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BD004",
+   "image_chara_id": "T_UI_CHARA_WHD2022",
+   "image_title_id": "T_UI_LB_LOGO_KBD2022",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_2.5ANI": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_2.5ANI",
+   "open_at": "2022-09-30 00:00:00",
+   "close_at": "2022-10-19 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_2.5ANI_GROUP",
+   "image_bg_id": "T_UI_LB_BG_1.5ANI",
+   "image_chara_id": "T_UI_CHARA_2.5ANI",
+   "image_title_id": "T_UI_LB_LOGO_2.5ANI",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC04": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC04",
+   "open_at": "2022-10-07 00:00:00",
+   "close_at": "2022-10-26 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC04_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC05": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC05",
+   "open_at": "2022-10-28 00:00:00",
+   "close_at": "2022-11-16 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC05_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI09": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI09",
+   "open_at": "2022-11-04 00:00:00",
+   "close_at": "2022-11-23 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI09_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC06": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC06",
+   "open_at": "2022-11-25 00:00:00",
+   "close_at": "2022-12-14 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC06_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI10": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI10",
+   "open_at": "2022-12-01 00:00:00",
+   "close_at": "2022-12-21 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI10_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_HNY2023": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_HNY2023",
+   "open_at": "2022-12-29 00:00:00",
+   "close_at": "2023-01-18 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_HNY2023_GROUP",
+   "image_bg_id": "T_UI_LB_BG_2ANV",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_HNY2023",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC07": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC07",
+   "open_at": "2022-12-23 00:00:00",
+   "close_at": "2023-01-11 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC07_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI11": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI11",
+   "open_at": "2023-01-05 00:00:00",
+   "close_at": "2023-01-25 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI11_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC08": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC08",
+   "open_at": "2023-01-26 15:00:00",
+   "close_at": "2023-02-15 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC08_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI12": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI12",
+   "open_at": "2023-02-02 00:00:00",
+   "close_at": "2023-02-22 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI12_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC09": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC09",
+   "open_at": "2023-02-23 15:00:00",
+   "close_at": "2023-03-15 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC09_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI13": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI13",
+   "open_at": "2023-03-09 00:00:00",
+   "close_at": "2023-03-29 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI13_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_3ANI_001": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_3ANI_001",
+   "open_at": "2023-03-09 00:00:00",
+   "close_at": "2023-03-29 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_3ANI_001_GROUP",
+   "image_bg_id": "T_UI_LB_BG_2ANI_001",
+   "image_chara_id": "T_UI_CHARA_TRANSPARENT01",
+   "image_title_id": "T_UI_LB_LOGO_3ANV01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC10": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC08",
+   "open_at": "2023-03-30 15:00:00",
+   "close_at": "2023-04-19 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC10_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI14": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI12",
+   "open_at": "2023-04-06 00:00:00",
+   "close_at": "2023-04-26 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI14_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_3ANI_002": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_3ANI_002",
+   "open_at": "2023-03-30 15:00:00",
+   "close_at": "2023-04-19 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_3ANI_002_GROUP",
+   "image_bg_id": "T_UI_LB_BG_1MILLI",
+   "image_chara_id": "T_UI_CHARA_1.5ANI",
+   "image_title_id": "T_UI_LB_LOGO_3ANV02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GW2023": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GW2023",
+   "open_at": "2023-04-27 15:00:00",
+   "close_at": "2023-05-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GW2023_GROUP",
+   "image_bg_id": "T_UI_LB_BG_GW2023",
+   "image_chara_id": "T_UI_CHARA_GW2022",
+   "image_title_id": "T_UI_LB_LOGO_GW2023",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_BC11": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_BC11",
+   "open_at": "2023-04-27 15:00:00",
+   "close_at": "2023-05-17 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_BC11_GROUP",
+   "image_bg_id": "T_UI_LB_BG_BC03",
+   "image_chara_id": "T_UI_ASSET_BC01",
+   "image_title_id": "T_UI_LB_LOGO_BCF",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_IKUSEI15": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_IKUSEI15",
+   "open_at": "2023-05-04 00:00:00",
+   "close_at": "2023-05-24 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_IKUSEI15_GROUP",
+   "image_bg_id": "T_UI_LB_BG_IKUSEI01",
+   "image_chara_id": "T_UI_CHARA_IKUSEI01",
+   "image_title_id": "T_UI_LB_LOGO_IKUSEI01_F",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GF01": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GF01",
+   "open_at": "2023-05-25 15:00:00",
+   "close_at": "2023-06-14 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GF01_GROUP",
+   "image_bg_id": "T_UI_LB_BG_GF",
+   "image_chara_id": "T_UI_CHARA_GF01",
+   "image_title_id": "T_UI_LB_LOGO_GF01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GF02": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GF02",
+   "open_at": "2023-06-08 00:00:00",
+   "close_at": "2023-06-28 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GF02_GROUP",
+   "image_bg_id": "T_UI_LB_BG_GF",
+   "image_chara_id": "T_UI_CHARA_GF02",
+   "image_title_id": "T_UI_LB_LOGO_GF02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_GF03": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_GF03",
+   "open_at": "2023-06-23 00:00:00",
+   "close_at": "2023-06-29 14:00:00",
+   "reward_group_id": "BONUS_LOGIN_BONUS_GF03_GROUP",
+   "image_bg_id": "T_UI_LB_BG_GF",
+   "image_chara_id": "T_UI_CHARA_GF03",
+   "image_title_id": "T_UI_LB_LOGO_GF03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP1": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP1",
+   "open_at": "2020-04-30 15:00:00",
+   "close_at": "2020-05-07 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_10",
+   "image_chara_id": "T_UI_CHARA_MST01",
+   "image_title_id": "T_UI_LB_LOGO_UPD01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP2": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP2",
+   "open_at": "2020-05-28 15:00:00",
+   "close_at": "2020-06-05 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP2_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_KTN01",
+   "image_title_id": "T_UI_LB_LOGO_UPD02",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP3": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP3",
+   "open_at": "2020-06-25 15:00:00",
+   "close_at": "2020-07-01 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP3_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_KTN01",
+   "image_title_id": "T_UI_LB_LOGO_UPD03",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP4": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP4",
+   "open_at": "2020-07-30 15:00:00",
+   "close_at": "2020-08-13 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP4_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_KWR01",
+   "image_title_id": "T_UI_LB_LOGO_UPD04",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP5": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP5",
+   "open_at": "2020-08-27 15:00:00",
+   "close_at": "2020-09-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP5_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_KWR01",
+   "image_title_id": "T_UI_LB_LOGO_UPD05",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP6": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP6",
+   "open_at": "2020-09-24 15:00:00",
+   "close_at": "2020-10-08 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP6_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_PPN03",
+   "image_title_id": "T_UI_LB_LOGO_UPD06",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP7": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP7",
+   "open_at": "2020-10-29 15:00:00",
+   "close_at": "2020-11-12 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP7_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_SMR01",
+   "image_title_id": "T_UI_LB_LOGO_UPD07",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP8": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP8",
+   "open_at": "2020-11-26 15:00:00",
+   "close_at": "2020-12-10 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP8_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_KAJ01",
+   "image_title_id": "T_UI_LB_LOGO_UPD08",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP9": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP9",
+   "open_at": "2020-12-24 15:00:00",
+   "close_at": "2021-01-06 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP9_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_MDR01",
+   "image_title_id": "T_UI_LB_LOGO_UPD09",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP10": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP10",
+   "open_at": "2021-01-28 15:00:00",
+   "close_at": "2021-02-11 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP10_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_MAR06",
+   "image_title_id": "T_UI_LB_LOGO_UPD10",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_LOGIN_BONUS_UP11": {
+   "name": "TEXT_N_BONUS_LOGIN_BONUS_UP11",
+   "open_at": "2021-02-25 15:00:00",
+   "close_at": "2021-03-11 23:59:59",
+   "reward_group_id": "BONUS_LOGIN_BONUS_UP11_GROUP",
+   "image_bg_id": "T_UI_LB_BG_20",
+   "image_chara_id": "T_UI_CHARA_HTM05",
+   "image_title_id": "T_UI_LB_LOGO_UPD11",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  },
+  "BONUS_COMEBACK_1": {
+   "name": "TEXT_N_BONUS_COMEBACK_1",
+   "open_at": "2020-07-30 15:00:00",
+   "close_at": "2030-12-31 23:59:59",
+   "reward_group_id": "BONUS_COMEBACK_1_GROUP",
+   "image_bg_id": "T_UI_LB_BG_CB",
+   "image_chara_id": "T_UI_CHARA_KWR02",
+   "image_title_id": "T_UI_LB_LOGO_CB01",
+   "audio_id": "AUDIO_LOGINBONUS_001"
+  }
+ }
+}

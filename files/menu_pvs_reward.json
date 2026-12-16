@@ -1,0 +1,1199 @@
+{
+ "rowStruct": "PRJMasterMenuPvsRewardTableRow",
+ "rows": {
+  "0": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "1": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "2": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "3": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_007_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "4": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_009_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "5": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "6": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "7": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "8": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "9": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_017_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "10": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_019_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "11": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_021_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "12": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_023_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "13": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_025_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "14": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_026_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "15": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_028_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "16": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_029_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "17": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH001_031_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "18": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_001_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "19": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_001_C_REW",
+   "master_item_id": "ITM_LCL_03",
+   "quantity": 2
+  },
+  "20": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_001_C_REW",
+   "master_item_id": "ITM_RFM_03",
+   "quantity": 2
+  },
+  "21": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "22": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "23": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "24": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "25": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_007_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "26": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "27": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "28": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "29": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "30": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_017_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "31": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_018_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "32": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_020_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "33": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_021_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "34": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_023_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "35": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_025_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "36": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_027_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "37": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_028_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "38": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_030_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "39": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_031_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "40": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH002_033_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "41": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_002_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "42": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_002_C_REW",
+   "master_item_id": "ITM_LCL_03",
+   "quantity": 2
+  },
+  "43": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_002_C_REW",
+   "master_item_id": "ITM_RFM_03",
+   "quantity": 2
+  },
+  "44": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "45": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "46": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "47": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "48": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "49": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_009_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "50": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "51": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "52": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "53": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "54": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_016_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "55": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_018_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "56": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_019_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "57": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_020_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "58": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_022_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "59": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_024_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "60": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_026_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "61": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_027_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "62": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_029_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "63": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH003_031_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "64": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_003_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "65": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_003_C_REW",
+   "master_item_id": "ITM_LCL_03",
+   "quantity": 2
+  },
+  "66": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_003_C_REW",
+   "master_item_id": "ITM_RFM_03",
+   "quantity": 2
+  },
+  "67": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "68": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "69": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "70": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "71": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_007_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "72": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_009_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "73": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "74": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "75": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "76": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "77": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_016_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "78": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_018_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "79": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_019_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "80": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_021_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "81": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_023_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "82": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_025_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "83": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_027_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "84": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_028_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "85": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_029_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "86": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH004_030_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "87": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_004_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "88": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_004_C_REW",
+   "master_item_id": "ITM_LCL_03",
+   "quantity": 2
+  },
+  "89": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_004_C_REW",
+   "master_item_id": "ITM_RFM_03",
+   "quantity": 2
+  },
+  "90": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "91": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "92": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "93": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "94": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "95": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "96": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "97": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "98": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "99": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "100": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "101": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_016_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "102": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_017_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "103": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_018_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "104": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_019_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "105": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_020_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "106": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_021_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "107": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_022_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "108": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_024_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "109": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_026_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "110": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH005_028_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "111": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_005_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "112": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_005_C_REW",
+   "master_item_id": "ITM_LCL_04",
+   "quantity": 3
+  },
+  "113": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_005_C_REW",
+   "master_item_id": "ITM_RFM_04",
+   "quantity": 3
+  },
+  "114": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "115": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "116": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "117": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_007_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "118": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "119": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "120": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "121": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "122": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "123": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_016_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "124": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_018_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "125": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_020_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "126": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_021_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "127": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_023_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "128": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_025_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "129": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_026_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "130": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_027_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "131": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_028_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "132": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_029_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "133": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_CH006_030_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "134": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_006_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "135": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_006_C_REW",
+   "master_item_id": "ITM_LCL_04",
+   "quantity": 4
+  },
+  "136": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY01_001_006_C_REW",
+   "master_item_id": "ITM_RFM_04",
+   "quantity": 4
+  },
+  "137": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "138": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "139": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "140": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "141": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "142": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_009_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "143": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "144": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "145": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "146": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH001_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "147": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_001_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "148": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "149": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "150": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "151": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "152": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "153": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "154": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "155": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "156": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH002_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "157": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_002_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "158": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "159": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "160": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "161": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "162": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "163": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "164": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "165": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "166": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH003_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "167": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_003_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "168": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "169": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "170": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "171": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "172": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "173": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "174": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "175": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "176": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH004_014_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "177": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_004_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "178": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "179": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "180": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_004_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "181": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_006_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "182": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "183": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_010_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "184": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "185": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_012_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "186": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH005_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "187": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_005_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  },
+  "188": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_001_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "189": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_002_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "190": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_003_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "191": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_005_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "192": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_007_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "193": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_008_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "194": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_009_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "195": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_011_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "196": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_013_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "197": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "MEM_PVE_PH006_015_REWARD",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 10
+  },
+  "198": {
+   "pvs_reward_id": "None",
+   "reward_group_id": "PVS_STORY02_001_006_C_REW",
+   "master_item_id": "ITM_PIT_GEM_001",
+   "quantity": 100
+  }
+ }
+}

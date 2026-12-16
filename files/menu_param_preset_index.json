@@ -1,0 +1,25 @@
+{
+ "rowStruct": "PRJMasterMenuParamPresetIndexTableRow",
+ "rows": {
+  "PRESET_IDX_01": {
+   "value": 0,
+   "text_id": "UI_TEXT_22_19_0002"
+  },
+  "PRESET_IDX_02": {
+   "value": 1,
+   "text_id": "UI_TEXT_22_19_0003"
+  },
+  "PRESET_IDX_03": {
+   "value": 2,
+   "text_id": "UI_TEXT_22_19_0004"
+  },
+  "PRESET_IDX_04": {
+   "value": 3,
+   "text_id": "UI_TEXT_22_19_0005"
+  },
+  "PRESET_IDX_05": {
+   "value": 4,
+   "text_id": "UI_TEXT_22_19_0006"
+  }
+ }
+}

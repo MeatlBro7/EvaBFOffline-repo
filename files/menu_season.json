@@ -1,0 +1,45 @@
+{
+ "rowStruct": "PRJMasterMenuSeasonTableRow",
+ "rows": {
+  "0": {
+   "first_open_at": "2019-07-11 04:00:00",
+   "second_close_at": "2020-04-02 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "1": {
+   "first_open_at": "2020-04-02 04:00:00",
+   "second_close_at": "2020-05-28 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "2": {
+   "first_open_at": "2020-05-28 04:00:00",
+   "second_close_at": "2020-07-30 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "3": {
+   "first_open_at": "2020-07-30 04:00:00",
+   "second_close_at": "2020-09-24 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "4": {
+   "first_open_at": "2020-09-24 04:00:00",
+   "second_close_at": "2020-11-26 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "5": {
+   "first_open_at": "2020-11-26 04:00:00",
+   "second_close_at": "2021-01-28 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "6": {
+   "first_open_at": "2021-01-28 04:00:00",
+   "second_close_at": "2021-03-25 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  },
+  "7": {
+   "first_open_at": "2021-03-25 04:00:00",
+   "second_close_at": "2021-05-27 04:00:00",
+   "image_path": "/Game/Assets2D/Icon/Pvathumbnail/Bunner/Texture/T_UI_PVA_B00"
+  }
+ }
+}
