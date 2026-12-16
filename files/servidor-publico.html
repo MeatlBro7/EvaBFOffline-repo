@@ -1,0 +1,212 @@
+<title>Servidor público EvaBF</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column, NERV-terminal accents (orange warning tape, monospace labels) */
+:root{
+  --bg:#f6f5f2; --surface:#ffffff; --fg:#1c1b22; --muted:#5d5a66; --line:#dcd8d0;
+  --accent:#d9480f; --accent-soft:#fbe6dc; --ok:#2b8a3e; --warn:#b7791f; --crit:#c92a2a; --code:#efece6;
+  --display:"Saira Condensed","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141318; --surface:#1d1c23; --fg:#ece9f1; --muted:#a7a2b3; --line:#34313d;
+  --accent:#ff7a3d; --accent-soft:#3a2219; --ok:#69db7c; --warn:#f2c14e; --crit:#ff8787; --code:#25232c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141318; --surface:#1d1c23; --fg:#ece9f1; --muted:#a7a2b3; --line:#34313d;
+  --accent:#ff7a3d; --accent-soft:#3a2219; --ok:#69db7c; --warn:#f2c14e; --crit:#ff8787; --code:#25232c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px}
+main{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+header{display:flex;flex-direction:column;gap:10px;border-top:6px solid var(--accent);padding-top:18px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(34px,7vw,52px)/1 var(--display);letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font:700 28px/1.1 var(--display);margin:0 0 12px;text-wrap:balance}
+h3{font:600 17px/1.3 var(--body);margin:18px 0 6px}
+p,li{max-width:66ch}
+p{margin:0 0 12px}
+.lead{font-size:18px;color:var(--muted)}
+section{display:flex;flex-direction:column}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:6px}
+code{font:14px var(--mono);background:var(--code);padding:1px 5px;border-radius:4px}
+pre{font:13.5px/1.55 var(--mono);background:var(--code);padding:14px 16px;border-radius:6px;overflow-x:auto;margin:0 0 14px;border-left:3px solid var(--accent)}
+pre code{background:none;padding:0}
+.note{background:var(--accent-soft);border-left:4px solid var(--accent);padding:12px 16px;border-radius:0 6px 6px 0;margin:4px 0 14px}
+.note p:last-child{margin:0}
+.table-wrap{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pill{display:inline-block;font:500 11.5px/1 var(--mono);padding:4px 7px;border-radius:999px;white-space:nowrap;border:1px solid currentColor}
+.p-crit{color:var(--crit)} .p-warn{color:var(--warn)} .p-ok{color:var(--ok)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps>li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:18px}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;display:grid;place-items:center;
+  font:700 18px/1 var(--display);background:var(--fg);color:var(--bg);border-radius:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}
+.card h3{margin-top:0}
+.card p:last-child{margin:0}
+footer{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+a{color:var(--accent)}
+</style>
+
+<main>
+<header>
+  <span class="eyebrow">EvaBF Revival · infraestructura</span>
+  <h1>Servidor público para Evangelion Battlefields</h1>
+  <p class="lead">Cómo pasar del servidor que hoy corre en una PC (y llega al emulador por <code>adb reverse</code>) a uno al que cualquier jugador pueda conectarse por internet. Escrito el 7 de diciembre de 2026, con el estado actual del proyecto.</p>
+</header>
+
+<section>
+  <h2>Qué significa "online" en este revival</h2>
+  <p>El juego tiene dos tipos de red. La primera es una API REST (HTTP + JSON) con la que el cliente guarda cuentas, progreso, tienda, gacha, Battle Pass, edificios, etc. Esa es la que reconstruimos en Python (<code>re/server</code>), y es lo que se puede publicar ya.</p>
+  <p>La segunda son los combates en tiempo real entre jugadores: Battle Fields (PvP) y Battle Zone / MPvA (raids cooperativas). Esos usaban servidores dedicados de Unreal Engine que no venían con el cliente y no existen en ningún sitio. Hoy esos modos están desactivados o reemplazados (el raid de Ángeles se juega con aliados NPC).</p>
+  <div class="note"><p>Con un servidor público, los jugadores comparten un mismo mundo de cuentas (cada uno con su progreso guardado en el servidor), pero las batallas siguen siendo contra la IA. Recuperar el PvP en tiempo real sería un proyecto aparte y mucho más grande.</p></div>
+</section>
+
+<section>
+  <h2>Cómo encuentra el cliente al servidor</h2>
+  <pre class="mermaid">
+flowchart LR
+  A["Cliente (APK revival)"] -->|"1. GET LocaterUrl/servicelocation"| B["Servidor EvaBF"]
+  B -->|"2. apiServerUrl, assetsUrl, articleUrl"| A
+  A -->|"3. /api/player/login, /api/... "| B
+  </pre>
+  <ul>
+    <li>La única dirección fija está en el OBB de parche: <code>PRJ/Config/DefaultEngine.ini</code> → <code>LocaterUrl=http://127.0.0.1:8770/servicelocation</code>.</li>
+    <li><code>/servicelocation</code> devuelve el resto de URLs. El servidor las arma con la cabecera <code>Host</code> de la petición, así que funcionan solas detrás de un dominio.</li>
+    <li>Para apuntar a un servidor público hay que cambiar esa línea, reconstruir el OBB de parche (<code>bash tools/build_patch.sh</code>) y regenerar la release (<code>python tools/build_release.py</code>).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Dónde alojarlo</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Prueba con amigos: tu PC + túnel</h3>
+      <p>El servidor sigue en la PC y un túnel le da una dirección pública: Cloudflare Tunnel (gratis, da HTTPS) o Tailscale (red privada, solo para quienes invites). No hace falta abrir puertos del router. Sirve para unas pocas personas mientras la PC esté encendida.</p>
+    </div>
+    <div class="card">
+      <h3>Servidor real: un VPS Linux</h3>
+      <p>Cualquier VPS pequeño alcanza para empezar: 1 vCPU, 1 GB de RAM y 10 GB de disco (unos 5 USD/mes en Hetzner, OVH, DigitalOcean o Contabo). Debian o Ubuntu con Python 3.11 o más nuevo. Conviene un dominio propio (por ejemplo <code>api.evabf-revival.net</code>) para poder cambiar de proveedor sin tener que redistribuir el juego.</p>
+    </div>
+  </div>
+  <p>El servidor no usa librerías externas: solo Python estándar y los JSON de <code>re/data/master</code>. Los assets del juego (1,3 GB) van dentro del OBB que instala cada jugador, no en el servidor.</p>
+</section>
+
+<section>
+  <h2>Pasos en un VPS</h2>
+  <ol class="steps">
+    <li>
+      <h3>Copiar el servidor y los datos maestros</h3>
+      <p><code>game.py</code> lee los datos maestros desde <code>../data/master</code>, así que hay que respetar la estructura:</p>
+<pre><code>/opt/evabf/server/        ← re/server (sin data/players.json ni logs/)
+/opt/evabf/data/master/   ← re/data/master  (127 tablas JSON)</code></pre>
+    </li>
+    <li>
+      <h3>Crear el servicio (systemd)</h3>
+      <p>Así el servidor arranca solo y se reinicia si falla. <code>run.sh</code> fija el reloj virtual del juego (<code>EVABF_DATE</code>). En público ya no se usa <code>EVABF_SKIP_TUTORIAL</code>, porque el APK revival trae el tutorial arreglado. Tampoco <code>EVABF_DEV</code>: sin esa variable el servidor arranca en modo producción (admin con token, log corto, errores sin detalles). Las rutas de admin se usan así: <code>curl -H "X-Admin-Token: …" https://api.evabf-revival.net/admin/give/ITM_LCL_01/10</code>.</p>
+<pre><code># /etc/systemd/system/evabf.service
+[Unit]
+Description=EvaBF revival server
+After=network.target
+
+[Service]
+User=evabf
+WorkingDirectory=/opt/evabf/server
+Environment=EVABF_DATE=2023-06-20 03:00
+Environment=EVABF_ADMIN_TOKEN=cambia-esto-por-algo-largo-y-aleatorio
+ExecStart=/bin/bash /opt/evabf/server/run.sh 8770
+Restart=always
+
+[Install]
+WantedBy=multi-user.target</code></pre>
+<pre><code>sudo systemctl enable --now evabf
+journalctl -u evabf -f      # ver el log</code></pre>
+    </li>
+    <li>
+      <h3>Poner un proxy con HTTPS delante (Caddy)</h3>
+      <p>El servidor escucha en el puerto 8770. Caddy lo publica en el 443, consigue el certificado de Let's Encrypt automáticamente y conserva la cabecera <code>Host</code>.</p>
+<pre><code># /etc/caddy/Caddyfile
+api.evabf-revival.net {
+    reverse_proxy 127.0.0.1:8770
+}</code></pre>
+      <div class="note"><p><strong>A probar antes de decidir:</strong> la API ya funciona por HTTP simple (el cliente de Unreal lo acepta). HTTPS además arreglaría las Noticias, porque el WebView de Android bloquea HTTP (<code>ERR_CLEARTEXT_NOT_PERMITTED</code>). El servidor ya devuelve URLs <code>https://</code> cuando Caddy le pasa <code>X-Forwarded-Proto: https</code>; falta comprobar con un dominio real que el cliente acepta el certificado.</p></div>
+    </li>
+    <li>
+      <h3>Apuntar el juego al servidor y generar la release</h3>
+<pre><code># re/patch/pakchunk0_P/PRJ/Config/DefaultEngine.ini
+LocaterUrl=https://api.evabf-revival.net/servicelocation
+
+bash tools/build_patch.sh          # OBB de parche nuevo
+python tools/build_release.py      # APK firmado + XAPK en re/dist</code></pre>
+    </li>
+    <li>
+      <h3>Copias de seguridad</h3>
+      <p>Todo el progreso de los jugadores vive en <code>server/data/evabf.sqlite3</code>. No copies el archivo con el servidor en marcha (está en modo WAL); usa la copia en caliente de SQLite y llévala fuera del VPS al menos una vez al día:</p>
+<pre><code># cron diario
+sqlite3 /opt/evabf/server/data/evabf.sqlite3 ".backup '/opt/evabf/backups/evabf-$(date +%F).sqlite3'"
+# o un volcado legible:
+python3 /opt/evabf/server/storage.py export /opt/evabf/backups/players-$(date +%F).json</code></pre>
+      <p>Para restaurar: parar el servicio, <code>python3 storage.py import copia.json</code> (o reemplazar el .sqlite3) y arrancar.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Atender una transferencia de cuenta</h2>
+  <p>El jugador escribe al equipo (Discord, correo…) con su ID de usuario, que aparece abajo en la pantalla de título del teléfono viejo. Si ya no tiene ese teléfono, verificad la identidad como decida el equipo (nombre del piloto, capturas, etc.).</p>
+<pre><code>curl -H "X-Admin-Token: …" https://api.evabf-revival.net/admin/transfer/&lt;ID-del-jugador&gt;
+→ {"ok": true, "id": "…", "name": "Shimmer", "password": "K7PX2MQ9RT", "expires": "2026-12-14 15:56 UTC"}</code></pre>
+  <ul>
+    <li>La contraseña sirve <strong>una sola vez</strong>, caduca a los 7 días y se bloquea tras 5 intentos fallidos (se puede emitir otra).</li>
+    <li>En el teléfono nuevo: título → データ引継ぎ → 発行されたパスワードで引継ぐ → ID + contraseña.</li>
+    <li>Al completarse, la cuenta pasa al teléfono nuevo y el viejo queda desconectado (sus sesiones se borran y su login da error 401).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Qué hay que cambiar en el servidor antes de abrirlo</h2>
+  <p>El servidor se escribió para un solo jugador en una PC local. Estos puntos están bien para probar, pero no para internet:</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Prioridad</th><th>Problema hoy</th><th>Cambio necesario</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>Las rutas <code>/admin/give</code>, <code>/admin/set</code> y <code>/admin/bp</code> aceptaban a cualquiera y afectaban a <em>todos</em> los jugadores.</td><td>Sin <code>EVABF_DEV=1</code> solo responden con la cabecera <code>X-Admin-Token</code> igual a <code>EVABF_ADMIN_TOKEN</code>; si no hay token configurado, quedan desactivadas.</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>Con solo conocer el ID de jugador (visible en la pantalla de título) se entraba en esa cuenta.</td><td>El login exige además el <code>playerUid</code> o el <code>deviceId</code> de la instalación que creó la cuenta; si no coincide, responde error 401. Las cuentas antiguas adoptan los de su siguiente login.</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td><code>logs/requests.log</code> guardaba cada petición completa, sin límite de tamaño, y los errores devolvían el traceback al cliente.</td><td>En producción: una línea por petición (fecha, IP, método, ruta, estado, tamaño), rotación a <code>requests.log.1</code> al pasar de <code>EVABF_LOG_MAX_MB</code> (20) y "internal error" sin detalles al cliente.</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>Los edificios cobraban lo que decía el cliente, y los "saltar espera" de contenedores y mejoras no se cobraban o usaban la cifra del cliente.</td><td>El servidor calcula los costes con las tablas maestras (monedas, materiales, planos y gemas para lo que falte) y el precio de saltar esperas (gemas por hora restante). La tienda, la tienda de eventos, la evolución y el Battle Pass ya cobraban con precios del servidor.</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>Todos los jugadores en un único JSON que se reescribía entero en cada guardado.</td><td>SQLite (<code>server/data/evabf.sqlite3</code>, modo WAL): una fila por jugador y solo se escribe el jugador de cada petición. El primer arranque importa <code>players.json</code> solo.</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>No existía la transferencia de cuenta (データ引継ぎ).</td><td>Como en el servicio original, soporte emite una contraseña temporal y el jugador la introduce con su ID en el título → データ引継ぎ → 発行されたパスワードで引継ぐ. Ver "Atender una transferencia".</td></tr>
+      <tr><td><span class="pill p-ok">hecho</span></td><td>Sin límite de peticiones.</td><td>Límite por IP (cubeta de fichas: <code>EVABF_RATE</code> 8/s sostenidas, <code>EVABF_BURST</code> 60 de ráfaga; responde 429). Detrás de Caddy usa la IP real de <code>X-Forwarded-For</code>.</td></tr>
+      <tr><td><span class="pill p-ok">decidir</span></td><td>El reloj del juego está congelado en una fecha (20/06/2023). Todos ven siempre los mismos eventos de Ground Zero, Ángeles y tienda.</td><td>Definir un calendario: avanzar la fecha poco a poco o reciclar eventos pasados por temporadas.</td></tr>
+      <tr><td><span class="pill p-ok">aceptar</span></td><td>Las batallas se calculan en el cliente, así que un cliente modificado puede mentir sobre el resultado.</td><td>Sin solución completa. Se puede limitar la recompensa por batalla y por día.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>Distribución</h2>
+  <ul>
+    <li>Los jugadores tienen que <strong>desinstalar el juego original</strong> (la firma es distinta) e instalar el XAPK del revival. Si tenían datos locales del original, no sirven: las cuentas de Mobcast ya no existen.</li>
+    <li>La clave <code>re/dist/evabf-revival.keystore</code> es privada. Todas las versiones futuras se firman con ella para que los jugadores puedan actualizar sin desinstalar. Si se pierde, todos tendrán que reinstalar.</li>
+    <li>El XAPK contiene los archivos originales del juego (código, arte, música), que tienen derechos de autor de sus dueños. Una alternativa más prudente es repartir solo nuestro parche (OBB de parche + <code>libUE4.so</code> parcheado) y un script que lo aplique sobre el APK que cada jugador ya tenga. No es asesoramiento legal; conviene informarse antes de publicar.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Orden de trabajo propuesto</h2>
+  <ol>
+    <li><strong>Equipo:</strong> seguir restaurando las funciones offline (bono de login, producción de edificios, afinidad/mental de los episodios, ranura exacta de armas, noticias).</li>
+    <li><strong>Servidor:</strong> los cambios bloqueantes e importantes de la tabla ya están hechos; falta probar con un túnel entre pocas personas y decidir el calendario de eventos.</li>
+    <li><strong>Hosting:</strong> VPS + dominio + Caddy + copias de seguridad; release con el <code>LocaterUrl</code> público.</li>
+    <li><strong>Traducción:</strong> la tabla <code>DataTables/text</code> ya tiene columnas <code>ja</code> y <code>en</code>. El español se añade en esas mismas filas o en una tabla paralela, y las texturas con texto japonés (banners, logos) se rehacen aparte.</li>
+  </ol>
+</section>
+
+<footer>Fuentes: <code>re/PROGRESO.md</code>, <code>re/server/server.py</code> y <code>re/tools/build_release.py</code> del proyecto. Las rutas y nombres de archivo son los del repositorio de trabajo.</footer>
+</main>
