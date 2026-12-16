@@ -1,0 +1,754 @@
+serverTime: Str
+error: Int
+message: Str
+result: Struct FPRJGameServerRequest_Get_Player_Response_Content
+  playerInfo: Struct FPRJGameServerRequest_Content_PlayerInfo
+    errorCode: Int
+    profile: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    profileDetail: Struct FPRJGameServerRequest_Content_ProfileDetail
+      obtainableExp: Int
+      pveStamina: Int
+      nextPveStaminaRecovery: Int64
+      arenaStamina: Int
+      nextArenaStaminaRecovery: Int64
+      gameClockDay: Int
+      gameClockTime: Int
+      gameClockNext: Int64
+      nextDateChange: Int64
+      maxBattleScore: Int64
+      totalPvpWins: Int
+      continuousLoginDays: Int
+      totalLoginDays: Int
+      tutorialProgress: Int
+      masterPvpId: Name
+      masterPvaId: Name
+      shardMaterializingCriteria: Int
+      pushNotificationEnabled: Bool
+      monthlyTotalPayment: Int
+      isFiveG: Bool
+      update: Bool
+      datetimeNextPveStaminaRecovery: Struct FDateTime
+      datetimeNextArenaStaminaRecovery: Struct FDateTime
+      datetimeGameClockNext: Struct FDateTime
+      datetimeNextDateChange: Struct FDateTime
+      datetimeEndofDay: Struct FDateTime
+    currencies: Struct FPRJGameServerRequest_Content_Currencies
+      coin: Int
+      freeCoin: Int
+      purchasedCoin: Int
+      freeGem: Int
+      purchasedGem: Int
+      medal: Int
+      arm: Int
+      update: Bool
+    battlePass: Struct FPRJGameServerRequest_Content_BattlePass
+      masterBattlePassId: Name
+      currentPoint: Int
+      isElite: Bool
+      receivedItemsFree: Name
+      receivedItemsFree: Array
+      receivedItemsElite: Name
+      receivedItemsElite: Array
+      update: Bool
+    battlePassDailyMissions: Struct FPRJGameServerRequest_Content_BattlePassMission
+      missionId: Name
+      type: Int
+      progress: Int
+      targetValue: Int
+      isCompleted: Bool
+    battlePassDailyMissions: Array
+    battlePassWeeklyMissions: Struct FPRJGameServerRequest_Content_BattlePassMission
+      missionId: Name
+      type: Int
+      progress: Int
+      targetValue: Int
+      isCompleted: Bool
+    battlePassWeeklyMissions: Array
+    pvpRank: Struct FPRJGameServerRequest_Content_Rank
+      rank: Int
+      score: Int64
+      update: Bool
+    pvaRank: Struct FPRJGameServerRequest_Content_Rank
+      rank: Int
+      score: Int64
+      update: Bool
+    mPvaRank: Struct FPRJGameServerRequest_Content_Rank
+      rank: Int
+      score: Int64
+      update: Bool
+    mPvaDailyRank: Struct FPRJGameServerRequest_Content_Rank
+      rank: Int
+      score: Int64
+      update: Bool
+    shopItems: Struct FPRJGameServerRequest_Content_ShopItem
+      masterShopItemId: Name
+      cost: Int
+      remainingBuyableCount: Int
+      endsAt: Int64
+      deleted: Bool
+      datetimeEndsAt: Struct FDateTime
+      masterItemId: Name
+      order: Int
+    shopItems: Array
+    eventshopItems: Struct FPRJGameServerRequest_Content_EventShopItem
+      masterEventShopItemId: Name
+      masterEventShopTabId: Name
+      masterItemId: Name
+      itemNum: Int
+      cost: Int
+      remainingBuyableCount: Int
+    eventshopItems: Array
+    buildings: Struct FPRJGameServerRequest_Content_Building
+      masterBuildingBaseId: Name
+      level: Int
+      constructionEndAt: Int64
+      isConstructing: Bool
+      deleted: Bool
+      production: Struct FPRJGameServerRequest_Content_BuildingProduction
+        storedItems: Struct FPRJGameServerRequest_Content_BuildingProductionItem
+          masterItemId: Name
+          quantity: Int
+          productionUnit: Int
+        storedItems: Array
+        lastCollectResourceAt: Int64
+        maxLimit: Int
+        datetimelastCollectResourceAt: Struct FDateTime
+      datetimeEndsAt: Struct FDateTime
+      building_skip_require_gem: Int
+    buildings: Array
+    presets: Struct FPRJGameServerRequest_Content_Preset
+      presetSlotNumber: Int
+      masterItemEvaId0: Name
+      masterItemPilotId0: Name
+      masterItemEvaId1: Name
+      masterItemPilotId1: Name
+      masterItemSupportCharaIds: Name
+      masterItemSupportCharaIds: Array
+      deleted: Bool
+      totalCombatPower: Int
+    presets: Array
+    pvaPreset: Struct FPRJGameServerRequest_Content_PvaPreset
+      masterItemEvaId: Name
+      masterItemPilotId: Name
+      masterItemSupportCharaIds: Name
+      masterItemSupportCharaIds: Array
+      update: Bool
+      totalCombatPower: Int
+    mpvaPreset: Struct FPRJGameServerRequest_Content_MpvaPreset
+      masterItemEvaId: Name
+      masterItemPilotId: Name
+      masterItemSupportCharaIds: Name
+      masterItemSupportCharaIds: Array
+      update: Bool
+      totalCombatPower: Int
+    evas: Struct FPRJGameServerRequest_Content_Eva
+      masterItemEvaId: Name
+      exp: Int
+      rank: Int
+      nextRankShard: Int
+      nextRankCoin: Int
+      masterTacticalSetId: Name
+      gearIds: Int
+      gearIds: Array
+      weaponIds: Int
+      weaponIds: Array
+      level: Int
+      expCriterias: Int
+      expCriterias: Array
+      deleted: Bool
+      ingameParameters: Struct FPRJGameServerRequest_Content_Eva_State
+        hp: Int
+        shotPerformance: Int
+        combatPerformance: Int
+        defence: Int
+        supportIncreaseOnAttacked: Int
+        specialParameter1: Name
+      nextRankIngameParameters: Struct FPRJGameServerRequest_Content_Eva_State
+        hp: Int
+        shotPerformance: Int
+        combatPerformance: Int
+        defence: Int
+        supportIncreaseOnAttacked: Int
+        specialParameter1: Name
+      toyLink: Bool
+    evas: Array
+    pilots: Struct FPRJGameServerRequest_Content_Pilot
+      masterItemPilotId: Name
+      exp: Int
+      level: Int
+      expCriterias: Int
+      expCriterias: Array
+      rank: Int
+      nextRankShard: Int
+      nextRankCoin: Int
+      synchronizedRate: Int
+      affections: Struct FPRJGameServerRequest_Content_Pilot_Affection
+        masterItemSupportCharaId: Name
+        exp: Int
+        level: Int
+        expCriterias: Int
+        expCriterias: Array
+      affections: Array
+      mentalStates: Struct FPRJGameServerRequest_Content_Pilot_MentalStates
+        masterItemId: Name
+        value: Int
+      mentalStates: Array
+      deleted: Bool
+      ingameParameters: Struct FPRJGameServerRequest_Content_Pilot_State
+        attribute: Int
+        atHp: Int
+        atDefence: Int
+        mentalDefence: Int
+        mentalStrength: Int
+        rangeAccuracy: Int
+        rangeProficiency: Int
+        strength: Int
+        explosiveness: Int
+        stamina: Int
+        agility: Int
+        supportIncreaseOnAttacked: Int
+        rangeSuperAttackStrength: Float
+        closeSuperAttackStrength: Float
+        otherSuperAttackStrength: Float
+        activity: Int
+        support_limit: Int
+        synchronizedRate: Int
+        specialParameter1: Name
+      nextRankIngameParameters: Struct FPRJGameServerRequest_Content_Pilot_State
+        attribute: Int
+        atHp: Int
+        atDefence: Int
+        mentalDefence: Int
+        mentalStrength: Int
+        rangeAccuracy: Int
+        rangeProficiency: Int
+        strength: Int
+        explosiveness: Int
+        stamina: Int
+        agility: Int
+        supportIncreaseOnAttacked: Int
+        rangeSuperAttackStrength: Float
+        closeSuperAttackStrength: Float
+        otherSuperAttackStrength: Float
+        activity: Int
+        support_limit: Int
+        synchronizedRate: Int
+        specialParameter1: Name
+      mentalDiffParameters: Struct FPRJGameServerRequest_Content_Pilot_State
+        attribute: Int
+        atHp: Int
+        atDefence: Int
+        mentalDefence: Int
+        mentalStrength: Int
+        rangeAccuracy: Int
+        rangeProficiency: Int
+        strength: Int
+        explosiveness: Int
+        stamina: Int
+        agility: Int
+        supportIncreaseOnAttacked: Int
+        rangeSuperAttackStrength: Float
+        closeSuperAttackStrength: Float
+        otherSuperAttackStrength: Float
+        activity: Int
+        support_limit: Int
+        synchronizedRate: Int
+        specialParameter1: Name
+      ingameParameterBonus: Struct FPRJGameServerRequest_Content_Pilot_State
+        attribute: Int
+        atHp: Int
+        atDefence: Int
+        mentalDefence: Int
+        mentalStrength: Int
+        rangeAccuracy: Int
+        rangeProficiency: Int
+        strength: Int
+        explosiveness: Int
+        stamina: Int
+        agility: Int
+        supportIncreaseOnAttacked: Int
+        rangeSuperAttackStrength: Float
+        closeSuperAttackStrength: Float
+        otherSuperAttackStrength: Float
+        activity: Int
+        support_limit: Int
+        synchronizedRate: Int
+        specialParameter1: Name
+      pvaDispatched: Bool
+      mPvaDispatched: Bool
+      toyLink: Bool
+    pilots: Array
+    supportCharas: Struct FPRJGameServerRequest_Content_SupportChara
+      masterItemSupportCharaId: Name
+      rank: Int
+      nextRankShard: Int
+      nextRankCoin: Int
+      deleted: Bool
+      skillTime: Float
+      friendshipCorrection: Float
+      toyLink: Bool
+    supportCharas: Array
+    evaShards: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    evaShards: Array
+    pilotShards: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    pilotShards: Array
+    supportCharaShards: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    supportCharaShards: Array
+    lcls: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    lcls: Array
+    reinforceMaterials: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    reinforceMaterials: Array
+    buildingMaterials: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    buildingMaterials: Array
+    buildingPlans: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    buildingPlans: Array
+    recoverDrinks: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    recoverDrinks: Array
+    titles: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    titles: Array
+    playerIcons: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    playerIcons: Array
+    strangeThings: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    strangeThings: Array
+    eventCostItems: Struct FPRJGameServerRequest_Content_Item
+      category: Int
+      masterItemId: Name
+      quantity: Int
+      deleted: Bool
+    eventCostItems: Array
+    weapons: Struct FPRJGameServerRequest_Content_Weapon
+      weaponId: Int
+      category: Int
+      masterItemWeaponId: Name
+      masterItemEvaId: Name
+      locked: Bool
+      deleted: Bool
+    weapons: Array
+    gears: Struct FPRJGameServerRequest_Content_Gear
+      gearId: Int
+      masterItemGearId: Name
+      masterItemEvaId: Name
+      locked: Bool
+      deleted: Bool
+    gears: Array
+    containers: Struct FPRJGameServerRequest_Content_Container
+      containerId: Int
+      masterItemContainerId: Name
+      slotNumber: Int
+      isOpening: Bool
+      endsAt: Int64
+      deleted: Bool
+      datetimeEndsAt: Struct FDateTime
+      container_skip_require_gem: Int
+    containers: Array
+    enhancementEvas: Struct FPRJGameServerRequest_Content_EnhancementEva
+      masterEnhancementEvaId: Name
+      masterItemEvaId: Name
+      endsAt: Int64
+      inEnhancement: Bool
+      datetimeEndsAt: Struct FDateTime
+      enhancement_skip_require_gem: Int
+    enhancementEvas: Array
+    enhancementPilots: Struct FPRJGameServerRequest_Content_EnhancementPilot
+      masterEnhancementPilotId: Name
+      masterItemPilotId: Name
+      endsAt: Int64
+      inEnhancement: Bool
+      datetimeEndsAt: Struct FDateTime
+      enhancement_skip_require_gem: Int
+    enhancementPilots: Array
+    pveFinishedStages: Struct FPRJGameServerRequest_Content_PveStage
+      masterPveStageId: Name
+      missionStatus: Int
+      missionStatus: Array
+    pveFinishedStages: Array
+    pvsFinishedStages: Struct FPRJGameServerRequest_Content_PvsStage
+      masterPvsStageId: Name
+      missionStatus: Int
+      missionStatus: Array
+    pvsFinishedStages: Array
+    dramas: Struct FPRJGameServerRequest_Content_Drama
+      masterDramaId: Name
+      isViewed: Bool
+      deleted: Bool
+      masterBuildingId: Name
+      type: Int
+      thumbnail1: Name
+      thumbnail2: Name
+      title: Name
+      synopsis: Name
+      location: Name
+      reward: Struct FPRJGameServerRequest_Content_Item
+        category: Int
+        masterItemId: Name
+        quantity: Int
+        deleted: Bool
+    dramas: Array
+    archivedDramas: Struct FPRJGameServerRequest_Content_Drama
+      masterDramaId: Name
+      isViewed: Bool
+      deleted: Bool
+      masterBuildingId: Name
+      type: Int
+      thumbnail1: Name
+      thumbnail2: Name
+      title: Name
+      synopsis: Name
+      location: Name
+      reward: Struct FPRJGameServerRequest_Content_Item
+        category: Int
+        masterItemId: Name
+        quantity: Int
+        deleted: Bool
+    archivedDramas: Array
+    toys: Struct FPRJGameServerRequest_Content_Toy
+      toyId: Str
+      masterItemId: Name
+    toys: Array
+    unknownToys: Struct FPRJGameServerRequest_Content_Toy
+      toyId: Str
+      masterItemId: Name
+    unknownToys: Array
+    pvpRankingPlayerAround: Struct FPRJGameServerRequest_Content_Ranking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_Profile
+        playerId: Str
+        name: Str
+        battleScore: Int64
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        totalCombatPower: Int
+        masterItemEvaId: Name
+        masterItemEvaLevel: Int
+        masterItemEvaRank: Int
+        masterItemPilotId: Name
+        masterItemPilotLevel: Int
+        masterItemPilotRank: Int
+        deleted: Bool
+        update: Bool
+        battleScoreIncrease: Int64
+        pvpRank: Int
+        pvpRankIncrease: Int
+        isFriend: Bool
+      rankers: Array
+      update: Bool
+    pvpRankingTopPlayers: Struct FPRJGameServerRequest_Content_Ranking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_Profile
+        playerId: Str
+        name: Str
+        battleScore: Int64
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        totalCombatPower: Int
+        masterItemEvaId: Name
+        masterItemEvaLevel: Int
+        masterItemEvaRank: Int
+        masterItemPilotId: Name
+        masterItemPilotLevel: Int
+        masterItemPilotRank: Int
+        deleted: Bool
+        update: Bool
+        battleScoreIncrease: Int64
+        pvpRank: Int
+        pvpRankIncrease: Int
+        isFriend: Bool
+      rankers: Array
+      update: Bool
+    pvaRankingPlayerAround: Struct FPRJGameServerRequest_Content_PvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_PvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    pvaRankingTopPlayers: Struct FPRJGameServerRequest_Content_PvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_PvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    mPvaRankingPlayerAround: Struct FPRJGameServerRequest_Content_MPvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_MPvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        masterPlayerBannerId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    mPvaRankingTopPlayers: Struct FPRJGameServerRequest_Content_MPvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_MPvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        masterPlayerBannerId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    mPvaDailyRankingPlayerAround: Struct FPRJGameServerRequest_Content_MPvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_MPvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        masterPlayerBannerId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    mPvaDailyRankingTopPlayers: Struct FPRJGameServerRequest_Content_MPvaRanking
+      firstRank: Int
+      rankers: Struct FPRJGameServerRequest_Content_MPvaProfile
+        playerId: Str
+        name: Str
+        masterTitleId: Name
+        masterPlayerIconId: Name
+        masterPlayerBannerId: Name
+        totalScore: Int64
+        lap: Int
+        update: Bool
+      rankers: Array
+      update: Bool
+    badgeCounts: Struct FPRJGameServerRequest_Content_BadgeCounts
+      presents: Int
+      gifts: Int
+      friendRequests: Int
+      unreadWebArticles: Int
+      dailyShardExists: Bool
+      dailyMissionExists: Bool
+      weeklyMissionExists: Bool
+      fullScreenPopupExists: Bool
+      update: Bool
+      dailyMissions: Int
+      weeklyMissions: Int
+      dramas: Int
+      enhancementsEva: Int
+      enhancementsPilot: Int
+      evolutionsEva: Int
+      evolutionsPilot: Int
+      evolutionsSupport: Int
+    gifts: Struct FPRJGameServerRequest_Content_Gift
+      giftId: Int64
+      masterItemId: Name
+      quantity: Int
+      message: Str
+      acquiredDat: Int64
+      deadline: Int64
+      deleted: Bool
+      datetimeAcquiredDat: Struct FDateTime
+      datetimeDeadline: Struct FDateTime
+    gifts: Array
+    loginBonuses: Struct FPRJGameServerRequest_Content_LoginBonuses
+      masterLoginBonusId: Name
+      progress: Int
+    loginBonuses: Array
+    socialUser: Struct FPRJGameServerRequest_Content_SocialUser
+      google: Bool
+      facebook: Bool
+      twitter: Bool
+      signInwithApple: Bool
+      update: Bool
+    friends: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    friends: Array
+    friendApprovals: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    friendApprovals: Array
+    friendRequests: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    friendRequests: Array
+    searchedFriend: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    pvaAllyCandidates: Struct FPRJGameServerRequest_Content_Profile
+      playerId: Str
+      name: Str
+      battleScore: Int64
+      masterTitleId: Name
+      masterPlayerIconId: Name
+      totalCombatPower: Int
+      masterItemEvaId: Name
+      masterItemEvaLevel: Int
+      masterItemEvaRank: Int
+      masterItemPilotId: Name
+      masterItemPilotLevel: Int
+      masterItemPilotRank: Int
+      deleted: Bool
+      update: Bool
+      battleScoreIncrease: Int64
+      pvpRank: Int
+      pvpRankIncrease: Int
+      isFriend: Bool
+    pvaAllyCandidates: Array
+    pvaProgresses: Struct FPRJGameServerRequest_Content_PvaProgress
+      masterPvaLevelId: Name
+      enemyHp: Int
+      damageProgress: Int
+      clearCount: Int
+      isFirstTime: Bool
+    pvaProgresses: Array
+    itemHistories: Struct FPRJGameServerRequest_Content_ItemHistory
+      itemHistoryId: Int64
+      masterItemId: Name
+      quantity: Int
+      message: Str
+      acquiredDate: Int64
+      datetimeAcquiredDate: Struct FDateTime
+    itemHistories: Array
+    products: Struct FPRJGameServerRequest_Content_Product
+      productId: Str
+      state: Int
+      UnderlyingType: Byte
+      salesState: Enum PRJ_ECommonSalesState
+    products: Array

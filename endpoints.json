@@ -1,0 +1,1007 @@
+{
+ "Get_Pvp_Ranking_Around": {
+  "api": [
+   "pvp/ranking/",
+   "/around"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pvp_Ranking_Around_Response"
+ },
+ "Post_Arena_Stamina": {
+  "api": [
+   "arena/stamina"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Arena_Stamina_Params",
+  "response": "FPRJGameServerRequest_Post_Arena_Stamina_Response"
+ },
+ "Put_Equipments_Gear": {
+  "api": [
+   "equipments/gear/",
+   "/"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Equipments_Gear_Response"
+ },
+ "Post_Player": {
+  "api": [
+   "player"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Player_Params",
+  "response": "FPRJGameServerRequest_Post_Player_Response"
+ },
+ "Get_MPva_Daily_Ranking_Mine": {
+  "api": [
+   "mpva/ranking/daily/",
+   "/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Daily_Ranking_Mine_Response"
+ },
+ "Get_EventShop": {
+  "api": [
+   "eventshop"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_EventShop_Response"
+ },
+ "Get_BattleModes": {
+  "api": [
+   "battlemodes"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_BattleModes_Response"
+ },
+ "Get_Dramas": {
+  "api": [
+   "dramas"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Dramas_Response"
+ },
+ "Put_Equipments_Weapon_Unequip": {
+  "api": [
+   "equipments/weapon/",
+   "/"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Equipments_Weapon_Unequip_Response"
+ },
+ "Post_Pve": {
+  "api": [],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pve_Params",
+  "response": "FPRJGameServerRequest_Post_Pve_Response"
+ },
+ "Get_Friends_Detail": {
+  "api": [
+   "friends/detail/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Friends_Detail_Response"
+ },
+ "Post_Buildings": {
+  "api": [
+   "buildings/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Buildings_Params",
+  "response": "FPRJGameServerRequest_Post_Buildings_Response"
+ },
+ "Get_Pva_Ranking_Mine": {
+  "api": [
+   "pva/ranking/",
+   "/mine"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pva_Ranking_Mine_Response"
+ },
+ "Post_Pva_Battle": {
+  "api": [
+   "pva/battle/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pva_Battle_Params",
+  "response": "FPRJGameServerRequest_Post_Pva_Battle_Response"
+ },
+ "Put_Buildings_End": {
+  "api": [
+   "buildings/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Buildings_End_Response"
+ },
+ "Post_Pvp": {
+  "api": [
+   "pvp"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pvp_Params",
+  "response": "FPRJGameServerRequest_Post_Pvp_Response"
+ },
+ "Get_Arena_Round_Result": {
+  "api": [
+   "arena/round/result"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Arena_Round_Result_Response"
+ },
+ "Post_EnhancementPilots": {
+  "api": [
+   "enhancementpilots/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_EnhancementPilots_Params",
+  "response": "FPRJGameServerRequest_Post_EnhancementPilots_Response"
+ },
+ "Post_TermsOfService": {
+  "api": [
+   "termsofservice/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_TermsOfService_Response"
+ },
+ "Post_Debug_Login": {
+  "api": [
+   "debug/login/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": null
+ },
+ "Put_Pva_Pilot_Recover": {
+  "api": [
+   "pva/pilot/recover"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Pva_Pilot_Recover_Params",
+  "response": "FPRJGameServerRequest_Put_Pva_Pilot_Recover_Response"
+ },
+ "Get_Friends_Approvals": {
+  "api": [
+   "friends/approvals"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Friends_Approvals_Response"
+ },
+ "Post_Player_Migration_Signinwithapple": {
+  "api": [
+   "player/migration/signinwithapple"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Migration_Signinwithapple_Params",
+  "response": "FPRJGSR_Post_Player_Migration_Signinwithapple_Response"
+ },
+ "Post_SocialUser_Google": {
+  "api": [
+   "socialuser/google"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_SocialUser_Google_Params",
+  "response": "FPRJGameServerRequest_Post_SocialUser_Google_Response"
+ },
+ "Put_Buildings_Skip": {
+  "api": [
+   "buildings/",
+   "/skip"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Buildings_Skip_Params",
+  "response": "FPRJGameServerRequest_Put_Buildings_Skip_Response"
+ },
+ "Put_Containers_End": {
+  "api": [
+   "containers/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Containers_End_Response"
+ },
+ "Get_Friends_Requests": {
+  "api": [
+   "friends/requests"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Friends_Requests_Response"
+ },
+ "Put_EnhancementEvas_End": {
+  "api": [
+   "enhancementevas/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_EnhancementEvas_End_Response"
+ },
+ "Post_Toys": {
+  "api": [
+   "toys"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Toys_Params",
+  "response": "FPRJGameServerRequest_Post_Toys_Response"
+ },
+ "Delete_Friends": {
+  "api": [
+   "friends"
+  ],
+  "verb": 3,
+  "params": "FPRJGameServerRequest_Delete_Friends_Params",
+  "response": "FPRJGameServerRequest_Delete_Friends_Response"
+ },
+ "Put_Pve_End": {
+  "api": [
+   "/end"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Pve_End_Params",
+  "response": "FPRJGameServerRequest_Put_Pve_End_Response"
+ },
+ "Post_Player_Migration_Password": {
+  "api": [
+   "player/migration/password"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Migration_Password_Params",
+  "response": "FPRJGSR_Post_Player_Migration_Password_Response"
+ },
+ "Post_LoginBonuses": {
+  "api": [
+   "loginbonuses"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_LoginBonuses_Response"
+ },
+ "Put_EnhancementEvas_Skip": {
+  "api": [
+   "enhancementevas/",
+   "/skip"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_EnhancementEvas_Skip_Params",
+  "response": "FPRJGameServerRequest_Put_EnhancementEvas_Skip_Response"
+ },
+ "Post_SocialUser_Signinwithapple": {
+  "api": [
+   "socialuser/signinwithapple"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_SocialUser_Signinwithapple_Params",
+  "response": "FPRJGameServerRequest_Post_SocialUser_Signinwithapple_Response"
+ },
+ "Put_Mpva_Pilot_Recover": {
+  "api": [
+   "mpva/pilot/recover"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Mpva_Pilot_Recover_Params",
+  "response": "FPRJGameServerRequest_Put_Mpva_Pilot_Recover_Response"
+ },
+ "Get_MPva_Ranking_Mine": {
+  "api": [
+   "mpva/ranking/",
+   "/mine"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Ranking_Mine_Response"
+ },
+ "Delete_Friends_Approvals": {
+  "api": [
+   "friends/approvals"
+  ],
+  "verb": 3,
+  "params": "FPRJGameServerRequest_Delete_Friends_Approvals_Params",
+  "response": "FPRJGameServerRequest_Delete_Friends_Approvals_Response"
+ },
+ "Post_Tutorial": {
+  "api": [
+   "tutorial"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Tutorial_Params",
+  "response": "FPRJGameServerRequest_Post_Tutorial_Response"
+ },
+ "Put_Warehouse_Weapons": {
+  "api": [
+   "warehouse/weapons/"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Warehouse_Weapons_Params",
+  "response": "FPRJGameServerRequest_Put_Warehouse_Weapons_Response"
+ },
+ "Post_Gifts": {
+  "api": [
+   "gifts/receive"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Gifts_Params",
+  "response": "FPRJGameServerRequest_Post_Gifts_Response"
+ },
+ "Post_Mpva_Presets": {
+  "api": [
+   "presets/mpva"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Mpva_Presets_Params",
+  "response": "FPRJGameServerRequest_Post_Mpva_Presets_Response"
+ },
+ "Post_Friends_Approvals": {
+  "api": [
+   "friends/approvals"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Friends_Approvals_Params",
+  "response": "FPRJGameServerRequest_Post_Friends_Approvals_Response"
+ },
+ "Post_SocialUser_Twitter": {
+  "api": [
+   "socialuser/twitter"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_SocialUser_Twitter_Params",
+  "response": "FPRJGameServerRequest_Post_SocialUser_Twitter_Response"
+ },
+ "Put_Buildings_Collect": {
+  "api": [
+   "buildings/",
+   "/collect"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Buildings_Collect_Response"
+ },
+ "Get_Player": {
+  "api": [
+   "player"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Player_Response"
+ },
+ "Put_Equipments_Tacticalset": {
+  "api": [
+   "equipments/tacticalset/",
+   "/"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Equipments_Tacticalset_Response"
+ },
+ "Post_BattlePass_Step": {
+  "api": [
+   "battlepass/step"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_BattlePass_Step_Params",
+  "response": "FPRJGameServerRequest_Post_BattlePass_Step_Response"
+ },
+ "Post_Warehouse_Weapons_Sell": {
+  "api": [
+   "warehouse/weapons/sell"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Warehouse_Weapons_Sell_Params",
+  "response": "FPRJGameServerRequest_Post_Warehouse_Weapons_Sell_Response"
+ },
+ "Post_Debug_Battlepass_Mission_Lottery": {
+  "api": [
+   "debug/battlepass/mission/lottery/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Debug_Battlepass_Mission_Lottery_Params",
+  "response": "FPRJGameServerRequest_Post_Debug_Battlepass_Mission_Lottery_Response"
+ },
+ "Put_Equipments_Gear_Unequip": {
+  "api": [
+   "equipments/gear/",
+   "/"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Equipments_Gear_Unequip_Response"
+ },
+ "Get_MPva_Daily_Ranking_Top": {
+  "api": [
+   "mpva/ranking/daily/",
+   "/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Daily_Ranking_Top_Response"
+ },
+ "Get_Gifts": {
+  "api": [
+   "gifts?start=0&count=100"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Gifts_Response"
+ },
+ "Put_Debug_Player_Point": {
+  "api": [
+   "debug/player/point/"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Debug_Player_Point_Params",
+  "response": "FPRJGameServerRequest_Put_Debug_Player_Point_Response"
+ },
+ "Get_Shop": {
+  "api": [
+   "shop"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Shop_Response"
+ },
+ "Get_Pva_Allies": {
+  "api": [
+   "pva/allies"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pva_Allies_Response"
+ },
+ "Post_Pve_Stamina": {
+  "api": [
+   "pve/stamina"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pve_Stamina_Params",
+  "response": "FPRJGameServerRequest_Post_Pve_Stamina_Response"
+ },
+ "Get_MPva_Ranking_Around": {
+  "api": [
+   "mpva/ranking/",
+   "/around"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Ranking_Around_Response"
+ },
+ "Get_Pva_Ranking_Top": {
+  "api": [
+   "pva/ranking/",
+   "/top"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pva_Ranking_Top_Response"
+ },
+ "Get_TermsOfService": {
+  "api": [
+   "termsofservice"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_TermsOfService_Response"
+ },
+ "Get_Pvp_Result": {
+  "api": [
+   "pvp/result/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pvp_Result_Response"
+ },
+ "Put_Pva_Battle_End": {
+  "api": [
+   "pva/battle/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Pva_Battle_End_Params",
+  "response": "FPRJGameServerRequest_Put_Pva_Battle_End_Response"
+ },
+ "Post_Player_Login": {
+  "api": [
+   "player/login"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Login_Params",
+  "response": "FPRJGSR_Post_Player_Login_Response"
+ },
+ "Get_Mpva_Battle_Result": {
+  "api": [
+   "mpva/result/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": null
+ },
+ "Post_Warehouse_Gears_Sell": {
+  "api": [
+   "warehouse/gears/sell"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Warehouse_Gears_Sell_Params",
+  "response": "FPRJGameServerRequest_Post_Warehouse_Gears_Sell_Response"
+ },
+ "Post_Toys_VipPass": {
+  "api": [
+   "toys/vippass"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Toys_VipPass_Params",
+  "response": "FPRJGameServerRequest_Post_Toys_VipPass_Response"
+ },
+ "Get_Pvp_Ranking_Top": {
+  "api": [
+   "pvp/ranking/",
+   "/top"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pvp_Ranking_Top_Response"
+ },
+ "Get_MPva_Ranking_Top": {
+  "api": [
+   "mpva/ranking/",
+   "/top"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Ranking_Top_Response"
+ },
+ "Post_BattlePass_Missions_Complete_All": {
+  "api": [
+   "battlepass/missions/complete/all"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_BattlePass_Missions_Complete_All_Params",
+  "response": "FPRJGameServerRequest_Post_BattlePass_Missions_Complete_All_Response"
+ },
+ "Post_Arena_Round": {
+  "api": [
+   "arena/round"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Arena_Round_Response"
+ },
+ "Post_Player_Migration_Google": {
+  "api": [
+   "player/migration/google"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Migration_Google_Params",
+  "response": "FPRJGSR_Post_Player_Migration_Google_Response"
+ },
+ "Post_Arena_Opponent": {
+  "api": [
+   "arena/opponent"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Arena_Opponent_Response"
+ },
+ "Get_Player_Profile": {
+  "api": [
+   "player/profile"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Player_Profile_Response"
+ },
+ "Put_Pvs_Pve_End": {
+  "api": [
+   "pvs/pve/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Pvs_Pve_End_Params",
+  "response": "FPRJGameServerRequest_Put_Pvs_Pve_End_Response"
+ },
+ "Post_SocialUser_Facebook": {
+  "api": [
+   "socialuser/facebook"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_SocialUser_Facebook_Params",
+  "response": "FPRJGameServerRequest_Post_SocialUser_Facebook_Response"
+ },
+ "Post_BattlePass_Missions": {
+  "api": [
+   "battlepass/missions/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_BattlePass_Missions_Response"
+ },
+ "Post_Pvs_Pve": {
+  "api": [
+   "pvs/pve/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pvs_Pve_Params",
+  "response": "FPRJGameServerRequest_Post_Pvs_Pve_Response"
+ },
+ "Put_Warehouse_Gears": {
+  "api": [
+   "warehouse/gears/"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Warehouse_Gears_Params",
+  "response": "FPRJGameServerRequest_Put_Warehouse_Gears_Response"
+ },
+ "Post_Products_Purchase_Google": {
+  "api": [
+   "products/purchase/google"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Products_Purchase_Google_Params",
+  "response": "FPRJGameServerRequest_Post_Products_Purchase_Google_Response"
+ },
+ "Put_BadgeCounts": {
+  "api": [
+   "badgecounts"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_BadgeCounts_Params",
+  "response": "FPRJGameServerRequest_Put_BadgeCounts_Response"
+ },
+ "Post_Presets": {
+  "api": [
+   "presets/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Presets_Params",
+  "response": "FPRJGameServerRequest_Post_Presets_Response"
+ },
+ "Post_Evas_Evolution": {
+  "api": [
+   "evas/",
+   "/evolution"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Evas_Evolution_Params",
+  "response": "FPRJGameServerRequest_Post_Evas_Evolution_Response"
+ },
+ "Post_Warehouse_Weapons_Synthesis": {
+  "api": [
+   "warehouse/weapons/synthesis"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Warehouse_Weapons_Synthesis_Response"
+ },
+ "Get_BattlePass": {
+  "api": [
+   "battlepass"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_BattlePass_Response"
+ },
+ "Post_EnhancementEvas": {
+  "api": [
+   "enhancementevas/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_EnhancementEvas_Params",
+  "response": "FPRJGameServerRequest_Post_EnhancementEvas_Response"
+ },
+ "Post_Arena_Round_Skip": {
+  "api": [
+   "arena/round/skip"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": null
+ },
+ "Post_BattlePass_Rewards": {
+  "api": [
+   "battlepass/rewards"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_BattlePass_Rewards_Response"
+ },
+ "Get_BadgeCounts": {
+  "api": [
+   "badgecounts"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_BadgeCounts_Response"
+ },
+ "Post_Friends_Requests": {
+  "api": [
+   "friends/requests"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Friends_Requests_Params",
+  "response": "FPRJGameServerRequest_Post_Friends_Requests_Response"
+ },
+ "Post_Products_Purchase_Apple": {
+  "api": [
+   "products/purchase/apple"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Products_Purchase_Apple_Params",
+  "response": "FPRJGameServerRequest_Post_Products_Purchase_Apple_Response"
+ },
+ "Post_BattlePass": {
+  "api": [
+   "battlepass/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_BattlePass_Params",
+  "response": "FPRJGameServerRequest_Post_BattlePass_Response"
+ },
+ "Post_Gems": {
+  "api": [
+   "gems"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Gems_Params",
+  "response": "FPRJGameServerRequest_Post_Gems_Response"
+ },
+ "Post_Arena_Select": {
+  "api": [
+   "arena/opponent/select"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Arena_Select_Params",
+  "response": "FPRJGameServerRequest_Post_Arena_Select_Response"
+ },
+ "Post_Buildings_Purchase": {
+  "api": [
+   "buildings/",
+   "/purchase"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Buildings_Purchase_Params",
+  "response": "FPRJGameServerRequest_Post_Buildings_Purchase_Response"
+ },
+ "Post_Player_Migration_Facebook": {
+  "api": [
+   "player/migration/facebook"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Migration_Facebook_Params",
+  "response": "FPRJGSR_Post_Player_Migration_Facebook_Response"
+ },
+ "Post_Shop_Items": {
+  "api": [
+   "shop/items/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Shop_Items_Params",
+  "response": "FPRJGameServerRequest_Post_Shop_Items_Response"
+ },
+ "Put_Player_Profile": {
+  "api": [
+   "player/profile"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Player_Profile_Params",
+  "response": "FPRJGameServerRequest_Put_Player_Profile_Response"
+ },
+ "Post_Toys_Activate": {
+  "api": [
+   "toys/activate"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Toys_Activate_Params",
+  "response": "FPRJGameServerRequest_Post_Toys_Activate_Response"
+ },
+ "Put_Arena": {
+  "api": [
+   "arena"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Arena_Response"
+ },
+ "Post_Arena_Round_End": {
+  "api": [
+   "arena/round/end"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Arena_Round_End_Params",
+  "response": "FPRJGameServerRequest_Post_Arena_Round_End_Response"
+ },
+ "Get_ItemHistories": {
+  "api": [
+   "itemhistories"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_ItemHistories_Response"
+ },
+ "Post_Player_Migration_Twitter": {
+  "api": [
+   "player/migration/twitter"
+  ],
+  "verb": 1,
+  "params": "FPRJGSR_Post_Player_Migration_Twitter_Params",
+  "response": "FPRJGSR_Post_Player_Migration_Twitter_Response"
+ },
+ "Get_Pva_Ranking_Around": {
+  "api": [
+   "pva/ranking/",
+   "/around"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Pva_Ranking_Around_Response"
+ },
+ "Post_SupportCharacters_Evolution": {
+  "api": [
+   "supportcharacters/",
+   "/evolution"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_SupportCharacters_Evolution_Params",
+  "response": "FPRJGameServerRequest_Post_SupportCharacters_Evolution_Response"
+ },
+ "Post_Pva_Presets": {
+  "api": [
+   "presets/pva"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pva_Presets_Params",
+  "response": "FPRJGameServerRequest_Post_Pva_Presets_Response"
+ },
+ "Delete_Player": {
+  "api": [
+   "player"
+  ],
+  "verb": 3,
+  "params": null,
+  "response": null
+ },
+ "Post_Pilots_Evolution": {
+  "api": [
+   "pilots/",
+   "/evolution"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_Pilots_Evolution_Params",
+  "response": "FPRJGameServerRequest_Post_Pilots_Evolution_Response"
+ },
+ "Put_Equipments_Weapon": {
+  "api": [
+   "equipments/weapon/",
+   "/"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_Equipments_Weapon_Response"
+ },
+ "Post_Dramas": {
+  "api": [
+   "dramas/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Dramas_Response"
+ },
+ "Get_Products_Apple": {
+  "api": [
+   "products/apple"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Products_Apple_Response"
+ },
+ "Post_Arena_Class": {
+  "api": [
+   "arena/class"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Arena_Class_Response"
+ },
+ "Delete_Friends_Requests": {
+  "api": [
+   "friends/requests"
+  ],
+  "verb": 3,
+  "params": "FPRJGameServerRequest_Delete_Friends_Requests_Params",
+  "response": "FPRJGameServerRequest_Delete_Friends_Requests_Response"
+ },
+ "Post_Containers": {
+  "api": [
+   "containers/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": "FPRJGameServerRequest_Post_Containers_Response"
+ },
+ "Get_Products_Google": {
+  "api": [
+   "products/google"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Products_Google_Response"
+ },
+ "Get_Gems": {
+  "api": [
+   "gems"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Gems_Response"
+ },
+ "Get_MPva_Daily_Ranking_Around": {
+  "api": [
+   "mpva/ranking/daily/",
+   "/"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_MPva_Daily_Ranking_Around_Response"
+ },
+ "Put_EnhancementPilots_Skip": {
+  "api": [
+   "enhancementpilots/",
+   "/skip"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_EnhancementPilots_Skip_Params",
+  "response": "FPRJGameServerRequest_Put_EnhancementPilots_Skip_Response"
+ },
+ "Get_Friends": {
+  "api": [
+   "friends"
+  ],
+  "verb": 0,
+  "params": null,
+  "response": "FPRJGameServerRequest_Get_Friends_Response"
+ },
+ "Put_EnhancementPilots_End": {
+  "api": [
+   "enhancementpilots/",
+   "/end"
+  ],
+  "verb": 2,
+  "params": null,
+  "response": "FPRJGameServerRequest_Put_EnhancementPilots_End_Response"
+ },
+ "Post_PvS_Drama": {
+  "api": [
+   "pvs/drama/"
+  ],
+  "verb": 1,
+  "params": null,
+  "response": null
+ },
+ "Post_EventShop_Items": {
+  "api": [
+   "eventshop/items/"
+  ],
+  "verb": 1,
+  "params": "FPRJGameServerRequest_Post_EventShop_Items_Params",
+  "response": "FPRJGameServerRequest_Post_EventShop_Items_Response"
+ },
+ "Put_Containers_Skip": {
+  "api": [
+   "containers/",
+   "/skip"
+  ],
+  "verb": 2,
+  "params": "FPRJGameServerRequest_Put_Containers_Skip_Params",
+  "response": "FPRJGameServerRequest_Put_Containers_Skip_Response"
+ }
+}
