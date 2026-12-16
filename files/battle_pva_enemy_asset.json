@@ -1,0 +1,239 @@
+{
+ "rowStruct": "PRJMasterPvaEnemyAssetTableRow",
+ "rows": {
+  "ASSET_ANG_001_TEST001": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_001.ANG_001_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_001",
+   "battleIntroLevel": "",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_TEST002": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_001",
+   "battleIntroLevel": "",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_TEST001": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_A",
+   "battleIntroLevel": "",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_001_ST": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_001.ANG_001_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_001_A",
+   "battleIntroLevel": "/Game/Maps/STA/ANG_001/map_sta_ang_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_001_NR1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_001.ANG_001_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_001_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_002_NR2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_003",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_001_NR3": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_001.ANG_001_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_001_B",
+   "battleIntroLevel": "/Game/Maps/STA/ANG_001/map_sta_ang_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_002_NR4": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_002_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_003",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_002_ED1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_003",
+   "battleOutroLevel": "/Game/Maps/END/ANG_001/map_end_ang_001",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_002_ED2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaSachiel.BP_EvaSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_002_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_003",
+   "battleOutroLevel": "/Game/Maps/END/ANG_001/map_end_ang_001",
+   "battleBGM": "/Game/Audio/ANGEL/S01/ANGEL_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_001_002_MPvA": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle2/Character/BP_Battle2CharacterSachiel.BP_Battle2CharacterSachiel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_001_001/MDL/ANG_001_002.ANG_001_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_001_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_001_003",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/MPvA_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_ST": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_A",
+   "battleIntroLevel": "/Game/Maps/STA/ANG_002/map_sta_ang_002",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_NR1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_002/map_tra_ang_002_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_NR2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_002/map_tra_ang_002_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_ED1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_002/map_tra_ang_002_001",
+   "battleOutroLevel": "/Game/Maps/END/ANG_002/map_end_ang_002",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_ED2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/BP_EvaShamshel.BP_EvaShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_002/map_tra_ang_002_001",
+   "battleOutroLevel": "/Game/Maps/END/ANG_002/map_end_ang_002",
+   "battleBGM": "/Game/Audio/ANGEL/S02/S2ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_002_001_MPvA": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle2/Character/BP_Battle2CharacterShamshel.BP_Battle2CharacterShamshel_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_002_001/MDL/ANG_002_001.ANG_002_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_002_001_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_001/map_tra_ang_002_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/MPvA_BGM_Cue"
+  },
+  "ASSET_ANG_003_001_A_ST": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelEncapsulated.BP_EvaZeruelEncapsulated_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_001/MDL/ANG_003_001.ANG_003_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_001_A",
+   "battleIntroLevel": "/Game/Maps/STA/ANG_003/map_sta_ang_003_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM0_Cue"
+  },
+  "ASSET_ANG_003_001_A_NR1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelEncapsulated.BP_EvaZeruelEncapsulated_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_001/MDL/ANG_003_001.ANG_003_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_001_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM0_Cue"
+  },
+  "ASSET_ANG_003_002_A_NR1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_002",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_003_002_A_NR2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_003",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_003_002_A_ED": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_A",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_003",
+   "battleOutroLevel": "/Game/Maps/END/ANG_003/map_end_ang_003",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_003_001_B_ST": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelEncapsulated.BP_EvaZeruelEncapsulated_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_001/MDL/ANG_003_001.ANG_003_001",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_001_B",
+   "battleIntroLevel": "/Game/Maps/STA/ANG_003/map_sta_ang_003_001",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM0_Cue"
+  },
+  "ASSET_ANG_003_002_B_NR1": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_002",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_003_002_B_NR2": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_003",
+   "battleOutroLevel": "",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  },
+  "ASSET_ANG_003_002_B_ED": {
+   "chunkIdx": 0,
+   "angel_blue_print": "/Game/Blueprints/Battle/Angel/Zeruel/BP_EvaZeruelWithTentacles.BP_EvaZeruelWithTentacles_C",
+   "angel_mesh": "/Game/Assets3D/Character/ANG/ANG_003_002/MDL/ANG_003_002.ANG_003_002",
+   "faceIcon": "/Game/Assets2D/Icon/Battle/AngelCharacterIcon/Icon_ANG_003_002_B",
+   "battleIntroLevel": "/Game/Maps/TRA/ANG_003/map_tra_ang_003_003",
+   "battleOutroLevel": "/Game/Maps/END/ANG_003/map_end_ang_003",
+   "battleBGM": "/Game/Audio/ANGEL/S03/S3ANG_BATTLE_BGM_Cue"
+  }
+ }
+}

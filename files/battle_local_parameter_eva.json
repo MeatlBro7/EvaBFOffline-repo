@@ -1,0 +1,301 @@
+{
+ "rowStruct": "PRJMasterLocalParameterEvaTableRow",
+ "rows": {
+  "LOCAL_EVA_999_000": {
+   "tactical_set": "TS_9001",
+   "hp": 100,
+   "shot_performance": 100,
+   "combat_performance": 100,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_001": {
+   "tactical_set": "TS_9001",
+   "hp": 100,
+   "shot_performance": 100,
+   "combat_performance": 100,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_100": {
+   "tactical_set": "TS_9001",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_XXX_901": {
+   "tactical_set": "TS_9009",
+   "hp": 4290,
+   "shot_performance": 1050,
+   "combat_performance": 1050,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_XXX_902": {
+   "tactical_set": "TS_9020",
+   "hp": 4290,
+   "shot_performance": 1050,
+   "combat_performance": 1050,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_300": {
+   "tactical_set": "TS_9006",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_301": {
+   "tactical_set": "TS_9001",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_302": {
+   "tactical_set": "TS_9002",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_303": {
+   "tactical_set": "TS_9003",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_304": {
+   "tactical_set": "TS_9004",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_305": {
+   "tactical_set": "TS_9005",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_306": {
+   "tactical_set": "TS_9006",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_307": {
+   "tactical_set": "TS_9007",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_308": {
+   "tactical_set": "TS_9008",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_309": {
+   "tactical_set": "TS_9009",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_310": {
+   "tactical_set": "TS_9010",
+   "hp": 100,
+   "shot_performance": 0,
+   "combat_performance": 0,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_999_320": {
+   "tactical_set": "TS_9020",
+   "hp": 100,
+   "shot_performance": 100,
+   "combat_performance": 100,
+   "defence": 50,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_ANG_001_001": {
+   "tactical_set": "TS_10000",
+   "hp": 28700,
+   "shot_performance": 170,
+   "combat_performance": 170,
+   "defence": 30,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_ANG_002_001": {
+   "tactical_set": "TS_10000",
+   "hp": 87600,
+   "shot_performance": 350,
+   "combat_performance": 350,
+   "defence": 70,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_ANG_003_001": {
+   "tactical_set": "TS_10000",
+   "hp": 87600,
+   "shot_performance": 700,
+   "combat_performance": 700,
+   "defence": 90,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_ANG_003_002": {
+   "tactical_set": "TS_10000",
+   "hp": 140714,
+   "shot_performance": 865,
+   "combat_performance": 865,
+   "defence": 90,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_000_001": {
+   "tactical_set": "TS_10000",
+   "hp": 4680,
+   "shot_performance": 900,
+   "combat_performance": 900,
+   "defence": 210,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_000_003": {
+   "tactical_set": "TS_10001",
+   "hp": 4680,
+   "shot_performance": 1050,
+   "combat_performance": 600,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_001_001": {
+   "tactical_set": "TS_9010",
+   "hp": 4095,
+   "shot_performance": 900,
+   "combat_performance": 1200,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_008_001": {
+   "tactical_set": "TS_10080",
+   "hp": 3900,
+   "shot_performance": 1200,
+   "combat_performance": 900,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_008_002": {
+   "tactical_set": "TS_10081",
+   "hp": 4290,
+   "shot_performance": 1200,
+   "combat_performance": 600,
+   "defence": 180,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_002_001": {
+   "tactical_set": "TS_10020",
+   "hp": 4290,
+   "shot_performance": 1050,
+   "combat_performance": 1050,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_002_003": {
+   "tactical_set": "TS_10022",
+   "hp": 4680,
+   "shot_performance": 750,
+   "combat_performance": 1350,
+   "defence": 180,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_006_001": {
+   "tactical_set": "TS_10060",
+   "hp": 4680,
+   "shot_performance": 1200,
+   "combat_performance": 900,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_009_001": {
+   "tactical_set": "TS_10090",
+   "hp": 4290,
+   "shot_performance": 1050,
+   "combat_performance": 1050,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_013_001": {
+   "tactical_set": "TS_10130",
+   "hp": 4095,
+   "shot_performance": 600,
+   "combat_performance": 1800,
+   "defence": 90,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_003_001": {
+   "tactical_set": "TS_10030",
+   "hp": 4350,
+   "shot_performance": 1050,
+   "combat_performance": 1170,
+   "defence": 165,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_000_004": {
+   "tactical_set": "TS_10091",
+   "hp": 4680,
+   "shot_performance": 810,
+   "combat_performance": 1260,
+   "defence": 180,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_002_005": {
+   "tactical_set": "TS_10023",
+   "hp": 4350,
+   "shot_performance": 1050,
+   "combat_performance": 1050,
+   "defence": 165,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_009_002": {
+   "tactical_set": "TS_10002",
+   "hp": 5250,
+   "shot_performance": 840,
+   "combat_performance": 900,
+   "defence": 195,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_001_002": {
+   "tactical_set": "TS_10011",
+   "hp": 4560,
+   "shot_performance": 1050,
+   "combat_performance": 1290,
+   "defence": 180,
+   "support_increase_on_attacked": 0
+  },
+  "LOCAL_EVA_002_006": {
+   "tactical_set": "TS_10024",
+   "hp": 4125,
+   "shot_performance": 900,
+   "combat_performance": 1500,
+   "defence": 150,
+   "support_increase_on_attacked": 0
+  }
+ }
+}

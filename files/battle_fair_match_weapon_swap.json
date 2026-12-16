@@ -1,0 +1,1214 @@
+{
+ "rowStruct": "PRJMasterFairMatchWeaponSwapTabTableRow",
+ "rows": {
+  "WPL_HND_001_010": {
+   "swap_id": "WPL_HND_001_060"
+  },
+  "WPL_HND_001_020": {
+   "swap_id": "WPL_HND_001_060"
+  },
+  "WPL_HND_001_030": {
+   "swap_id": "WPL_HND_001_060"
+  },
+  "WPL_HND_001_040": {
+   "swap_id": "WPL_HND_001_060"
+  },
+  "WPL_HND_001_050": {
+   "swap_id": "WPL_HND_001_060"
+  },
+  "WPL_HND_002_010": {
+   "swap_id": "WPL_HND_002_060"
+  },
+  "WPL_HND_002_020": {
+   "swap_id": "WPL_HND_002_060"
+  },
+  "WPL_HND_002_030": {
+   "swap_id": "WPL_HND_002_060"
+  },
+  "WPL_HND_002_040": {
+   "swap_id": "WPL_HND_002_060"
+  },
+  "WPL_HND_002_050": {
+   "swap_id": "WPL_HND_002_060"
+  },
+  "WPL_HND_003_010": {
+   "swap_id": "WPL_HND_003_060"
+  },
+  "WPL_HND_003_020": {
+   "swap_id": "WPL_HND_003_060"
+  },
+  "WPL_HND_003_030": {
+   "swap_id": "WPL_HND_003_060"
+  },
+  "WPL_HND_003_040": {
+   "swap_id": "WPL_HND_003_060"
+  },
+  "WPL_HND_003_050": {
+   "swap_id": "WPL_HND_003_060"
+  },
+  "WPL_HND_001_031": {
+   "swap_id": "WPL_HND_001_061"
+  },
+  "WPL_HND_001_041": {
+   "swap_id": "WPL_HND_001_061"
+  },
+  "WPL_HND_001_051": {
+   "swap_id": "WPL_HND_001_061"
+  },
+  "WPL_HND_001_032": {
+   "swap_id": "WPL_HND_001_062"
+  },
+  "WPL_HND_001_042": {
+   "swap_id": "WPL_HND_001_062"
+  },
+  "WPL_HND_001_052": {
+   "swap_id": "WPL_HND_001_062"
+  },
+  "WPL_HND_001_033": {
+   "swap_id": "WPL_HND_001_063"
+  },
+  "WPL_HND_001_043": {
+   "swap_id": "WPL_HND_001_063"
+  },
+  "WPL_HND_001_053": {
+   "swap_id": "WPL_HND_001_063"
+  },
+  "WPL_HND_001_034": {
+   "swap_id": "WPL_HND_001_064"
+  },
+  "WPL_HND_001_044": {
+   "swap_id": "WPL_HND_001_064"
+  },
+  "WPL_HND_001_054": {
+   "swap_id": "WPL_HND_001_064"
+  },
+  "WPL_HND_005_010": {
+   "swap_id": "WPL_HND_005_060"
+  },
+  "WPL_HND_005_020": {
+   "swap_id": "WPL_HND_005_060"
+  },
+  "WPL_HND_005_030": {
+   "swap_id": "WPL_HND_005_060"
+  },
+  "WPL_HND_005_040": {
+   "swap_id": "WPL_HND_005_060"
+  },
+  "WPL_HND_005_050": {
+   "swap_id": "WPL_HND_005_060"
+  },
+  "WPL_HND_003_441": {
+   "swap_id": "WPL_HND_003_461"
+  },
+  "WPL_HND_003_451": {
+   "swap_id": "WPL_HND_003_461"
+  },
+  "WPL_HND_002_858": {
+   "swap_id": "WPL_HND_002_868"
+  },
+  "WPL_HND_103_050": {
+   "swap_id": "WPL_HND_103_060"
+  },
+  "WPL_HND_006_010": {
+   "swap_id": "WPL_HND_006_060"
+  },
+  "WPL_HND_006_020": {
+   "swap_id": "WPL_HND_006_060"
+  },
+  "WPL_HND_006_030": {
+   "swap_id": "WPL_HND_006_060"
+  },
+  "WPL_HND_006_040": {
+   "swap_id": "WPL_HND_006_060"
+  },
+  "WPL_HND_006_050": {
+   "swap_id": "WPL_HND_006_060"
+  },
+  "WPL_HND_005_351": {
+   "swap_id": "WPL_HND_005_361"
+  },
+  "WPL_HND_005_541": {
+   "swap_id": "WPL_HND_005_561"
+  },
+  "WPL_HND_005_551": {
+   "swap_id": "WPL_HND_005_561"
+  },
+  "WPL_HND_004_010": {
+   "swap_id": "WPL_HND_004_060"
+  },
+  "WPL_HND_004_020": {
+   "swap_id": "WPL_HND_004_060"
+  },
+  "WPL_HND_004_030": {
+   "swap_id": "WPL_HND_004_060"
+  },
+  "WPL_HND_004_040": {
+   "swap_id": "WPL_HND_004_060"
+  },
+  "WPL_HND_004_050": {
+   "swap_id": "WPL_HND_004_060"
+  },
+  "WPL_SMG_001_010": {
+   "swap_id": "WPL_SMG_001_060"
+  },
+  "WPL_SMG_001_020": {
+   "swap_id": "WPL_SMG_001_060"
+  },
+  "WPL_SMG_001_030": {
+   "swap_id": "WPL_SMG_001_060"
+  },
+  "WPL_SMG_001_040": {
+   "swap_id": "WPL_SMG_001_060"
+  },
+  "WPL_SMG_001_050": {
+   "swap_id": "WPL_SMG_001_060"
+  },
+  "WPL_SMG_002_010": {
+   "swap_id": "WPL_SMG_002_060"
+  },
+  "WPL_SMG_002_020": {
+   "swap_id": "WPL_SMG_002_060"
+  },
+  "WPL_SMG_002_030": {
+   "swap_id": "WPL_SMG_002_060"
+  },
+  "WPL_SMG_002_040": {
+   "swap_id": "WPL_SMG_002_060"
+  },
+  "WPL_SMG_002_050": {
+   "swap_id": "WPL_SMG_002_060"
+  },
+  "WPL_SMG_003_010": {
+   "swap_id": "WPL_SMG_003_060"
+  },
+  "WPL_SMG_003_020": {
+   "swap_id": "WPL_SMG_003_060"
+  },
+  "WPL_SMG_003_030": {
+   "swap_id": "WPL_SMG_003_060"
+  },
+  "WPL_SMG_003_040": {
+   "swap_id": "WPL_SMG_003_060"
+  },
+  "WPL_SMG_003_050": {
+   "swap_id": "WPL_SMG_003_060"
+  },
+  "WPL_SMG_004_010": {
+   "swap_id": "WPL_SMG_004_060"
+  },
+  "WPL_SMG_004_020": {
+   "swap_id": "WPL_SMG_004_060"
+  },
+  "WPL_SMG_004_030": {
+   "swap_id": "WPL_SMG_004_060"
+  },
+  "WPL_SMG_004_040": {
+   "swap_id": "WPL_SMG_004_060"
+  },
+  "WPL_SMG_004_050": {
+   "swap_id": "WPL_SMG_004_060"
+  },
+  "WPL_SMG_002_851": {
+   "swap_id": "WPL_SMG_002_861"
+  },
+  "WPL_SMG_103_050": {
+   "swap_id": "WPL_SMG_103_060"
+  },
+  "WPL_SMG_005_010": {
+   "swap_id": "WPL_SMG_005_060"
+  },
+  "WPL_SMG_005_020": {
+   "swap_id": "WPL_SMG_005_060"
+  },
+  "WPL_SMG_005_030": {
+   "swap_id": "WPL_SMG_005_060"
+  },
+  "WPL_SMG_005_040": {
+   "swap_id": "WPL_SMG_005_060"
+  },
+  "WPL_SMG_005_050": {
+   "swap_id": "WPL_SMG_005_060"
+  },
+  "WPL_SMG_004_541": {
+   "swap_id": "WPL_SMG_004_561"
+  },
+  "WPL_SMG_004_551": {
+   "swap_id": "WPL_SMG_004_561"
+  },
+  "WPL_SMG_006_010": {
+   "swap_id": "WPL_SMG_006_060"
+  },
+  "WPL_SMG_006_020": {
+   "swap_id": "WPL_SMG_006_060"
+  },
+  "WPL_SMG_006_030": {
+   "swap_id": "WPL_SMG_006_060"
+  },
+  "WPL_SMG_006_040": {
+   "swap_id": "WPL_SMG_006_060"
+  },
+  "WPL_SMG_006_050": {
+   "swap_id": "WPL_SMG_006_060"
+  },
+  "WPL_SMG_005_858": {
+   "swap_id": "WPL_SMG_005_868"
+  },
+  "WPL_SMG_004_441": {
+   "swap_id": "WPL_SMG_004_461"
+  },
+  "WPL_SMG_004_451": {
+   "swap_id": "WPL_SMG_004_461"
+  },
+  "WPL_SMG_006_351": {
+   "swap_id": "WPL_SMG_006_361"
+  },
+  "WPL_SMG_003_754": {
+   "swap_id": "WPL_SMG_003_764"
+  },
+  "WPL_STG_001_010": {
+   "swap_id": "WPL_STG_001_060"
+  },
+  "WPL_STG_001_020": {
+   "swap_id": "WPL_STG_001_060"
+  },
+  "WPL_STG_001_030": {
+   "swap_id": "WPL_STG_001_060"
+  },
+  "WPL_STG_001_040": {
+   "swap_id": "WPL_STG_001_060"
+  },
+  "WPL_STG_001_050": {
+   "swap_id": "WPL_STG_001_060"
+  },
+  "WPL_STG_002_010": {
+   "swap_id": "WPL_STG_002_060"
+  },
+  "WPL_STG_002_020": {
+   "swap_id": "WPL_STG_002_060"
+  },
+  "WPL_STG_002_030": {
+   "swap_id": "WPL_STG_002_060"
+  },
+  "WPL_STG_002_040": {
+   "swap_id": "WPL_STG_002_060"
+  },
+  "WPL_STG_002_050": {
+   "swap_id": "WPL_STG_002_060"
+  },
+  "WPL_STG_003_010": {
+   "swap_id": "WPL_STG_003_060"
+  },
+  "WPL_STG_003_020": {
+   "swap_id": "WPL_STG_003_060"
+  },
+  "WPL_STG_003_030": {
+   "swap_id": "WPL_STG_003_060"
+  },
+  "WPL_STG_003_040": {
+   "swap_id": "WPL_STG_003_060"
+  },
+  "WPL_STG_003_050": {
+   "swap_id": "WPL_STG_003_060"
+  },
+  "WPL_STG_002_541": {
+   "swap_id": "WPL_STG_002_561"
+  },
+  "WPL_STG_002_551": {
+   "swap_id": "WPL_STG_002_561"
+  },
+  "WPL_STG_004_010": {
+   "swap_id": "WPL_STG_004_060"
+  },
+  "WPL_STG_004_020": {
+   "swap_id": "WPL_STG_004_060"
+  },
+  "WPL_STG_004_030": {
+   "swap_id": "WPL_STG_004_060"
+  },
+  "WPL_STG_004_040": {
+   "swap_id": "WPL_STG_004_060"
+  },
+  "WPL_STG_004_050": {
+   "swap_id": "WPL_STG_004_060"
+  },
+  "WPL_STG_003_851": {
+   "swap_id": "WPL_STG_003_861"
+  },
+  "WPL_STG_103_050": {
+   "swap_id": "WPL_STG_103_060"
+  },
+  "WPL_STG_005_010": {
+   "swap_id": "WPL_STG_005_060"
+  },
+  "WPL_STG_005_020": {
+   "swap_id": "WPL_STG_005_060"
+  },
+  "WPL_STG_005_030": {
+   "swap_id": "WPL_STG_005_060"
+  },
+  "WPL_STG_005_040": {
+   "swap_id": "WPL_STG_005_060"
+  },
+  "WPL_STG_005_050": {
+   "swap_id": "WPL_STG_005_060"
+  },
+  "WPL_STG_004_441": {
+   "swap_id": "WPL_STG_004_461"
+  },
+  "WPL_STG_004_451": {
+   "swap_id": "WPL_STG_004_461"
+  },
+  "WPL_STG_002_850": {
+   "swap_id": "WPL_STG_002_860"
+  },
+  "WPL_STG_003_351": {
+   "swap_id": "WPL_STG_003_361"
+  },
+  "WPL_STG_006_010": {
+   "swap_id": "WPL_STG_006_060"
+  },
+  "WPL_STG_006_020": {
+   "swap_id": "WPL_STG_006_060"
+  },
+  "WPL_STG_006_030": {
+   "swap_id": "WPL_STG_006_060"
+  },
+  "WPL_STG_006_040": {
+   "swap_id": "WPL_STG_006_060"
+  },
+  "WPL_STG_006_050": {
+   "swap_id": "WPL_STG_006_060"
+  },
+  "WPL_STG_005_858": {
+   "swap_id": "WPL_STG_005_868"
+  },
+  "WPL_STG_001_859": {
+   "swap_id": "WPL_STG_001_869"
+  },
+  "WPL_ASR_001_010": {
+   "swap_id": "WPL_ASR_001_060"
+  },
+  "WPL_ASR_001_020": {
+   "swap_id": "WPL_ASR_001_060"
+  },
+  "WPL_ASR_001_030": {
+   "swap_id": "WPL_ASR_001_060"
+  },
+  "WPL_ASR_001_040": {
+   "swap_id": "WPL_ASR_001_060"
+  },
+  "WPL_ASR_001_050": {
+   "swap_id": "WPL_ASR_001_060"
+  },
+  "WPL_ASR_002_010": {
+   "swap_id": "WPL_ASR_002_060"
+  },
+  "WPL_ASR_002_020": {
+   "swap_id": "WPL_ASR_002_060"
+  },
+  "WPL_ASR_002_030": {
+   "swap_id": "WPL_ASR_002_060"
+  },
+  "WPL_ASR_002_040": {
+   "swap_id": "WPL_ASR_002_060"
+  },
+  "WPL_ASR_002_050": {
+   "swap_id": "WPL_ASR_002_060"
+  },
+  "WPL_ASR_003_010": {
+   "swap_id": "WPL_ASR_003_060"
+  },
+  "WPL_ASR_003_020": {
+   "swap_id": "WPL_ASR_003_060"
+  },
+  "WPL_ASR_003_030": {
+   "swap_id": "WPL_ASR_003_060"
+  },
+  "WPL_ASR_003_040": {
+   "swap_id": "WPL_ASR_003_060"
+  },
+  "WPL_ASR_003_050": {
+   "swap_id": "WPL_ASR_003_060"
+  },
+  "WPL_ASR_004_010": {
+   "swap_id": "WPL_ASR_004_060"
+  },
+  "WPL_ASR_004_020": {
+   "swap_id": "WPL_ASR_004_060"
+  },
+  "WPL_ASR_004_030": {
+   "swap_id": "WPL_ASR_004_060"
+  },
+  "WPL_ASR_004_040": {
+   "swap_id": "WPL_ASR_004_060"
+  },
+  "WPL_ASR_004_050": {
+   "swap_id": "WPL_ASR_004_060"
+  },
+  "WPL_ASR_004_541": {
+   "swap_id": "WPL_ASR_004_561"
+  },
+  "WPL_ASR_004_551": {
+   "swap_id": "WPL_ASR_004_561"
+  },
+  "WPL_ASR_002_852": {
+   "swap_id": "WPL_ASR_002_862"
+  },
+  "WPL_ASR_104_050": {
+   "swap_id": "WPL_ASR_104_060"
+  },
+  "WPL_ASR_005_010": {
+   "swap_id": "WPL_ASR_005_060"
+  },
+  "WPL_ASR_005_020": {
+   "swap_id": "WPL_ASR_005_060"
+  },
+  "WPL_ASR_005_030": {
+   "swap_id": "WPL_ASR_005_060"
+  },
+  "WPL_ASR_005_040": {
+   "swap_id": "WPL_ASR_005_060"
+  },
+  "WPL_ASR_005_050": {
+   "swap_id": "WPL_ASR_005_060"
+  },
+  "WPL_ASR_004_351": {
+   "swap_id": "WPL_ASR_004_361"
+  },
+  "WPL_ASR_006_050": {
+   "swap_id": "WPL_ASR_006_060"
+  },
+  "WPL_ASR_005_852": {
+   "swap_id": "WPL_ASR_005_862"
+  },
+  "WPL_ASR_007_010": {
+   "swap_id": "WPL_ASR_007_060"
+  },
+  "WPL_ASR_007_020": {
+   "swap_id": "WPL_ASR_007_060"
+  },
+  "WPL_ASR_007_030": {
+   "swap_id": "WPL_ASR_007_060"
+  },
+  "WPL_ASR_007_040": {
+   "swap_id": "WPL_ASR_007_060"
+  },
+  "WPL_ASR_007_050": {
+   "swap_id": "WPL_ASR_007_060"
+  },
+  "WPL_ASR_003_852": {
+   "swap_id": "WPL_ASR_003_862"
+  },
+  "WPL_ASR_004_752": {
+   "swap_id": "WPL_ASR_003_862"
+  },
+  "WPL_GTL_001_010": {
+   "swap_id": "WPL_GTL_001_060"
+  },
+  "WPL_GTL_001_020": {
+   "swap_id": "WPL_GTL_001_060"
+  },
+  "WPL_GTL_001_030": {
+   "swap_id": "WPL_GTL_001_060"
+  },
+  "WPL_GTL_001_040": {
+   "swap_id": "WPL_GTL_001_060"
+  },
+  "WPL_GTL_001_050": {
+   "swap_id": "WPL_GTL_001_060"
+  },
+  "WPL_GTL_002_010": {
+   "swap_id": "WPL_GTL_002_060"
+  },
+  "WPL_GTL_002_020": {
+   "swap_id": "WPL_GTL_002_060"
+  },
+  "WPL_GTL_002_030": {
+   "swap_id": "WPL_GTL_002_060"
+  },
+  "WPL_GTL_002_040": {
+   "swap_id": "WPL_GTL_002_060"
+  },
+  "WPL_GTL_002_050": {
+   "swap_id": "WPL_GTL_002_060"
+  },
+  "WPL_GTL_003_010": {
+   "swap_id": "WPL_GTL_003_060"
+  },
+  "WPL_GTL_003_020": {
+   "swap_id": "WPL_GTL_003_060"
+  },
+  "WPL_GTL_003_030": {
+   "swap_id": "WPL_GTL_003_060"
+  },
+  "WPL_GTL_003_040": {
+   "swap_id": "WPL_GTL_003_060"
+  },
+  "WPL_GTL_003_050": {
+   "swap_id": "WPL_GTL_003_060"
+  },
+  "WPL_GTL_004_010": {
+   "swap_id": "WPL_GTL_004_060"
+  },
+  "WPL_GTL_004_020": {
+   "swap_id": "WPL_GTL_004_060"
+  },
+  "WPL_GTL_004_030": {
+   "swap_id": "WPL_GTL_004_060"
+  },
+  "WPL_GTL_004_040": {
+   "swap_id": "WPL_GTL_004_060"
+  },
+  "WPL_GTL_004_050": {
+   "swap_id": "WPL_GTL_004_060"
+  },
+  "WPL_GTL_005_010": {
+   "swap_id": "WPL_GTL_005_060"
+  },
+  "WPL_GTL_005_020": {
+   "swap_id": "WPL_GTL_005_060"
+  },
+  "WPL_GTL_005_030": {
+   "swap_id": "WPL_GTL_005_060"
+  },
+  "WPL_GTL_005_040": {
+   "swap_id": "WPL_GTL_005_060"
+  },
+  "WPL_GTL_005_050": {
+   "swap_id": "WPL_GTL_005_060"
+  },
+  "WPL_GTL_002_541": {
+   "swap_id": "WPL_GTL_002_561"
+  },
+  "WPL_GTL_002_551": {
+   "swap_id": "WPL_GTL_002_561"
+  },
+  "WPL_GTL_003_850": {
+   "swap_id": "WPL_GTL_003_860"
+  },
+  "WPL_GTL_104_050": {
+   "swap_id": "WPL_GTL_104_060"
+  },
+  "WPL_GTL_006_010": {
+   "swap_id": "WPL_GTL_006_060"
+  },
+  "WPL_GTL_006_020": {
+   "swap_id": "WPL_GTL_006_060"
+  },
+  "WPL_GTL_006_030": {
+   "swap_id": "WPL_GTL_006_060"
+  },
+  "WPL_GTL_006_040": {
+   "swap_id": "WPL_GTL_006_060"
+  },
+  "WPL_GTL_006_050": {
+   "swap_id": "WPL_GTL_006_060"
+  },
+  "WPL_GTL_001_950": {
+   "swap_id": "WPL_GTL_001_960"
+  },
+  "WPL_GTL_005_950": {
+   "swap_id": "WPL_GTL_005_960"
+  },
+  "WPL_GTL_006_752": {
+   "swap_id": "WPL_GTL_006_762"
+  },
+  "WPL_GTL_002_752": {
+   "swap_id": "WPL_GTL_006_762"
+  },
+  "WPL_SNR_001_010": {
+   "swap_id": "WPL_SNR_001_060"
+  },
+  "WPL_SNR_001_020": {
+   "swap_id": "WPL_SNR_001_060"
+  },
+  "WPL_SNR_001_030": {
+   "swap_id": "WPL_SNR_001_060"
+  },
+  "WPL_SNR_001_040": {
+   "swap_id": "WPL_SNR_001_060"
+  },
+  "WPL_SNR_001_050": {
+   "swap_id": "WPL_SNR_001_060"
+  },
+  "WPL_SNR_002_010": {
+   "swap_id": "WPL_SNR_002_060"
+  },
+  "WPL_SNR_002_020": {
+   "swap_id": "WPL_SNR_002_060"
+  },
+  "WPL_SNR_002_030": {
+   "swap_id": "WPL_SNR_002_060"
+  },
+  "WPL_SNR_002_040": {
+   "swap_id": "WPL_SNR_002_060"
+  },
+  "WPL_SNR_002_050": {
+   "swap_id": "WPL_SNR_002_060"
+  },
+  "WPL_SNR_003_010": {
+   "swap_id": "WPL_SNR_003_060"
+  },
+  "WPL_SNR_003_020": {
+   "swap_id": "WPL_SNR_003_060"
+  },
+  "WPL_SNR_003_030": {
+   "swap_id": "WPL_SNR_003_060"
+  },
+  "WPL_SNR_003_040": {
+   "swap_id": "WPL_SNR_003_060"
+  },
+  "WPL_SNR_003_050": {
+   "swap_id": "WPL_SNR_003_060"
+  },
+  "WPL_SNR_004_010": {
+   "swap_id": "WPL_SNR_004_060"
+  },
+  "WPL_SNR_004_020": {
+   "swap_id": "WPL_SNR_004_060"
+  },
+  "WPL_SNR_004_030": {
+   "swap_id": "WPL_SNR_004_060"
+  },
+  "WPL_SNR_004_040": {
+   "swap_id": "WPL_SNR_004_060"
+  },
+  "WPL_SNR_004_050": {
+   "swap_id": "WPL_SNR_004_060"
+  },
+  "WPL_SNR_003_541": {
+   "swap_id": "WPL_SNR_003_561"
+  },
+  "WPL_SNR_003_551": {
+   "swap_id": "WPL_SNR_003_561"
+  },
+  "WPL_SNR_005_010": {
+   "swap_id": "WPL_SNR_005_060"
+  },
+  "WPL_SNR_005_020": {
+   "swap_id": "WPL_SNR_005_060"
+  },
+  "WPL_SNR_005_030": {
+   "swap_id": "WPL_SNR_005_060"
+  },
+  "WPL_SNR_005_040": {
+   "swap_id": "WPL_SNR_005_060"
+  },
+  "WPL_SNR_005_050": {
+   "swap_id": "WPL_SNR_005_060"
+  },
+  "WPL_SNR_002_850": {
+   "swap_id": "WPL_SNR_002_860"
+  },
+  "WPL_SNR_005_441": {
+   "swap_id": "WPL_SNR_005_461"
+  },
+  "WPL_SNR_005_451": {
+   "swap_id": "WPL_SNR_005_461"
+  },
+  "WPL_SNR_006_050": {
+   "swap_id": "WPL_SNR_006_060"
+  },
+  "WPL_SNR_004_851": {
+   "swap_id": "WPL_SNR_004_861"
+  },
+  "WPL_SNR_003_441": {
+   "swap_id": "WPL_SNR_003_461"
+  },
+  "WPL_SNR_003_451": {
+   "swap_id": "WPL_SNR_003_461"
+  },
+  "WPL_SNR_001_950": {
+   "swap_id": "WPL_SNR_001_960"
+  },
+  "WPL_SNR_007_010": {
+   "swap_id": "WPL_SNR_007_060"
+  },
+  "WPL_SNR_007_020": {
+   "swap_id": "WPL_SNR_007_060"
+  },
+  "WPL_SNR_007_030": {
+   "swap_id": "WPL_SNR_007_060"
+  },
+  "WPL_SNR_007_040": {
+   "swap_id": "WPL_SNR_007_060"
+  },
+  "WPL_SNR_007_050": {
+   "swap_id": "WPL_SNR_007_060"
+  },
+  "WPL_SNR_001_351": {
+   "swap_id": "WPL_SNR_001_361"
+  },
+  "WPL_SNR_005_851": {
+   "swap_id": "WPL_SNR_005_861"
+  },
+  "WPL_BOW_001_010": {
+   "swap_id": "WPL_BOW_001_060"
+  },
+  "WPL_BOW_001_020": {
+   "swap_id": "WPL_BOW_001_060"
+  },
+  "WPL_BOW_001_030": {
+   "swap_id": "WPL_BOW_001_060"
+  },
+  "WPL_BOW_001_040": {
+   "swap_id": "WPL_BOW_001_060"
+  },
+  "WPL_BOW_001_050": {
+   "swap_id": "WPL_BOW_001_060"
+  },
+  "WPL_BOW_002_010": {
+   "swap_id": "WPL_BOW_002_060"
+  },
+  "WPL_BOW_002_020": {
+   "swap_id": "WPL_BOW_002_060"
+  },
+  "WPL_BOW_002_030": {
+   "swap_id": "WPL_BOW_002_060"
+  },
+  "WPL_BOW_002_040": {
+   "swap_id": "WPL_BOW_002_060"
+  },
+  "WPL_BOW_002_050": {
+   "swap_id": "WPL_BOW_002_060"
+  },
+  "WPL_BOW_003_010": {
+   "swap_id": "WPL_BOW_003_060"
+  },
+  "WPL_BOW_003_020": {
+   "swap_id": "WPL_BOW_003_060"
+  },
+  "WPL_BOW_003_030": {
+   "swap_id": "WPL_BOW_003_060"
+  },
+  "WPL_BOW_003_040": {
+   "swap_id": "WPL_BOW_003_060"
+  },
+  "WPL_BOW_003_050": {
+   "swap_id": "WPL_BOW_003_060"
+  },
+  "WPL_BOW_003_858": {
+   "swap_id": "WPL_BOW_003_868"
+  },
+  "WPL_BOW_004_010": {
+   "swap_id": "WPL_BOW_004_060"
+  },
+  "WPL_BOW_004_020": {
+   "swap_id": "WPL_BOW_004_060"
+  },
+  "WPL_BOW_004_030": {
+   "swap_id": "WPL_BOW_004_060"
+  },
+  "WPL_BOW_004_040": {
+   "swap_id": "WPL_BOW_004_060"
+  },
+  "WPL_BOW_004_050": {
+   "swap_id": "WPL_BOW_004_060"
+  },
+  "WPL_BOW_001_541": {
+   "swap_id": "WPL_BOW_001_561"
+  },
+  "WPL_BOW_001_551": {
+   "swap_id": "WPL_BOW_001_561"
+  },
+  "WPL_BOW_005_010": {
+   "swap_id": "WPL_BOW_005_060"
+  },
+  "WPL_BOW_005_020": {
+   "swap_id": "WPL_BOW_005_060"
+  },
+  "WPL_BOW_005_030": {
+   "swap_id": "WPL_BOW_005_060"
+  },
+  "WPL_BOW_005_040": {
+   "swap_id": "WPL_BOW_005_060"
+  },
+  "WPL_BOW_005_050": {
+   "swap_id": "WPL_BOW_005_060"
+  },
+  "WPL_BOW_004_852": {
+   "swap_id": "WPL_BOW_004_862"
+  },
+  "WPL_BOW_002_950": {
+   "swap_id": "WPL_BOW_002_960"
+  },
+  "WPL_BOW_005_351": {
+   "swap_id": "WPL_BOW_005_361"
+  },
+  "WPL_BOW_006_050": {
+   "swap_id": "WPL_BOW_006_060"
+  },
+  "WPL_BOW_001_755": {
+   "swap_id": "WPL_BOW_001_765"
+  },
+  "WPL_LCH_001_010": {
+   "swap_id": "WPL_LCH_001_060"
+  },
+  "WPL_LCH_001_020": {
+   "swap_id": "WPL_LCH_001_060"
+  },
+  "WPL_LCH_001_030": {
+   "swap_id": "WPL_LCH_001_060"
+  },
+  "WPL_LCH_001_040": {
+   "swap_id": "WPL_LCH_001_060"
+  },
+  "WPL_LCH_001_050": {
+   "swap_id": "WPL_LCH_001_060"
+  },
+  "WPL_LCH_002_010": {
+   "swap_id": "WPL_LCH_002_060"
+  },
+  "WPL_LCH_002_020": {
+   "swap_id": "WPL_LCH_002_060"
+  },
+  "WPL_LCH_002_030": {
+   "swap_id": "WPL_LCH_002_060"
+  },
+  "WPL_LCH_002_040": {
+   "swap_id": "WPL_LCH_002_060"
+  },
+  "WPL_LCH_002_050": {
+   "swap_id": "WPL_LCH_002_060"
+  },
+  "WPL_LCH_003_010": {
+   "swap_id": "WPL_LCH_003_060"
+  },
+  "WPL_LCH_003_020": {
+   "swap_id": "WPL_LCH_003_060"
+  },
+  "WPL_LCH_003_030": {
+   "swap_id": "WPL_LCH_003_060"
+  },
+  "WPL_LCH_003_040": {
+   "swap_id": "WPL_LCH_003_060"
+  },
+  "WPL_LCH_003_050": {
+   "swap_id": "WPL_LCH_003_060"
+  },
+  "WPL_LCH_004_010": {
+   "swap_id": "WPL_LCH_004_060"
+  },
+  "WPL_LCH_004_020": {
+   "swap_id": "WPL_LCH_004_060"
+  },
+  "WPL_LCH_004_030": {
+   "swap_id": "WPL_LCH_004_060"
+  },
+  "WPL_LCH_004_040": {
+   "swap_id": "WPL_LCH_004_060"
+  },
+  "WPL_LCH_004_050": {
+   "swap_id": "WPL_LCH_004_060"
+  },
+  "WPL_LCH_003_852": {
+   "swap_id": "WPL_LCH_003_862"
+  },
+  "WPL_LCH_004_858": {
+   "swap_id": "WPL_LCH_004_868"
+  },
+  "WPL_LCH_005_010": {
+   "swap_id": "WPL_LCH_005_060"
+  },
+  "WPL_LCH_005_020": {
+   "swap_id": "WPL_LCH_005_060"
+  },
+  "WPL_LCH_005_030": {
+   "swap_id": "WPL_LCH_005_060"
+  },
+  "WPL_LCH_005_040": {
+   "swap_id": "WPL_LCH_005_060"
+  },
+  "WPL_LCH_005_050": {
+   "swap_id": "WPL_LCH_005_060"
+  },
+  "WPL_LCH_104_541": {
+   "swap_id": "WPL_LCH_104_561"
+  },
+  "WPL_LCH_104_551": {
+   "swap_id": "WPL_LCH_104_561"
+  },
+  "WPL_LCH_003_351": {
+   "swap_id": "WPL_LCH_003_361"
+  },
+  "WPL_LCH_001_950": {
+   "swap_id": "WPL_LCH_001_960"
+  },
+  "WPL_LCH_006_010": {
+   "swap_id": "WPL_LCH_006_060"
+  },
+  "WPL_LCH_006_020": {
+   "swap_id": "WPL_LCH_006_060"
+  },
+  "WPL_LCH_006_030": {
+   "swap_id": "WPL_LCH_006_060"
+  },
+  "WPL_LCH_006_040": {
+   "swap_id": "WPL_LCH_006_060"
+  },
+  "WPL_LCH_006_050": {
+   "swap_id": "WPL_LCH_006_060"
+  },
+  "WPL_LCH_002_852": {
+   "swap_id": "WPL_LCH_002_862"
+  },
+  "WPL_LMG_001_010": {
+   "swap_id": "WPL_LMG_001_060"
+  },
+  "WPL_LMG_001_020": {
+   "swap_id": "WPL_LMG_001_060"
+  },
+  "WPL_LMG_001_030": {
+   "swap_id": "WPL_LMG_001_060"
+  },
+  "WPL_LMG_001_040": {
+   "swap_id": "WPL_LMG_001_060"
+  },
+  "WPL_LMG_001_050": {
+   "swap_id": "WPL_LMG_001_060"
+  },
+  "WPL_LMG_002_010": {
+   "swap_id": "WPL_LMG_002_060"
+  },
+  "WPL_LMG_002_020": {
+   "swap_id": "WPL_LMG_002_060"
+  },
+  "WPL_LMG_002_030": {
+   "swap_id": "WPL_LMG_002_060"
+  },
+  "WPL_LMG_002_040": {
+   "swap_id": "WPL_LMG_002_060"
+  },
+  "WPL_LMG_002_050": {
+   "swap_id": "WPL_LMG_002_060"
+  },
+  "WPL_LMG_003_010": {
+   "swap_id": "WPL_LMG_003_060"
+  },
+  "WPL_LMG_003_020": {
+   "swap_id": "WPL_LMG_003_060"
+  },
+  "WPL_LMG_003_030": {
+   "swap_id": "WPL_LMG_003_060"
+  },
+  "WPL_LMG_003_040": {
+   "swap_id": "WPL_LMG_003_060"
+  },
+  "WPL_LMG_003_050": {
+   "swap_id": "WPL_LMG_003_060"
+  },
+  "WPL_LMG_001_440": {
+   "swap_id": "WPL_LMG_001_460"
+  },
+  "WPL_LMG_001_450": {
+   "swap_id": "WPL_LMG_001_460"
+  },
+  "WPL_LMG_003_852": {
+   "swap_id": "WPL_LMG_003_862"
+  },
+  "WPL_LMG_004_010": {
+   "swap_id": "WPL_LMG_004_060"
+  },
+  "WPL_LMG_004_020": {
+   "swap_id": "WPL_LMG_004_060"
+  },
+  "WPL_LMG_004_030": {
+   "swap_id": "WPL_LMG_004_060"
+  },
+  "WPL_LMG_004_040": {
+   "swap_id": "WPL_LMG_004_060"
+  },
+  "WPL_LMG_004_050": {
+   "swap_id": "WPL_LMG_004_060"
+  },
+  "WPL_LMG_004_856": {
+   "swap_id": "WPL_LMG_004_866"
+  },
+  "WPL_LMG_005_010": {
+   "swap_id": "WPL_LMG_005_060"
+  },
+  "WPL_LMG_005_020": {
+   "swap_id": "WPL_LMG_005_060"
+  },
+  "WPL_LMG_005_030": {
+   "swap_id": "WPL_LMG_005_060"
+  },
+  "WPL_LMG_005_040": {
+   "swap_id": "WPL_LMG_005_060"
+  },
+  "WPL_LMG_005_050": {
+   "swap_id": "WPL_LMG_005_060"
+  },
+  "WPL_LMG_002_441": {
+   "swap_id": "WPL_LMG_002_461"
+  },
+  "WPL_LMG_002_451": {
+   "swap_id": "WPL_LMG_002_461"
+  },
+  "WPL_LMG_001_351": {
+   "swap_id": "WPL_LMG_001_361"
+  },
+  "WPL_LMG_003_541": {
+   "swap_id": "WPL_LMG_003_561"
+  },
+  "WPL_LMG_003_551": {
+   "swap_id": "WPL_LMG_003_561"
+  },
+  "WPL_LMG_002_757": {
+   "swap_id": "WPL_LMG_002_767"
+  },
+  "WPL_GLC_001_010": {
+   "swap_id": "WPL_GLC_001_060"
+  },
+  "WPL_GLC_001_020": {
+   "swap_id": "WPL_GLC_001_060"
+  },
+  "WPL_GLC_001_030": {
+   "swap_id": "WPL_GLC_001_060"
+  },
+  "WPL_GLC_001_040": {
+   "swap_id": "WPL_GLC_001_060"
+  },
+  "WPL_GLC_001_050": {
+   "swap_id": "WPL_GLC_001_060"
+  },
+  "WPL_GLC_002_010": {
+   "swap_id": "WPL_GLC_002_060"
+  },
+  "WPL_GLC_002_020": {
+   "swap_id": "WPL_GLC_002_060"
+  },
+  "WPL_GLC_002_030": {
+   "swap_id": "WPL_GLC_002_060"
+  },
+  "WPL_GLC_002_040": {
+   "swap_id": "WPL_GLC_002_060"
+  },
+  "WPL_GLC_002_050": {
+   "swap_id": "WPL_GLC_002_060"
+  },
+  "WPL_GLC_003_010": {
+   "swap_id": "WPL_GLC_003_060"
+  },
+  "WPL_GLC_003_020": {
+   "swap_id": "WPL_GLC_003_060"
+  },
+  "WPL_GLC_003_030": {
+   "swap_id": "WPL_GLC_003_060"
+  },
+  "WPL_GLC_003_040": {
+   "swap_id": "WPL_GLC_003_060"
+  },
+  "WPL_GLC_003_050": {
+   "swap_id": "WPL_GLC_003_060"
+  },
+  "WPL_GLC_004_010": {
+   "swap_id": "WPL_GLC_004_060"
+  },
+  "WPL_GLC_004_020": {
+   "swap_id": "WPL_GLC_004_060"
+  },
+  "WPL_GLC_004_030": {
+   "swap_id": "WPL_GLC_004_060"
+  },
+  "WPL_GLC_004_040": {
+   "swap_id": "WPL_GLC_004_060"
+  },
+  "WPL_GLC_004_050": {
+   "swap_id": "WPL_GLC_004_060"
+  },
+  "WPL_GLC_001_541": {
+   "swap_id": "WPL_GLC_001_561"
+  },
+  "WPL_GLC_001_551": {
+   "swap_id": "WPL_GLC_001_561"
+  },
+  "WPL_GLC_004_851": {
+   "swap_id": "WPL_GLC_004_861"
+  },
+  "WPL_GLC_001_950": {
+   "swap_id": "WPL_GLC_001_960"
+  },
+  "WPL_GLC_002_854": {
+   "swap_id": "WPL_GLC_002_864"
+  },
+  "WPS_KNF_001_001": {
+   "swap_id": "WPS_KNF_001_061"
+  },
+  "WPS_LAN_001_001": {
+   "swap_id": "WPS_LAN_001_061"
+  },
+  "WPS_BYO_001_001": {
+   "swap_id": "WPS_BYO_001_061"
+  },
+  "WPS_SHD_001_001": {
+   "swap_id": "WPS_SHD_001_061"
+  },
+  "WPS_KNF_002_001": {
+   "swap_id": "WPS_KNF_002_061"
+  },
+  "WPS_RPS_001_001": {
+   "swap_id": "WPS_RPS_001_061"
+  },
+  "WPS_LAN_002_001": {
+   "swap_id": "WPS_LAN_002_061"
+  },
+  "WPS_SHD_002_001": {
+   "swap_id": "WPS_SHD_002_061"
+  },
+  "WPS_TWI_001_001": {
+   "swap_id": "WPS_TWI_001_061"
+  },
+  "WPS_BYO_002_001": {
+   "swap_id": "WPS_BYO_002_061"
+  },
+  "WPS_RPS_002_001": {
+   "swap_id": "WPS_RPS_002_061"
+  },
+  "WPS_LAN_003_001": {
+   "swap_id": "WPS_LAN_003_061"
+  },
+  "WPS_SHD_003_001": {
+   "swap_id": "WPS_SHD_003_061"
+  },
+  "WPS_TWI_003_001": {
+   "swap_id": "WPS_TWI_003_061"
+  },
+  "WPS_RPS_003_001": {
+   "swap_id": "WPS_RPS_003_061"
+  },
+  "WPS_LAN_004_001": {
+   "swap_id": "WPS_LAN_004_061"
+  },
+  "WPS_KNF_003_001": {
+   "swap_id": "WPS_KNF_003_061"
+  },
+  "WPS_BYO_002_401": {
+   "swap_id": "WPS_BYO_002_461"
+  },
+  "WPS_SHD_004_001": {
+   "swap_id": "WPS_SHD_004_061"
+  },
+  "WPS_TWI_004_001": {
+   "swap_id": "WPS_TWI_004_061"
+  },
+  "WPS_TWI_002_001": {
+   "swap_id": "WPS_TWI_002_061"
+  },
+  "WPS_AXE_001_001": {
+   "swap_id": "WPS_AXE_001_061"
+  },
+  "WPS_LAN_003_401": {
+   "swap_id": "WPS_LAN_003_461"
+  },
+  "WPS_RPS_004_001": {
+   "swap_id": "WPS_RPS_004_061"
+  },
+  "WPS_SHD_002_401": {
+   "swap_id": "WPS_SHD_002_461"
+  },
+  "WPS_BYO_003_001": {
+   "swap_id": "WPS_BYO_003_061"
+  }
+ }
+}

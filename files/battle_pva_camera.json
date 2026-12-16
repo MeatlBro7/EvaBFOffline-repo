@@ -1,0 +1,17 @@
+{
+ "rowStruct": "PRJMasterBattlePvaCameraTableRow",
+ "rows": {
+  "CAM_ANG_001_001": {
+   "cam_usual": "CAM_ANG_001_001_USU",
+   "cam_move": "CAM_ANG_001_001_MOV"
+  },
+  "CAM_ANG_002_001": {
+   "cam_usual": "CAM_ANG_002_001_USU",
+   "cam_move": "CAM_ANG_002_001_MOV"
+  },
+  "CAM_ANG_003_001": {
+   "cam_usual": "CAM_ANG_003_001_USU",
+   "cam_move": "CAM_ANG_003_001_MOV"
+  }
+ }
+}

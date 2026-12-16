@@ -1,0 +1,215 @@
+{
+ "rowStruct": "PRJMasterPhaseTableRow",
+ "rows": {
+  "PilotRangeProficiencyPhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 1.2000000476837158
+  },
+  "PilotRangeProficiencyPhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 1.1200000047683716
+  },
+  "PilotRangeProficiencyPhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 1.0
+  },
+  "PilotRangeProficiencyPhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 0.9200000166893005
+  },
+  "PilotRangeProficiencyPhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 0.800000011920929
+  },
+  "PilotExplosivenessPhase1": {
+   "Min": 0,
+   "Max": 100,
+   "Value": 1.5
+  },
+  "PilotExplosivenessPhase2": {
+   "Min": 101,
+   "Max": 200,
+   "Value": 3.0
+  },
+  "PilotExplosivenessPhase3": {
+   "Min": 201,
+   "Max": 99999,
+   "Value": 4.5
+  },
+  "PilotSpeedPhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 1.399999976158142
+  },
+  "PilotSpeedPhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 1.100000023841858
+  },
+  "PilotSpeedPhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 1.0
+  },
+  "PilotSpeedPhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 0.8999999761581421
+  },
+  "PilotSpeedPhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 0.75
+  },
+  "DamagePiercingPhase1": {
+   "Min": 0,
+   "Max": 0,
+   "Value": 0.0
+  },
+  "DamagePiercingPhase2": {
+   "Min": 1,
+   "Max": 60,
+   "Value": 1.0
+  },
+  "DamagePiercingPhase3": {
+   "Min": 61,
+   "Max": 110,
+   "Value": 2.0
+  },
+  "DamagePiercingPhase4": {
+   "Min": 111,
+   "Max": 600,
+   "Value": 3.0
+  },
+  "IncreaseSupportPointPhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 2.0
+  },
+  "IncreaseSupportPointPhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 3.0
+  },
+  "IncreaseSupportPointPhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 4.0
+  },
+  "IncreaseSupportPointPhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 5.0
+  },
+  "IncreaseSupportPointPhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 6.0
+  },
+  "IncreaseCostIdlePhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 2.0
+  },
+  "IncreaseCostIdlePhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 6.0
+  },
+  "IncreaseCostIdlePhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 10.0
+  },
+  "IncreaseCostIdlePhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 14.0
+  },
+  "IncreaseCostIdlePhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 18.0
+  },
+  "IncreaseCostChargePhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 20.0
+  },
+  "IncreaseCostChargePhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 30.0
+  },
+  "IncreaseCostChargePhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 40.0
+  },
+  "IncreaseCostChargePhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 50.0
+  },
+  "IncreaseCostChargePhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 60.0
+  },
+  "IncreaseCostMovePhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 1.0
+  },
+  "IncreaseCostMovePhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 2.0
+  },
+  "IncreaseCostMovePhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 3.0
+  },
+  "IncreaseCostMovePhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 4.0
+  },
+  "IncreaseCostMovePhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 5.0
+  },
+  "ApproachSpeedPhase1": {
+   "Min": 1,
+   "Max": 1,
+   "Value": 1.399999976158142
+  },
+  "ApproachSpeedPhase2": {
+   "Min": 2,
+   "Max": 2,
+   "Value": 1.100000023841858
+  },
+  "ApproachSpeedPhase3": {
+   "Min": 3,
+   "Max": 3,
+   "Value": 1.0
+  },
+  "ApproachSpeedPhase4": {
+   "Min": 4,
+   "Max": 4,
+   "Value": 0.8999999761581421
+  },
+  "ApproachSpeedPhase5": {
+   "Min": 5,
+   "Max": 5,
+   "Value": 0.75
+  }
+ }
+}

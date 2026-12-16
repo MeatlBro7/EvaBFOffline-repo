@@ -1,0 +1,212 @@
+{
+ "rowStruct": "PRJMasterFairMatchEvaStateTabTableRow",
+ "rows": {
+  "EVA_000_001": {
+   "eva_id": "None",
+   "hp": 25469,
+   "shotPerformance": 4898,
+   "combatPerformance": 4898,
+   "defence": 1143,
+   "supportIncreaseOnAttacked": 48,
+   "specialParameter1": "None"
+  },
+  "EVA_000_003": {
+   "eva_id": "None",
+   "hp": 25469,
+   "shotPerformance": 5714,
+   "combatPerformance": 3265,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_001_001": {
+   "eva_id": "None",
+   "hp": 22286,
+   "shotPerformance": 4898,
+   "combatPerformance": 6531,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_008_001": {
+   "eva_id": "None",
+   "hp": 21224,
+   "shotPerformance": 6531,
+   "combatPerformance": 4898,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 36,
+   "specialParameter1": "None"
+  },
+  "EVA_008_002": {
+   "eva_id": "None",
+   "hp": 25479,
+   "shotPerformance": 8320,
+   "combatPerformance": 3414,
+   "defence": 1248,
+   "supportIncreaseOnAttacked": 52,
+   "specialParameter1": "None"
+  },
+  "EVA_002_001": {
+   "eva_id": "None",
+   "hp": 23347,
+   "shotPerformance": 5714,
+   "combatPerformance": 5714,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_002_003": {
+   "eva_id": "None",
+   "hp": 27795,
+   "shotPerformance": 4268,
+   "combatPerformance": 9360,
+   "defence": 1114,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_006_001": {
+   "eva_id": "None",
+   "hp": 25469,
+   "shotPerformance": 6531,
+   "combatPerformance": 4898,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_009_001": {
+   "eva_id": "None",
+   "hp": 23347,
+   "shotPerformance": 5714,
+   "combatPerformance": 5714,
+   "defence": 816,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_013_001": {
+   "eva_id": "None",
+   "hp": 22286,
+   "shotPerformance": 3265,
+   "combatPerformance": 9796,
+   "defence": 490,
+   "supportIncreaseOnAttacked": 30,
+   "specialParameter1": "None"
+  },
+  "EVA_003_001": {
+   "eva_id": "None",
+   "hp": 23673,
+   "shotPerformance": 5714,
+   "combatPerformance": 6367,
+   "defence": 898,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_000_004": {
+   "eva_id": "None",
+   "hp": 27795,
+   "shotPerformance": 9362,
+   "combatPerformance": 4609,
+   "defence": 1159,
+   "supportIncreaseOnAttacked": 39,
+   "specialParameter1": "None"
+  },
+  "EVA_002_005": {
+   "eva_id": "None",
+   "hp": 23673,
+   "shotPerformance": 5714,
+   "combatPerformance": 5714,
+   "defence": 898,
+   "supportIncreaseOnAttacked": 42,
+   "specialParameter1": "None"
+  },
+  "EVA_009_002": {
+   "eva_id": "None",
+   "hp": 28571,
+   "shotPerformance": 4571,
+   "combatPerformance": 4898,
+   "defence": 1061,
+   "supportIncreaseOnAttacked": 54,
+   "specialParameter1": "None"
+  },
+  "EVA_001_002": {
+   "eva_id": "None",
+   "hp": 24816,
+   "shotPerformance": 5714,
+   "combatPerformance": 7020,
+   "defence": 1061,
+   "supportIncreaseOnAttacked": 48,
+   "specialParameter1": "None"
+  },
+  "EVA_013_002": {
+   "eva_id": "None",
+   "hp": 21224,
+   "shotPerformance": 7347,
+   "combatPerformance": 7347,
+   "defence": 490,
+   "supportIncreaseOnAttacked": 30,
+   "specialParameter1": "None"
+  },
+  "EVA_001_003": {
+   "eva_id": "None",
+   "hp": 25959,
+   "shotPerformance": 7020,
+   "combatPerformance": 5714,
+   "defence": 1061,
+   "supportIncreaseOnAttacked": 72,
+   "specialParameter1": "None"
+  },
+  "EVA_002_006": {
+   "eva_id": "None",
+   "hp": 27428,
+   "shotPerformance": 4898,
+   "combatPerformance": 9796,
+   "defence": 653,
+   "supportIncreaseOnAttacked": 36,
+   "specialParameter1": "None"
+  },
+  "EVA_002_004": {
+   "eva_id": "None",
+   "hp": 24490,
+   "shotPerformance": 9796,
+   "combatPerformance": 6041,
+   "defence": 898,
+   "supportIncreaseOnAttacked": 72,
+   "specialParameter1": "None"
+  },
+  "EVA_008_004": {
+   "eva_id": "None",
+   "hp": 26122,
+   "shotPerformance": 5061,
+   "combatPerformance": 8163,
+   "defence": 1143,
+   "supportIncreaseOnAttacked": 60,
+   "specialParameter1": "None"
+  },
+  "EVA_006_002": {
+   "eva_id": "None",
+   "hp": 26612,
+   "shotPerformance": 5551,
+   "combatPerformance": 9796,
+   "defence": 1388,
+   "supportIncreaseOnAttacked": 48,
+   "specialParameter1": "None"
+  },
+  "EVA_013_003": {
+   "eva_id": "None",
+   "hp": 35918,
+   "shotPerformance": 6531,
+   "combatPerformance": 6531,
+   "defence": 1061,
+   "supportIncreaseOnAttacked": 12,
+   "specialParameter1": "None"
+  },
+  "EVA_001_004": {
+   "eva_id": "None",
+   "hp": 36198,
+   "shotPerformance": 10233,
+   "combatPerformance": 10233,
+   "defence": 1392,
+   "supportIncreaseOnAttacked": 162,
+   "specialParameter1": "None"
+  }
+ }
+}

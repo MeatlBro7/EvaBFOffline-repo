@@ -1,0 +1,505 @@
+{
+ "rowStruct": "PRJMasterPvaEnemySkillAssetTableRow",
+ "rows": {
+  "ASSET_ANG_001_S0000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0000_wpl_pilesingle"
+  },
+  "ASSET_ANG_001_S0001": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0001_wpl_pilesingle_combo"
+  },
+  "ASSET_ANG_001_S0002": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0002_wpl_pilesingle_combo"
+  },
+  "ASSET_ANG_001_S0009": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0009_wpl_pilesingle_end"
+  },
+  "ASSET_ANG_001_S0010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0010_wpl_pilesinglequick"
+  },
+  "ASSET_ANG_001_S0011": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0011_wpl_pilesinglequick_combo_v2"
+  },
+  "ASSET_ANG_001_S0012": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0012_wpl_pilesinglequick_combo"
+  },
+  "ASSET_ANG_001_S0013": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0013_wpl_pilesinglequick_combo"
+  },
+  "ASSET_ANG_001_S0019": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0019_wpl_pilesinglequick_combo_end"
+  },
+  "ASSET_ANG_001_S0020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0020_wpl_piledual"
+  },
+  "ASSET_ANG_001_S0021": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0021_wpl_piledual_combo_v2"
+  },
+  "ASSET_ANG_001_S0022": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0022_wpl_piledual_combo"
+  },
+  "ASSET_ANG_001_S0028": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0028_wpl_piledual_end"
+  },
+  "ASSET_ANG_001_S0029": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0029_wpl_piledual_end"
+  },
+  "ASSET_ANG_001_S0030": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0030_wpl_pileslashl"
+  },
+  "ASSET_ANG_001_S0031": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0031_wpl_pileslashl"
+  },
+  "ASSET_ANG_001_S0032": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0032_wpl_pileslashl"
+  },
+  "ASSET_ANG_001_S0039": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0039_wpl_pileslashl"
+  },
+  "ASSET_ANG_001_S0040": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0040_wpl_pileslashr"
+  },
+  "ASSET_ANG_001_S0041": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0041_wpl_pileslashr"
+  },
+  "ASSET_ANG_001_S0042": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0042_wpl_pileslashr"
+  },
+  "ASSET_ANG_001_S0049": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0049_wpl_pileslashr"
+  },
+  "ASSET_ANG_001_S0900": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_0900_wpl_connect"
+  },
+  "ASSET_ANG_001_S1000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_1000_wpl_beamf"
+  },
+  "ASSET_ANG_001_S1009": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_1009_wpl_beamf"
+  },
+  "ASSET_ANG_001_S1010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_1010_wpl_beaml"
+  },
+  "ASSET_ANG_001_S1011": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_1011_wpl_beamr"
+  },
+  "ASSET_ANG_001_S1020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_1020_wpl_beamr"
+  },
+  "ASSET_ANG_001_S2000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2000_wpl_bomb"
+  },
+  "ASSET_ANG_001_S2010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2010_wpl_bomb"
+  },
+  "ASSET_ANG_001_S2020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2020_wpl_bomb"
+  },
+  "ASSET_ANG_001_S2030": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2030_wpl_bomb"
+  },
+  "ASSET_ANG_001_S2040": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2040_wpl_bomb"
+  },
+  "ASSET_ANG_001_S2050": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPL/AM_ang_001_2050_wpl_bomb"
+  },
+  "ASSET_ANG_001_S3000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPS/AM_ang_001_3000_wps_punch1"
+  },
+  "ASSET_ANG_001_S3001": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPS/AM_ang_001_3001_wps_punch2"
+  },
+  "ASSET_ANG_001_S3003": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPS/AM_ang_001_3003_wps_punchheavy"
+  },
+  "ASSET_ANG_001_S3004": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_001_001/ANM/WPS/AM_ang_001_3004_wps_punchheavy"
+  },
+  "ASSET_ANG_002_S0000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0000_atk"
+  },
+  "ASSET_ANG_002_S0001": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0001_atk"
+  },
+  "ASSET_ANG_002_S0002": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0002_atk"
+  },
+  "ASSET_ANG_002_S0005": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0005_atk"
+  },
+  "ASSET_ANG_002_S0006": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0006_atk"
+  },
+  "ASSET_ANG_002_S0008": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0008_atk"
+  },
+  "ASSET_ANG_002_S0009": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0009_atk"
+  },
+  "ASSET_ANG_002_S0010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0010_atk"
+  },
+  "ASSET_ANG_002_S0015": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0015_atk"
+  },
+  "ASSET_ANG_002_S0018": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0018_atk"
+  },
+  "ASSET_ANG_002_S0020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0020_atk"
+  },
+  "ASSET_ANG_002_S0021": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0021_atk"
+  },
+  "ASSET_ANG_002_S0022": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0022_atk"
+  },
+  "ASSET_ANG_002_S0030": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0030_atk"
+  },
+  "ASSET_ANG_002_S0038": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0038_atk"
+  },
+  "ASSET_ANG_002_S0039": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0039_atk"
+  },
+  "ASSET_ANG_002_S0040": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0040_atk"
+  },
+  "ASSET_ANG_002_S0048": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0048_atk"
+  },
+  "ASSET_ANG_002_S0049": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0049_atk"
+  },
+  "ASSET_ANG_002_S0050": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0050_atk"
+  },
+  "ASSET_ANG_002_S0059": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0059_atk"
+  },
+  "ASSET_ANG_002_S0060": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0060_atk"
+  },
+  "ASSET_ANG_002_S0061": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0061_atk"
+  },
+  "ASSET_ANG_002_S0070": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0070_atk"
+  },
+  "ASSET_ANG_002_S0071": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0071_atk"
+  },
+  "ASSET_ANG_002_S0080": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0080_atk"
+  },
+  "ASSET_ANG_002_S0081": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_0081_atk"
+  },
+  "ASSET_ANG_002_S1020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1020_atk"
+  },
+  "ASSET_ANG_002_S1022": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1022_atk"
+  },
+  "ASSET_ANG_002_S1060": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1060_atk"
+  },
+  "ASSET_ANG_002_S1070": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1070_atk"
+  },
+  "ASSET_ANG_002_S1100": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1100_atk"
+  },
+  "ASSET_ANG_002_S1101": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1101_atk"
+  },
+  "ASSET_ANG_002_S1210": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_1210_atk"
+  },
+  "ASSET_ANG_002_S2000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_2000_atk"
+  },
+  "ASSET_ANG_002_S2010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPL/AM_ang_002_2010_atk"
+  },
+  "ASSET_ANG_002_S3000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_002_001/ANM/WPS/AM_ang_002_3000_atk"
+  },
+  "ASSET_ANG_003_001_S0000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_0000_atk"
+  },
+  "ASSET_ANG_003_001_S1000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1000_atk"
+  },
+  "ASSET_ANG_003_001_S1010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1010_atk"
+  },
+  "ASSET_ANG_003_001_S1100": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1100_atk"
+  },
+  "ASSET_ANG_003_001_S1200": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1200_atk"
+  },
+  "ASSET_ANG_003_001_S1300": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1300_atk"
+  },
+  "ASSET_ANG_003_001_S1310": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1310_atk"
+  },
+  "ASSET_ANG_003_001_S1320": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1320_atk"
+  },
+  "ASSET_ANG_003_001_S1330": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPL/AM_ang_003_001_1330_atk"
+  },
+  "ASSET_ANG_003_001_S3000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_001/ANM/WPS/AM_ang_003_001_3000_atk"
+  },
+  "ASSET_ANG_003_002_S0000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0000_atk"
+  },
+  "ASSET_ANG_003_002_S0002": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0002_atk"
+  },
+  "ASSET_ANG_003_002_S0005": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0005_atk"
+  },
+  "ASSET_ANG_003_002_S0010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0010_atk"
+  },
+  "ASSET_ANG_003_002_S0015": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0015_atk"
+  },
+  "ASSET_ANG_003_002_S0020": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0020_atk"
+  },
+  "ASSET_ANG_003_002_S0021": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0021_atk"
+  },
+  "ASSET_ANG_003_002_S0023": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0023_atk"
+  },
+  "ASSET_ANG_003_002_S0030": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0030_atk"
+  },
+  "ASSET_ANG_003_002_S0037": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0037_atk"
+  },
+  "ASSET_ANG_003_002_S0038": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0038_atk"
+  },
+  "ASSET_ANG_003_002_S0039": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0039_atk"
+  },
+  "ASSET_ANG_003_002_S0040": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0040_atk"
+  },
+  "ASSET_ANG_003_002_S0041": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0041_atk"
+  },
+  "ASSET_ANG_003_002_S0050": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0050_atk"
+  },
+  "ASSET_ANG_003_002_S0059": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0059_atk"
+  },
+  "ASSET_ANG_003_002_S0060": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0060_atk"
+  },
+  "ASSET_ANG_003_002_S0068": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0068_atk"
+  },
+  "ASSET_ANG_003_002_S0069": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0069_atk"
+  },
+  "ASSET_ANG_003_002_S0070": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0070_atk"
+  },
+  "ASSET_ANG_003_002_S0072": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0072_atk"
+  },
+  "ASSET_ANG_003_002_S0080": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0080_atk"
+  },
+  "ASSET_ANG_003_002_S0081": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0081_atk"
+  },
+  "ASSET_ANG_003_002_S0090": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0090_atk"
+  },
+  "ASSET_ANG_003_002_S0100": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0100_atk"
+  },
+  "ASSET_ANG_003_002_S0110": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0110_atk"
+  },
+  "ASSET_ANG_003_002_S0111": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0111_atk"
+  },
+  "ASSET_ANG_003_002_S0120": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0120_atk"
+  },
+  "ASSET_ANG_003_002_S0121": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_0121_atk"
+  },
+  "ASSET_ANG_003_002_S1000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1000_atk"
+  },
+  "ASSET_ANG_003_002_S1010": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1010_atk"
+  },
+  "ASSET_ANG_003_002_S1100": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1100_atk"
+  },
+  "ASSET_ANG_003_002_S1200": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1200_atk"
+  },
+  "ASSET_ANG_003_002_S1210": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1210_atk"
+  },
+  "ASSET_ANG_003_002_S1300": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1300_atk"
+  },
+  "ASSET_ANG_003_002_S1310": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1310_atk"
+  },
+  "ASSET_ANG_003_002_S1320": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1320_atk"
+  },
+  "ASSET_ANG_003_002_S1330": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_1330_atk"
+  },
+  "ASSET_ANG_003_002_S2000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPL/AM_ang_003_002_2000_atk"
+  },
+  "ASSET_ANG_003_002_S3000": {
+   "chunkIdx": 0,
+   "attackAnim": "/Game/Assets3D/Character/ANG/ANG_003_002/AMN/WPS/AM_ang_003_002_3000_atk"
+  }
+ }
+}

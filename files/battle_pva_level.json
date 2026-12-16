@@ -1,0 +1,4613 @@
+{
+ "rowStruct": "PRJMasterBattlePvaLevelTableRow",
+ "rows": {
+  "PVA_001_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_N",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_001_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_001_NF2",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_001_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_001_H",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_001_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_001_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_001_E",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_N",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_002_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_002_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_002_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_002_H",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_002_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_002_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_002_E",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_N",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_003_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_003_NF2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_003_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_003_H",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_003_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_003_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_003_E",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_004_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_NF2",
+   "difficulty_value": 350,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_004_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 413,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_004_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_004_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 508,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_N",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_010_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_010_NF2",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_010_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_010_H",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_010_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_010_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_010_E",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_011_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_011_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_011_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_011_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N2",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H2",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E2",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N2",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H2",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E2",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_N2",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H2",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E2",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_012_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_012_NF2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_012_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_012_H2",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_012_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_012_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_012_E2",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H2",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E2",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N2",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H2",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E2",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N2",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H2",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E2",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_N2",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H2",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E2",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_013_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_013_NF2",
+   "difficulty_value": 350,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_013_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_013_H2",
+   "difficulty_value": 413,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_013_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_013_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_013_E2",
+   "difficulty_value": 508,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_N2",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_014_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_011_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_014_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_011_H2",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_014_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_014_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_011_E2",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N2",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H2",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E2",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N2",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H2",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E2",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N2",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H2",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E2",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_N2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H2",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E2",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_015_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_015_NF2",
+   "difficulty_value": 428,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_015_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_015_H2",
+   "difficulty_value": 642,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_015_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_015_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_015_E2",
+   "difficulty_value": 1070,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H2",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E2",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N2",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H2",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E2",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_N2",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H2",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E2",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_016_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_016_NF2",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_016_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_016_H2",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_016_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_016_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_016_E2",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H2",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E2",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N2",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H2",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E2",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N2",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H2",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E2",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_N2",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H2",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E2",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_017_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_017_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_017_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_017_H2",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_017_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_017_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_017_E2",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N2",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H2",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E2",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N2",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H2",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E2",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N2",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H2",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E2",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_N2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H2",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E2",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_018_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_018_NF2",
+   "difficulty_value": 428,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_018_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_018_H2",
+   "difficulty_value": 642,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_018_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_018_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_018_E2",
+   "difficulty_value": 1070,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H2",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E2",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N2",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H2",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E2",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_N2",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H2",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E2",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_019_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_019_NF2",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_019_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_019_H2",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_019_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_019_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_019_E2",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N2",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H2",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E2",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N2",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H2",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E2",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N2",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H2",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E2",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_N2",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H2",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E2",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_020_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_020_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_020_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_020_H2",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_020_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_020_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_020_E2",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_N",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_005_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_005_NF2",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_005_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_005_H",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_005_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_005_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_005_E",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_N",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_006_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_006_NF2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_006_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_006_H",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_006_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_006_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_006_E",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 39,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 43,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 53,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 81,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 102,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 145,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 158,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 198,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 169,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 184,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 230,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_NF1",
+   "difficulty_value": 192,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 227,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 243,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 298,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 327,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 402,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 302,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 356,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 438,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_N",
+   "difficulty_value": 325,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 383,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 471,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_007_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_004_NF2",
+   "difficulty_value": 350,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_007_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_004_H",
+   "difficulty_value": 413,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_007_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_007_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_004_E",
+   "difficulty_value": 508,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 37,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 56,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 75,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 113,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 188,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 139,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 209,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 348,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 165,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 247,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 412,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_NF1",
+   "difficulty_value": 189,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 284,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 473,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 206,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 308,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 514,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 269,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 403,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 671,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 292,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 437,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 729,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_N",
+   "difficulty_value": 315,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 472,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 787,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_008_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_008_NF2",
+   "difficulty_value": 328,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_008_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_008_H",
+   "difficulty_value": 492,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_008_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_008_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_008_E",
+   "difficulty_value": 820,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM0_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM0",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 62,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM0_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM0",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 93,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM0_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM0",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 155,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM1_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM1",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 100,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM1_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM1",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 150,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM1_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM1",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 250,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM2_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM2",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 185,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM2_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM2",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 278,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM2_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM2",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 463,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM3_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM3",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 219,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM3_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM3",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 329,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM3_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM3",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM4_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM4",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_NF1",
+   "difficulty_value": 244,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM4_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM4",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 366,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM4_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM4",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 610,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM5_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM5",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 270,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM5_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM5",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 405,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM5_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM5",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 675,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM6_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM6",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 337,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM6_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM6",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 506,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM6_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM6",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 843,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM7_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM7",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 365,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM7_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM7",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 548,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM7_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM7",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 913,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM8_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM8",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_N",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM8_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM8",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM8_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM8",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  },
+  "PVA_009_FM9_DF0": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM9",
+   "difficulty": 0,
+   "reward_id": "PVA_RWD_009_NF2",
+   "difficulty_value": 394,
+   "friend_init_special_parameter": "SP_FRD_001_01"
+  },
+  "PVA_009_FM9_DF1": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM9",
+   "difficulty": 1,
+   "reward_id": "PVA_RWD_009_H",
+   "difficulty_value": 591,
+   "friend_init_special_parameter": "SP_FRD_001_02"
+  },
+  "PVA_009_FM9_DF2": {
+   "level_id": "None",
+   "form_id": "PVA_009_FM9",
+   "difficulty": 2,
+   "reward_id": "PVA_RWD_009_E",
+   "difficulty_value": 985,
+   "friend_init_special_parameter": "SP_FRD_001_03"
+  }
+ }
+}
